@@ -71,14 +71,28 @@ MatchHub là ứng dụng web full-stack hỗ trợ:
 ## 3. Lưu ý về môi trường chạy (PostgreSQL & Docker)
 
 - **Thiết kế chính thức:** PostgreSQL 16 + Alembic + Docker Compose (`docker-compose.yml` và `backend/sql/schema.sql`).
-- **Hạn chế môi trường cục bộ hiện tại:** Máy hiện tại chưa cài PostgreSQL (`psql`/`postgres` không tìm thấy) và `docker compose` chưa khả dụng trong CLI. Vì vậy backend mặc định fallback sang **SQLite** (`sqlite:///./matchhub.db`) với đầy đủ ràng buộc `PRAGMA foreign_keys=ON` để có thể chạy ngay lập tức mà không cần dịch vụ ngoài.
-- Khi triển khai với PostgreSQL, chỉ cần đặt biến môi trường `DATABASE_URL=postgresql+psycopg2://matchhub:matchhub_pass@localhost:5432/matchhub`.
+- **Chạy bằng Docker (khuyến nghị):** Đảm bảo ứng dụng **Docker Desktop** đang mở, sau đó dùng `docker compose up --build` để khởi chạy đầy đủ PostgreSQL 16, Backend và Frontend.
+- **Chạy cục bộ không dùng Docker:** Backend mặc định fallback sang **SQLite** (`sqlite:///./matchhub.db`) với đầy đủ ràng buộc `PRAGMA foreign_keys=ON` để có thể chạy ngay lập tức mà không cần dịch vụ PostgreSQL ngoài. Nếu muốn kết nối PostgreSQL cục bộ, đặt biến môi trường `DATABASE_URL=postgresql+psycopg2://matchhub:matchhub_pass@localhost:5432/matchhub`.
 
 ---
 
 ## 4. Hướng dẫn cài đặt và chạy
 
-### Backend (FastAPI)
+### Cách 1: Chạy bằng Docker Compose (khuyến nghị)
+1. Mở ứng dụng **Docker Desktop** và chờ trạng thái *Engine running*.
+2. Tạo tệp `.env` từ mẫu (nếu chưa có) và khởi chạy:
+```bash
+cp .env.example .env
+docker compose up --build
+```
+- Giao diện web: `http://localhost:5173`
+- Swagger/OpenAPI docs: `http://localhost:8000/docs`
+- Health check: `http://localhost:8000/api/health`
+- Dừng dịch vụ: `docker compose down` *(hoặc `docker compose down -v` nếu muốn xóa dữ liệu PostgreSQL để seed lại từ đầu)*.
+
+### Cách 2: Chạy cục bộ (không dùng Docker)
+
+#### Backend (FastAPI)
 ```bash
 # Kích hoạt venv (đã cài sẵn trong .venv)
 source .venv/bin/activate
@@ -88,7 +102,7 @@ uvicorn app.main:app --reload --port 8000
 - Swagger/OpenAPI docs: `http://127.0.0.1:8000/docs`
 - Health check: `http://127.0.0.1:8000/api/health`
 
-### Frontend (React + TypeScript + Vite)
+#### Frontend (React + TypeScript + Vite)
 ```bash
 cd frontend
 npm install
@@ -96,12 +110,6 @@ npm run dev
 ```
 - Truy cập giao diện tại: `http://localhost:5173`
 - Build production: `npm run build`
-
-### Chạy với Docker Compose (trên máy có Docker Compose)
-```bash
-cp .env.example .env
-docker compose up --build
-```
 
 ---
 
