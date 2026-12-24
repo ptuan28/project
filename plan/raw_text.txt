@@ -1,0 +1,3223 @@
+ĐẠIHỌCQUỐCGIAHÀNỘI
+TRƯỜNGĐẠIHỌCVIỆTNHẬT
+KhoaKhoahọcvàKỹthuậtmáytính
+HỌCPHẦNTOÁNRỜIRẠC(DISCRETEMATHEMATICS)
+BỘ ĐỀ BÀI TẬP LỚN
+40 đề tài phát triển sản phẩm phần mềm
+ứng dụng toán rời rạc vào thực tiễn
+Tài
+HàNội,tháng12năm2026
+liệu cơ sở: Giáo trình Toán rời rạc – Trường Đại học Việt Nhật
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Mục lục
+1 Quyđịnhchung 3
+1.1 Mụcđíchcủabàitậplớn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.2 Chuẩnđầurađượcđánhgiá . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.3 Tổchứcthựchiện . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.4 Yêucầuchungvềtoánhọc . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+1.5 Yêucầuchungvềsảnphẩmphầnmềm . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+1.6 Hồsơnộpkhihoànthành . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+1.7 Thangđánhgiá . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+1.8 Liêmchínhhọcthuậtvàsửdụngcôngcụtrítuệnhântạo . . . . . . . . . . . . . . . . . . 6
+1.9 Cáchđọcmộtđềtài . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2 Danhmục40đềtài 8
+3 Nộidungchitiếtcácđềtài 11
+NhómA.LOGIC,TẬPHỢP,QUANHỆVÀHÀM . . . . . . . . . . . . . . . . . . . . . . . . 11
+Đềtài01. LogicLab–nềntảnghọctậpvàkiểmchứnglogicmệnhđề . . . . . . . . . . . 11
+Đềtài02. PolicyGuard–kiểmchứngchínhsáchphânquyềntruycậpbằngSAT . . . . . . 12
+Đềtài03. PuzzleSAT–giảivàsinhcâuđốlogicbằngquydẫnvềSAT . . . . . . . . . . . 14
+Đềtài04. ViSearch–máytìmkiếmvănbảntiếngViệtvớichỉmụcngược . . . . . . . . . 16
+Đềtài05. CurriPath–lậplộtrìnhhọctậptheoquanhệtiênquyết . . . . . . . . . . . . . 17
+Đềtài06. DupDetect–pháthiệntàiliệutrùnglặpvàhợpnhấtbảnghi . . . . . . . . . . . 19
+NhómB.THUẬTTOÁN,SỐHỌCVÀĐỘPHỨCTẠP . . . . . . . . . . . . . . . . . . . . . 21
+Đềtài07. CryptoChat–nhắntinmãhóavàkýsốRSAvớithưviệnsốlớntựxâydựng . . 21
+Đềtài08. ShareKey–saolưubímậttheolượcđồngưỡngShamir . . . . . . . . . . . . . 22
+Đềtài09. CodeGuard–xácthựcmãđịnhdanhvàmãpháthiện,sửalỗi . . . . . . . . . . 24
+Đềtài10. ComplexityLab–phòngthínghiệmđovànhậndạngđộphứctạp . . . . . . . . 25
+Đềtài11. RecurSolver–giảicôngthứctruyhồicólờigiảitừngbước . . . . . . . . . . . 27
+NhómC.LÝTHUYẾTTỔHỢP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
+Đềtài12. TimeTabler–hệthốngxếpthờikhóabiểuhọckỳ . . . . . . . . . . . . . . . . 30
+Đềtài13. RouteOpt–tốiưutuyếngiaohàngnhiềuxe . . . . . . . . . . . . . . . . . . . 31
+Đềtài14. BudgetSel–lựachọndanhmụcdựándướiràngbuộcngânsách . . . . . . . . 33
+Đềtài15. PassAudit–đánhgiáchínhsáchmậtkhẩubằngphépđếm . . . . . . . . . . . . 35
+Đềtài16. PairTest–sinhbộcakiểmthửtổhợp𝑡-wise . . . . . . . . . . . . . . . . . . . 36
+Đềtài17. ExamGen–sinhđềthihoánvịvàsơđồchỗngồichốnggianlận . . . . . . . . 38
+NhómD.LÝTHUYẾTĐỒTHỊ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+Đềtài18. ViRoute–tìmđườngđôthịtrêndữliệuOpenStreetMap . . . . . . . . . . . . . 40
+Đềtài19. EpiNet–môphỏnglâynhiễmvàchiếnlượctiêmchủngtrênmạng . . . . . . . 41
+Đềtài20. ExamSched–lậplịchthivàphânphòngthi . . . . . . . . . . . . . . . . . . . 43
+Đềtài21. SNA-Insight–phântíchmạngxãhộivàpháthiệncộngđồng . . . . . . . . . . 44
+Đềtài22. NetGuard–đánhgiáđộvữngchắccủahạtầngmạng . . . . . . . . . . . . . . 46
+Đềtài23. MatchHub–ghépcặpthựctậpvàphânphòngkýtúcxá . . . . . . . . . . . . . 47
+Đềtài24. CleanRoute–lộtrìnhxevệsinhmôitrường(bàitoánngườiđưathư) . . . . . . 49
+Đềtài25. FreqPlan–phânbổkênhtầnsốchomạngkhôngdây . . . . . . . . . . . . . . 51
+1
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Đềtài26. ProjectCPM–quảnlýtiếnđộdựántheophươngphápđườnggăng . . . . . . . 52
+Đềtài27. EvacFlow–lậpkếhoạchsơtánbằngluồngtheothờigian . . . . . . . . . . . . 54
+Đềtài28. DeadlockWatch–pháthiệnbếtắcbằngđồthịchờ . . . . . . . . . . . . . . . . 55
+Đềtài29. DepResolver–phângiảiphụthuộcgóiphầnmềm . . . . . . . . . . . . . . . . 57
+NhómE.LÝTHUYẾTCÂY . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+Đềtài30. ZipLab–côngcụnéntệpHuffmanvàLZ77 . . . . . . . . . . . . . . . . . . . 59
+Đềtài31. FiberNet–thiếtkếmạngcápquangliêntỉnh . . . . . . . . . . . . . . . . . . . 60
+Đềtài32. ExplainTree–hệhỗtrợquyếtđịnhbằngcâyquyếtđịnhcógiảithích . . . . . . 61
+Đềtài33. CalcTree–máytínhbiểuthứcvàđạohàmkýhiệu . . . . . . . . . . . . . . . . 62
+Đềtài34. ViType–gợiýtừvàkiểmtrachínhtảtiếngViệt . . . . . . . . . . . . . . . . . 63
+NhómF.ĐẠISỐLOGIC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 65
+Đềtài35. LogicSynth–trìnhtổnghợpmạchlogictổhợp . . . . . . . . . . . . . . . . . . 65
+Đềtài36. CPU8Sim–môphỏngbộxửlý8bittừcổnglogic . . . . . . . . . . . . . . . . 66
+Đềtài37. EquivCheck–kiểmchứngtươngđươngmạchsốbằngSATvàBDD . . . . . . 67
+NhómG.ĐỀTÀILIÊNNGÀNH . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 69
+Đềtài38. EpiSurface–đồthịbềmặtproteinvàsinhvùngứngviênliênthông. . . . . . . 69
+Đềtài39. EpiPortfolio–tốiưudanhmụckiểmchứngepitope . . . . . . . . . . . . . . . 70
+Đềtài40. CoverCity–tốiưuvịtrítrạmdịchvụđôthịtheobaophủbềnvững . . . . . . . 71
+Phụlục 74
+A.Cấutrúcbáocáobàitậplớn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+B.Phiếuđăngkýđềtài . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+C.Tàiliệuthamkhảo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+2
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+1. Quy định chung
+1.1.
+3
+Mục đích của bài tập lớn
+Bài tập lớn là học phần đánh giá tổng hợp, yêu cầu sinh viên vận dụng các cấu trúc và phương pháp của
+toán rời rạc để xây dựng một sản phẩm phần mềm hoàn chỉnh, sử dụng được (ứng dụng web, ứng dụng
+di động, ứng dụng máy tính để bàn hoặc thư viện kèm giao diện lập trình). Khác với bài tập chương vốn
+kiểm tra từng kỹ năng riêng lẻ, mỗi đề tài ở đây đi trọn chuỗi
+bài toán thực tiễn ⟶ mô hình rời rạc ⟶ thuật toán có chứng minh
+⟶ sản phẩm phần mềm ⟶ đánh giá thực nghiệm.
+1.2. Chuẩn đầu ra được đánh giá
+Sau khi hoàn thành bài tập lớn, sinh viên có khả năng:
+CLO1
+Mô hình hóa một bài toán thực tiễn bằng các cấu trúc rời rạc (logic, tập hợp, quan hệ, hàm, cấu
+hình tổ hợp, đồ thị, cây, hàm Boole) với định nghĩa hình thức, ký hiệu nhất quán.
+CLO2
+Lựa chọn, cài đặt và chứng minh tính đúng đắn của thuật toán, kể cả hình thức hóa chứng minh
+bằng trợ lý chứng minh Lean 4; phân tích độ phức tạp thời gian và bộ nhớ bằng ký hiệu tiệm cận;
+nhận biết cận dưới và độ khó của bài toán.
+CLO3
+Xây dựng sản phẩm phần mềm có kiến trúc rõ ràng, trong đó lõi thuật toán do nhóm tự cài đặt,
+được kiểm thử và có thể tái lập.
+CLO4
+Thiết kế và thực hiện thực nghiệm đánh giá; đối chiếu lý thuyết với số liệu đo; diễn giải kết quả
+trong đúng phạm vi bằng chứng.
+CLO5
+Viết báo cáo khoa học, trình bày và bảo vệ kết quả; làm việc nhóm và tuân thủ liêm chính học
+thuật.
+1.3. Tổ chức thực hiện
+• Mỗi nhóm gồm 3–4 sinh viên, đăng ký một đề tài. Trong một lớp, mỗi đề tài được giao cho tối đa
+một nhóm; nhóm đăng ký trước được ưu tiên.
+• Đối tượng: sinh viên năm thứ hai đã có nền tảng lập trình tốt. Vì vậy mức yêu cầu của bộ đề được
+đặt cao hơn một bài tập lớn nhập môn: thuật toán vượt ra ngoài phạm vi giáo trình, dữ liệu thực tế
+ở quy mô lớn, đối sánh với cài đặt tham chiếu mạnh và hình thức hóa định lý bằng Lean 4 (yêu cầu
+M6, R8, R9). Bộ đề cũng không quy định mốc thời gian trung gian; nhóm tự lập kế hoạch và chủ
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+động tiến độ. Lộ trình thực hiện gồm bốn giai đoạn theo trình tự logic (Bảng1); mỗi giai đoạn có
+sảnphẩmđầuraxácđịnh,đượclưutrongkhomãnguồnvànộpkèmhồsơcuối.
+• MỗinhómcómộtkhomãnguồnGit,ghirõlịchsửđónggópcủatừngthànhviên. Lịchsửcommit
+làmộtcăncứđểxácđịnhđiểmcánhân.
+Bảng1. Lộtrìnhthựchiệnbàitậplớn(khônggắnmốcthờigian)
+Giaiđoạn Sảnphẩmđầura
+GĐ1. Đềcương Đềcương2–3trang: phátbiểubàitoán,môhìnhtoánsơbộ,kiếntrúcphầnmềm,kế
+hoạchdữliệu,bảngphâncông.
+GĐ2. Lõithuậttoán Môhìnhtoánhoànchỉnh;lõithuậttoánchạyđượctrêndữliệunhỏ;bộkiểmthửđối
+chứngvớiphươngphápvétcạn.
+GĐ3. Sảnphẩmthửnghiệm Bảnthửnghiệm(beta)củasảnphẩmcógiaodiện; kếtquảthựcnghiệmsơbộ; bản
+nhápbáocáo.
+GĐ4. Hoànthiệnvàbảovệ Hồsơhoànchỉnh(mục1.6);trìnhbày15phút,demotrựctiếpvàvấnđáp10phút.
+1.4. Yêucầuchungvềtoánhọc
+Mỗibáocáobắtbuộcđápứngcácyêucầusau,ápdụngchomọiđềtài:
+M1. Phátbiểuhìnhthức
+Xácđịnhdữliệuvào,dữliệura,biếnquyếtđịnh,ràngbuộcvàhàmmụctiêu(nếucó)bằngkýhiệu
+toánhọc. Mỗiđốitượngthựctiễnphảiđượcánhxạrõràngtớimộtđốitượngtoánhọc.
+M2. Tínhđúngđắn
+Chứngminhtínhđúngcủacácthuậttoánlõibằngbấtbiếnvònglặp,quynạp(yếu,mạnhhoặctheo
+cấutrúc)hoặclậpluậntraođổiđốivớithuậttoánthamlam. Cácđịnhlýkinhđiểnđượctríchdẫn
+cónguồnvàphátbiểuđầyđủgiảthiết.
+M3. Độphứctạp
+Phântíchđộphứctạpthờigianvàbộnhớtrongtrườnghợpxấunhất;vớibàitoánNP-khó,nêukết
+quảvềđộkhóvàhệquảcủanóđốivớithiếtkếthuậttoán.
+M4. Chấtlượngnghiệm
+Với bài toán tối ưu, phân biệt nghiệm tối ưu đã chứng nhận và nghiệm khả thi tốt nhất tìm được.
+Khi dùng phương pháp xấp xỉ, nhánh cận hoặc bộ giải, báo cáo cận dưới 𝐿𝐵, cận trên 𝑈𝐵 và
+khoảng cách gap = (𝑈𝐵 −𝐿𝐵)/max(10−9,|𝐿𝐵|) đối với bài toán cực đại (đảo vai trò hai cận
+đốivớibàitoáncựctiểu),cùngthờigianchạyvàđiềukiệndừng.
+M5. Phạmvikếtluận
+Phânbiệtbaloạikếtquả: (a)mệnhđềđãchứngminh;(b)kếtquảtínhtoántrêndữliệuthửnghiệm;
+(c) nhận định cần kiểm chứng thêm. Không suy rộng kết quả trên dữ liệu minh họa thành khẳng
+địnhvềhiệuquảthựctế.
+M6. Kiểmchứnghìnhthức
+HìnhthứchóabằngLean4(theoPhụlụcBcủagiáotrình)ítnhấtmộtđịnhlýthenchốtcủađềtài,
+gồmcảphátbiểuvàchứngminh, khôngcònsorry. Mỗiđềtàigợiýmộtđịnhlýứngviêntrong
+phầnYêucầuvềthuậttoánvàchứngminh;nhómđượcchọnđịnhlýkháccóđộkhótươngđương
+nếu giảng viên đồng ý. Tệp Lean được kiểm tra tự động trong quy trình tích hợp liên tục (R9).
+Khuyến khích chứng minh tính đúng của chính hàm cài đặt (viết bằng Lean) thay vì chỉ chứng
+minhđịnhlýtoánhọc.
+4
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+M7. Cậndướivàđộkhó
+Vớibàitoántrungtâmcủađềtài, nêucậndướiđãbiết(vềđộphứctạp, vềtỷsốxấpxỉhoặctính
+NP-khó)vàchứngminhítnhấtmộtkếtquảloạinày,hoặcgiảithíchvìsaothuậttoánđãcàiđặtlà
+tốiưutiệmcận.
+1.5. Yêucầuchungvềsảnphẩmphầnmềm
+R1. Lõithuậttoántựcàiđặt
+CácthuậttoánđượcnêutrongmụcYêucầuvềthuậttoáncủađềtàiphảidonhómtựcàiđặt. Thư
+việncósẵn(NetworkX,SymPy,PySAT,OR-Tools,PuLP/HiGHS,scikit-learn,…)chỉđượcdùng
+làmlờigiảiđốichứngđểkiểmtrakếtquả,hoặcchocácthànhphầnkhôngthuộclõi(giaodiện,vẽ
+biểuđồ,đọctệp,bảnđồnền).
+R2. Kiếntrúctáchlớp
+Tách biệt ba lớp: (i) thư viện lõi (khuyến nghị Python, theo quy ước mã nguồn của giáo trình);
+(ii)lớpdịchvụ(RESTAPI,vídụFastAPIhoặcFlask);(iii)lớpgiaodiện(web: React,Vuehoặc
+Streamlit; di động: Flutter hoặc React Native; máy tính để bàn: Qt/PySide). Có thể dùng ngôn
+ngữkhácnếuđượcgiảngviênchấpthuậnkhiduyệtđềcương.
+R3. Kiểmthử
+Cókiểmthửđơnvịcholõithuậttoán(độphủnhánh củalõitốithiểu85%); kiểmthửđốichứng
+vớivétcạnhoặclờigiảithamchiếutrêndữliệunhỏ;kiểmthửthuộctính(property-basedtesting,
+vídụHypothesis)bắtbuộcchomọibấtbiếntoánhọcđãchứngminhởmụcM2;kiểmthửđộtbiến
+(mutationtesting)trênítnhấtmộtmô-đunlõi,báocáotỷlệđộtbiếnbịpháthiện.
+R4. Táilập
+CótệpREADMEhướngdẫncàiđặt; tệpkhaibáophụthuộccóphiênbản; tậplệnhchạylạitoànbộ
+thực nghiệm; khuyến khích đóng gói bằng Docker. Mọi bộ sinh dữ liệu ngẫu nhiên phải có hạt
+giống(seed)cốđịnh.
+R5. Dữliệu
+Dữliệudùngtrongđềtàiphảighirõnguồn,giấyphépvàngàytruycập. Khôngthuthậphoặccông
+bốdữliệucánhânkhichưacósựđồngý;dữliệunhạycảmphảiđượcẩndanhhoặcthaybằngdữ
+liệutổnghợp.
+R6. Khảdụng
+Sảnphẩmcógiaodiệnchongườidùngcuối,xửlýđượcdữliệuvàosaiđịnhdạngmàkhôngdừng
+độtngột,hiểnthịkếtquảkèmgiảithích(bướctính,chứngnhận,trựcquanhóa).
+R7. Triểnkhai
+Sảnphẩmđượctriểnkhaiởdạngcóthểtruycậpđểdemo(máychủcủanhóm,dịchvụđámmây
+miễnphíhoặctệpcàiđặt),hoặcchạyđượcbằngmộtlệnhtừmãnguồn.
+R8. Hiệunăng
+Đo hiệu năng có hệ thống: lặp đủ số lần, báo cáo trung vị và khoảng tứ phân vị, ghi rõ cấu hình
+máy. Dùng công cụ phân tích (profiler) để xác định điểm nóng và trình bày ít nhất một vòng tối
+ưucósốliệutrước/sau(cấutrúcdữliệutốthơn, càiđặtphầnnóngbằngngônngữbiêndịchnhư
+C++,Rust,hoặcCython/Numba,songsonghóa). Phảiđạtcácngưỡngquymôvàthờigiannêuở
+mụcDữliệuvàtiêuchínghiệmthucủađềtài.
+R9. Quytrìnhkỹthuật
+Khomãcó quytrìnhtích hợpliên tục(vídụ GitHubActions) tựđộngchạy kiểmthử, đođộphủ,
+kiểmtrakiểutĩnh(mypy, TypeScripthoặctươngđương)vàkiểmtratệpLean. Mọithayđổivào
+nhánhchínhđiquayêucầuhợpnhất(pullrequest)cóítnhấtmộtthànhviênkhácduyệt.
+5
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+1.6. Hồsơnộpkhihoànthành
+(1) Báocáo dạngPDF,25–40trang, theo cấu trúcở PhụlụcA, soạnbằng LATEXhoặc Wordtheo mẫu
+củakhoa.
+(2) Mãnguồn: đườngdẫnkhoGitvàbảnnéntạithờiđiểmnộp;gắnthẻphiênbảnv1.0.
+(3) Sảnphẩmchạyđược: địachỉtruycậphoặctệpcàiđặt,kèmtàikhoảndemonếucó.
+(4) Videodemokhôngquá5phút,trìnhbàyluồngsửdụngchínhvàmộtcakiểmchứngtínhđúng.
+(5) Slidebảovệvàbảngphâncôngcóchữkýxácnhậncủacácthànhviên.
+1.7. Thangđánhgiá
+ĐiểmnhómđượctínhtheoBảng2. Điểmcá nhânbằngđiểmnhómnhânhệ sốđónggóp𝛼 ∈ [0,5; 1,1],
+xác định qua vấn đáp, bảng phân công và lịch sử commit. Mỗi thành viên phải giải thích được mô hình
+toánvàphầnmãlõidomìnhphụtrách.
+Bảng2. Tiêuchívàtrọngsốđánhgiá
+Tiêuchí Trọngsố Mứctốt(8,5–10) Mứcchưađạt(<5)
+Môhìnhtoánvàchứng 25% Phát biểu hình thức đầy đủ; chứng Mô tả bằng lời, thiếu định nghĩa;
+minh(CLO1,CLO2) minhchặtchẽ,nêurõgiảthiết;định chứngminhsaihoặcbỏtrống.
+lý then chốt được kiểm chứng bằng
+Lean4.
+Thuậttoánvàđộphức 20% Tự cài đặt đầy đủ, kể cả thuật toán Gọithưviệnthaycholõi;khôngphân
+tạp(CLO2) nâng cao; phân tích tiệm cận đúng tíchđộphứctạp.
+vàkhớpsốliệuđo; đạtngưỡnghiệu
+năngcủađề.
+Sảnphẩmphầnmềm 25% Chạy ổn định, giao diện rõ ràng, có Khôngchạyđượchoặcchỉcómãrời
+(CLO3) giảithíchkếtquả;kiếntrúctáchlớp; rạc,khôngcógiaodiện.
+triểnkhaiđược.
+Kiểmthửvàthực 15% Kiểm thử đối chứng và thuộc tính; Khôngcókiểmthử;sốliệukhôngtái
+nghiệm(CLO4) thực nghiệm có thiết kế, có tái lập; lậpđược.
+diễngiảiđúngphạmvi.
+Báocáovàbảovệ 15% Báo cáo đúng cấu trúc, trích dẫn Báo cáo sơ sài; không trả lời được
+(CLO5) chuẩn;trìnhbàymạchlạc;trảlờivấn câuhỏivềphầnviệccủamình.
+đápchínhxác.
+CáchạngmụcHướngmởrộng trongtừngđềtàicótínhchấtnghiêncứu, khôngbắtbuộc, đượccộngtối
+đa1,0điểmnhưngtổngđiểmkhôngvượtquá10. ThiếuphầnhìnhthứchóaLean4(M6)thìđiểmtiêuchí
+Mô hình toán và chứng minh không vượt quá 6,0; không đạt ngưỡng quy mô ở mục Dữ liệu và tiêu chí
+nghiệmthuthìđiểmtiêuchíKiểmthửvàthựcnghiệmkhôngvượtquá6,0.
+1.8. Liêmchínhhọcthuậtvàsửdụngcôngcụtrítuệnhântạo
+• Sao chép mã nguồn hoặc báo cáo của nhóm khác hay của nguồn công khai mà không trích dẫn bị
+xửlýtheoquychế;điểmbàitậplớncóthểbịhủy.
+• Đượcphépsửdụngcôngcụtrítuệnhântạotạosinhđểhỗtrợlậptrìnhvàsoạnthảo,vớiđiềukiện
+khaibáotrongphụlụcbáocáo: côngcụ,mụcđích,phầnnộidungchịuảnhhưởng. Nhómchịutrách
+nhiệmhoàntoànvềtínhđúngcủamọichứngminh,đoạnmãvàsốliệu.
+6
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+• Mọi số liệu thực nghiệm phải được tạo ra từ mã nguồn đã nộp. Số liệu không tái lập được coi là
+khônghợplệ.
+1.9. Cáchđọcmộtđềtài
+Mỗiđềtàiđượctrìnhbàytheocùngmộtkhunggồmsáuphần: Bốicảnhvàmụctiêu;Môhìnhtoánhọc
+(phátbiểuhìnhthứcgợiý,nhómđượcphépđiềuchỉnhnếulậpluậnđược);Yêucầuchứcnăng(kýhiệu
+F1,F2,…);Yêucầuvềthuậttoánvàchứngminh(kýhiệuT1,T2,…);Dữliệuvàtiêuchínghiệmthu
+(kýhiệuN1,N2,…);Hướngmởrộng. Mứcđộđượcđánhdấu★★☆☆(khá),★★★☆(khó)và★★★★
+(rấtkhó);thangnàyđãtínhđếntrìnhđộlậptrìnhcủasinhviênnămthứhai. MọimụcF,T,Nđềubắtbuộc.
+MụcHướngmởrộnggồmcácvấnđềởmứcnghiêncứu,chỉđểcộngđiểm. Nhómchọnđềmứckháphải
+hoànthànhítnhấtmộthướngmởrộngđểcóthểđạtđiểmtốiđaởtiêuchísảnphẩm. Cácmụcgiáotrình
+đượcghitheođánhsốcủagiáotrìnhToánrờirạc;kýhiệu“Epitope,Ch.𝑘”chỉchương𝑘củathuyếtminh
+chuyênđề.
+7
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+2. Danh mục 40 đề tài
+Bảng3liệtkê40đềtài,chiathànhbảynhómtheonộidungtoánhọcchủđạo. NhómA–Ftươngứngvới
+sáuchươngcủagiáotrình; nhómGgồmcácđềtàiliênngànhpháttriểntừthuyếtminhchuyênđềvềtối
+ưutrongnghiêncứuepitope. Nhiềuđềtàisửdụngkiếnthứccủanhiềuchương;cột“Mụcgiáotrình”ghi
+cácmục chủđạo. Cột“Mức” dùngthang bốnsao: ★☆☆☆cơbản, ★★☆☆khá, ★★★☆khó, ★★★★
+rấtkhó.
+Bảng3. Danhmụcđềtàibàitậplớn
+Số Tênđềtài Mụcgiáotrình Dạngsảnphẩm Mức
+NhómA.Logic,tậphợp,quanhệvàhàm
+01 LogicLab–nềntảnghọctậpvàkiểmchứng 1.1,1.2,1.4.4 Ứngdụngweb ★★☆☆
+logicmệnhđề
+02 PolicyGuard–kiểmchứngchínhsáchphân 1.2.5,1.3,1.4 Dịchvụweb+ ★★★★
+quyềntruycậpbằngSAT CLI
+03 PuzzleSAT–giảivàsinhcâuđốlogicbằng 1.2.4–1.2.5,3.7 Ứngdụngdiđộng ★★★☆
+quydẫnvềSAT
+04 ViSearch–máytìmkiếmvănbảntiếngViệt 1.5,1.5.6,5.3.3 Ứngdụngweb ★★★☆
+vớichỉmụcngược
+05 CurriPath–lậplộtrìnhhọctậptheoquanhệ 1.6.5,1.6.7,4.3.4 Ứngdụngweb ★★★☆
+tiênquyết
+06 DupDetect–pháthiệntàiliệutrùnglặpvà 1.6.6,1.7.5,3.6.1 Dịchvụweb ★★★★
+hợpnhấtbảnghi
+NhómB.Thuậttoán,sốhọcvàđộphứctạp
+07 CryptoChat–nhắntinmãhóavàkýsốRSA 2.3,2.3.5,2.5 Ứngdụngweb/di ★★★★
+vớithưviệnsốlớntựxâydựng động
+08 ShareKey–saolưubímậttheolượcđồ 2.3.2–2.3.3,3.3 Ứngdụngdiđộng ★★★☆
+ngưỡngShamir
+09 CodeGuard–xácthựcmãđịnhdanhvàmã 1.1.4,2.3,6.1 Thưviện+API ★★☆☆
+pháthiện,sửalỗi web
+10 ComplexityLab–phòngthínghiệmđovà 2.2,2.5,2.7.3 Ứngdụngweb ★★☆☆
+nhậndạngđộphứctạp
+11 RecurSolver–giảicôngthứctruyhồicólời 2.7.3–2.7.4,3.5 Ứngdụngweb ★★★☆
+giảitừngbước
+NhómC.Lýthuyếttổhợp
+12 TimeTabler–hệthốngxếpthờikhóabiểuhọc 3.1,3.7.3,4.6.2 Ứngdụngweb ★★★★
+kỳ
+13 RouteOpt–tốiưutuyếngiaohàngnhiềuxe 3.8.4,4.5 Ứngdụngweb+ ★★★★
+bảnđồ
+14 BudgetSel–lựachọndanhmụcdựándưới 3.8.1–3.8.3 Ứngdụngweb ★★★☆
+ràngbuộcngânsách
+15 PassAudit–đánhgiáchínhsáchmậtkhẩu 3.1–3.4 Ứngdụngweb+ ★★☆☆
+bằngphépđếm tiệníchtrình
+duyệt
+(tiếptrangsau)
+8
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Số Tênđềtài Mụcgiáotrình Dạngsảnphẩm Mức
+16 PairTest–sinhbộcakiểmthửtổhợp𝑡-wise 3.2,3.6.1,3.7.2 CôngcụCLI+ ★★★☆
+web
+17 ExamGen–sinhđềthihoánvịvàsơđồchỗ 3.2,3.4.3,3.7,4.6.2 Ứngdụngweb ★★★☆
+ngồichốnggianlận
+NhómD.Lýthuyếtđồthị
+18 ViRoute–tìmđườngđôthịtrêndữliệu 4.5,4.5.6 Ứngdụngweb+ ★★★★
+OpenStreetMap bảnđồ
+19 EpiNet–môphỏnglâynhiễmvàchiếnlược 4.1,4.3,4.3.3 Ứngdụngweb ★★★☆
+tiêmchủngtrênmạng
+20 ExamSched–lậplịchthivàphânphòngthi 4.6.2,4.7,4.8 Ứngdụngweb ★★★☆
+21 SNA-Insight–phântíchmạngxãhộivàphát 4.2,4.3,4.3.3 Bảngđiềukhiển ★★★☆
+hiệncộngđồng web
+22 NetGuard–đánhgiáđộvữngchắccủahạ 4.3.3,4.7.2 Ứngdụngweb ★★★☆
+tầngmạng
+23 MatchHub–ghépcặpthựctậpvàphânphòng 4.1.4,4.8 Ứngdụngweb ★★★☆
+kýtúcxá
+24 CleanRoute–lộtrìnhxevệsinhmôitrường 4.4.1,4.5,4.8 Ứngdụngweb+ ★★★★
+(bàitoánngườiđưathư) bảnđồ
+25 FreqPlan–phânbổkênhtầnsốchomạng 4.6.2,3.7.3 Ứngdụngweb ★★★☆
+khôngdây
+26 ProjectCPM–quảnlýtiếnđộdựántheo 4.3.4,4.5,1.6.7 Ứngdụngweb ★★☆☆
+phươngphápđườnggăng
+27 EvacFlow–lậpkếhoạchsơtánbằngluồng 4.7 Ứngdụngweb ★★★★
+theothờigian
+28 DeadlockWatch–pháthiệnbếtắcbằngđồthị 4.3.2,4.3.4 Côngcụgiámsát ★★☆☆
+chờ
+29 DepResolver–phângiảiphụthuộcgóiphần 4.3.4,1.2.5 CôngcụCLI+ ★★★★
+mềm web
+NhómE.Lýthuyếtcây
+30 ZipLab–côngcụnéntệpHuffmanvàLZ77 5.2.3 Ứngdụngmáy ★★☆☆
+tính
+31 FiberNet–thiếtkếmạngcápquangliêntỉnh 5.4,4.3.3 Ứngdụngweb+ ★★☆☆
+bảnđồ
+32 ExplainTree–hệhỗtrợquyếtđịnhbằngcây 5.2.2,5.2.3 Ứngdụngweb ★★☆☆
+quyếtđịnhcógiảithích
+33 CalcTree–máytínhbiểuthứcvàđạohàmký 5.3.2–5.3.3,2.7 Ứngdụngweb/di ★☆☆☆
+hiệu động
+34 ViType–gợiýtừvàkiểmtrachínhtảtiếng 5.1,5.2.1,5.3 Tiệníchbàn ★★☆☆
+Việt phím/web
+NhómF.Đạisốlogic
+35 LogicSynth–trìnhtổnghợpmạchlogictổ 6.2,6.3,6.4.1 Ứngdụngweb ★★☆☆
+hợp
+36 CPU8Sim–môphỏngbộxửlý8bittừcổng 6.4.2,2.3.2 Ứngdụngweb ★★★☆
+logic
+(tiếptrangsau)
+9
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Số Tênđềtài Mụcgiáotrình Dạngsảnphẩm Mức
+37 EquivCheck–kiểmchứngtươngđươngmạch 6.4.3,6.4.4,1.2.5 CôngcụCLI+ ★★★☆
+sốbằngSATvàBDD web
+NhómG.Đềtàiliênngành
+38 EpiSurface–đồthịbềmặtproteinvàsinh 4.1–4.3,4.7;Epitope Ứngdụngweb3D ★★★☆
+vùngứngviênliênthông Ch.3,5
+39 EpiPortfolio–tốiưudanhmụckiểmchứng 1.5,3.8;Epitope Ứngdụngweb ★★★☆
+epitope Ch.6–7
+40 CoverCity–tốiưuvịtrítrạmdịchvụđôthị 3.8,4.5;Epitope Ứngdụngweb+ ★★★☆
+theobaophủbềnvững Ch.6 bảnđồ
+10
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+3. Nội dung chi tiết các đề tài
+NHÓMA. LOGIC,TẬPHỢP,QUANHỆVÀHÀM
+ĐỀTÀI01
+LogicLab–nềntảnghọctậpvàkiểmchứnglogicmệnhđề
+Nộidunggiáotrình: 1.1Logicmệnhđề;1.2Tươngđươnglogic,dạngchuẩntắc,SAT;1.4.4Phângiải
+Dạngsảnphẩm: Ứngdụngwebhọctậptươngtác
+Côngnghệgợiý: Python(lõi),FastAPI;ReacthoặcStreamlit
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Sinh viên năm thứ nhất thường gặp khó khăn khi biến đổi công thức mệnh đề, kiểm tra tương đương và
+đưavềdạngchuẩntắc. Cáccôngcụtrựctuyếnhiệncóphầnlớnchỉchođápsốmàkhôngcholờigiảicó
+lýdo. Mụctiêucủađềtàilàxâydựngmộtứngdụngwebnhậncôngthứcdongườidùngnhập,sinhbảng
+chânlý,chứngminhtươngđươngtừngbướctheobảngluậtlogiccủagiáotrìnhvàkiểmtratínhthỏađược
+bằngthuậttoánDPLL.
+2. Môhìnhtoánhọc
+Tậpcôngthứcℱtrêntậpbiến𝑃 = {𝑝 ,…,𝑝 }đượcđịnhnghĩađệquy: mọi𝑝 ∈ 𝑃 vàcáchằng⊤,⊥
+1 𝑛 𝑖
+thuộcℱ;nếu𝜑,𝜓 ∈ ℱthì¬𝜑,(𝜑∧𝜓),(𝜑∨𝜓),(𝜑 → 𝜓),(𝜑 ↔ 𝜓),(𝜑⊕𝜓)thuộcℱ. Mộtphépgán
+làhàm𝑣 ∶ 𝑃 → {0,1},mởrộngduynhấtthành𝑣̂∶ ℱ → {0,1}. Haicôngthứctươngđương,𝜑 ≡ 𝜓,khi
+vàchỉkhi𝑣(̂ 𝜑) = 𝑣(̂ 𝜓)vớimọi𝑣,tứclà𝜑 ↔ 𝜓làhằngđúng. BàitoánSAT:cho𝜑ởdạngCNF,xácđịnh
+có tồn tại 𝑣 với 𝑣(̂ 𝜑) = 1 hay không. Một bác bỏ phân giải của tập mệnh đề 𝑆 là dãy mệnh đề kết thúc
+bằngmệnhđềrỗng,mỗimệnhđềthuộc𝑆 hoặclàhợpgiảicủahaimệnhđềđứngtrước;đâylàchứngchỉ
+kiểmtrađượcđộclậpchokếtluận“khôngthỏađược”.
+3. Yêucầuchứcnăng
+F1. BộphântíchcúphápnhậncôngthứctheocảkýhiệutoánhọcvàkýhiệuASCII,tuânthủthứtựưu
+tiênởmục1.1.3;báolỗicúphápkèmvịtrí.
+F2. Vẽcâycúpháp;sinhbảngchânlý;phânloạicôngthức(hằngđúng,hằngsai,thỏađược).
+F3. Kiểmtra𝜑 ≡ 𝜓;khikhôngtươngđương,đưaraphépgánphảnvídụ.
+F4. BiếnđổivềDNF,CNFvàdạngchuẩntắchoàntoàn;hiểnthịtừngbước,mỗibướcghitênluậtđãáp
+dụng(DeMorgan,phânphối,hấpthụ,…);tìmDNFtốithiểu.
+F5. Kiểmtrasuyluận𝜑 ,…,𝜑 ⊨ 𝜓bằngphângiải;hiểnthịcâyphângiảidẫntớimệnhđềrỗng. Mọi
+1 𝑘
+kếtluậnUNSATcủaDPLLkèmmộtbácbỏphângiải.
+F6. Logicvịtừtrênmiềnhữuhạn(mục1.3): khaibáomiềnvàbảnggiátrịvịtừ;tínhgiátrịchânlýcủa
+mệnhđềcólượngtừlồngnhau,khisaithìđưaraphảnvídụởtừngtầnglượngtừ.
+F7. Xuất lời giải tương đương từng bước thành tệp Lean 4 (mỗi bước áp dụng một bổ đề ứng với luật
+logic),đượcLeankiểmtrakhônglỗivàkhôngchứasorry.
+F8. Chếđộluyệntập: sinhngẫunhiênbàitậptheođộkhó,chấmtựđộnglờigiảingườihọcnhập.
+4. Yêucầuvềthuậttoánvàchứngminh
+11
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T1. Càiđặtbộphântíchcúphápđệquyxuốngtheovănphạmcóưutiên;chứngminhvănphạmkhông
+nhậpnhằng.
+T2. CàiđặtDPLLvớilantruyềnđơnvị(hailiteraltheodõi)vàluậtbiếnthuầnnhất. Chứngminhtính
+đúngvàtínhđầyđủcủaDPLLbằngquynạptheosốbiếnchưagán; chứngminhcâytìmkiếmcủa
+DPLLtrênCNFkhôngthỏađượcchuyểnđượcthànhbácbỏphângiảidạngcây.
+T3. Cài đặt phép biến đổi Tseitin sinh CNF có kích thước 𝒪(|𝜑|), thỏa được đồng thời với 𝜑. Chứng
+minhtínhchấtnàyvàgiảithíchvìsaoCNFtươngđương(khôngdùngbiếnphụ)cóthểcókíchthước
+mũ.
+T4. Chứngminh tính đúng đắn và tính đầy đủ bác bỏ của phép phân giải (quy nạptheo số biến). Định
+lýđúngđắnlàứngviêntựnhiênchohìnhthứchóaLean4(ứngviênM6).
+T5. TốithiểuhóaDNFbằngQuine–McCluskey: chứngminhmọiDNFtốithiểutheosốliteralchỉgồm
+nguyên nhân nguyên tố; bước chọn là bài toán phủ tập, giải chính xác bằng nhánh cận và xấp xỉ
+𝑑
+bằng thuật toán tham lam, chứng minh tỷ số 𝐻(𝑑) = ∑ 1/𝑖, với 𝑑 là số minterm lớn nhất mà
+𝑖=1
+mộtnguyênnhânnguyêntốphủ(Chvátal1979).
+T6. MãhóanguyênlýDirichletPHP𝑛+1 thànhCNF;trìnhbàyđịnhlýHaken(1985)vềđộdàimũcủa
+𝑛
+mọibácbỏphângiảichohọcôngthứcnàyvàsuyra,nhờT2,cậndướimũchosốnútcủaDPLL.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Toànbộluậtởmục1.2.2đượckiểmchứngtựđộngbằngbảngchânlý;ítnhất200lờigiảisinhngẫu
+nhiênđượcxuấtsangLean4vàđềuquakiểmtra.
+N2. KếtquảtrùngvớiMiniSat(quaPySAT)trêntoànbộcácbộ3-SATngẫunhiênuf20–uf100,uuf50–
+uuf100củaSATLIB;thờigiantrungvịtrênuf100, uuf100dưới5giâymỗibài; báocáotỷlệthời
+gian và số nút so với MiniSat. Mọi chứng chỉ UNSAT được một bộ kiểm tra độc lập (không dùng
+chungmãvớibộgiải)chấpnhận.
+N3. Thínghiệmchuyểnphavới𝑛 ∈ {50,75,100},tỷlệmệnhđề/biếntừ3đến6,nhậnxétquanhtỷlệ
+4,26;vẽsốnútDPLLtrênPHP𝑛+1,𝑛 ≤ 10,theothanglog.
+𝑛
+N4. DNFtốithiểuđượckiểmchứngvétcạntrênmọihàm4biến;trên200hàmngẫunhiênđến10biến,
+sốliteralkhônglớnhơnvàthờigiankhôngchậmquá2lầnsovớisympy.logic.SOPform.
+N5. Lờigiảitừngbướcđượcítnhất30ngườihọcthửđánhgiávềtínhdễhiểubằngphiếukhảosátngắn.
+6. Hướngmởrộng
+▷ Dùng ROBDD (Bryant 1986) làm dạng chuẩn tắc để kiểm tra tương đương; nghiên cứu ảnh hưởng
+củathứtựbiếnvàheuristicsắpxếplạiđộng(Rudell1993).
+▷ Hiệuchỉnhđộkhóbàitậptừdữliệulàmbàibằngmôhìnhphảnhồicâuhỏi(IRT).
+ĐỀTÀI02
+PolicyGuard–kiểmchứngchínhsáchphânquyềntruycậpbằngSAT
+Nộidunggiáotrình: 1.2.5BàitoánSATvàứngdụng;1.3Vịtừvàlượngtừ;1.4Suyluận
+Dạngsảnphẩm: Dịchvụwebvàcôngcụdònglệnhchoquảntrịhệthống
+Côngnghệgợiý: Python; FastAPI; React; lõi CDCL bằng C++ hoặc Rust; PySAT chỉ dùng để đối
+chứng
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+12
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+1. Bốicảnhvàmụctiêu
+Hệthốngthôngtincủadoanhnghiệp,bệnhviệnhaytrườnghọcquảnlýquyềntruycậptheovaitrò(RBAC)
+bằnghàngtrămquytắc. Khiquytắcđượcthêmdầnquanhiềunăm,xuấthiệnmâuthuẫn(mộtquytắccho
+phép,quytắckháccấm),quytắcthừavàlỗhổngphântáchnhiệmvụ(mộtngườivừalậpvừaduyệtchứng
+từ). Đềtàixâydựngcôngcụđọctậpchínhsách,chuyểnthànhcôngthứclogicvàtrảlờitựđộngcáccâu
+hỏikiểmchứng. ĐâylàpháttriểnđầyđủcủaDựán1.1tronggiáotrình.
+2. Môhìnhtoánhọc
+Cho các tập hữu hạn: người dùng 𝑈, vai trò 𝑅, tài nguyên 𝑂, thao tác 𝐴. Chính sách gồm các vị từ
+has(𝑢,𝑟),perm(𝑟,𝑜,𝑎)vàquytắcdạng
+∀𝑢∀𝑜 (has(𝑢,𝑟 )∧attr(𝑜,“tàichính”) → ¬access(𝑢,𝑜,ghi)),
+1
+quy tắc phân tách nhiệm vụ ¬∃𝑢(has(𝑢,𝑟 ) ∧ has(𝑢,𝑟 )). Trên miền hữu hạn, mỗi nguyên tử nền
+1 2
+access(𝑢,𝑜,𝑎) là một biến mệnh đề; tập chính sách trở thành công thức Φ. Các câu hỏi kiểm chứng
+đượcquyvềSAT:(i)Φthỏađược(chínhsáchnhấtquán); (ii)Φ∧access(𝑢,𝑜,𝑎)thỏađược(yêucầucó
+thểđượccấp);(iii)Φ ⊨ 𝜓khivàchỉkhiΦ∧¬𝜓khôngthỏađược. KhiΦkhôngthỏađược,cầntìmtậpcon
+mâuthuẫntốitiểu(MUS)Φ′ ⊆ Φ: Φ′ khôngthỏađượcvàmọitậpconthựcsựcủaΦ′ thỏađược. MUS
+được xét theo nhóm mệnh đề ứng với quy tắc gốc. Đối ngẫu của MUS là tập hiệu chỉnh tối tiểu (MCS)
+Γ ⊆ Φ: Φ∖ΓthỏađượcvàkhôngtậpconthựcsựnàocủaΓcótínhchấtnày. Kýhiệu#Φlàsốmôhình
+củaΦ;tỷlệ#(Φ∧access(𝑢,𝑜,𝑎))/#Φđođộ“rộng”củaquyềnkhimộtphầncấuhìnhchưacốđịnh.
+3. Yêucầuchứcnăng
+F1. Ngônngữđặctảchínhsáchdạngvănbản(hoặcnhậptừtệpJSON/YAML)cókiểmtracúpháp;trình
+soạnthảocótômàucúpháp.
+F2. Nhập một tập con của chính sách IAM dạng JSON hoặc của XACML 3.0 (Permit/Deny, deny-
+overrides,permit-overrides)trêntậptàinguyênhữuhạn;ghirõphầnchuẩnkhônghỗtrợ.
+F3. Nềnhóa(grounding)quytắccólượngtừtrênmiềnhữuhạn,chỉsinhthànhphầnliênquantớitruy
+vấn;hiểnthịsốbiếnvàsốmệnhđềsinhra.
+F4. Kiểm tra nhất quán; khi mâu thuẫn, hiển thị MUS bằng chính các quy tắc gốc mà quản trị viên đã
+viết;liệtkêcácMUSvàMCS(phươngánsửatốitiểu).
+F5. Truy vấn “ai có thể thực hiện thao tác 𝑎 trên tài nguyên 𝑜?” và “quy tắc nào là thừa?” (quy tắc 𝜌
+thừakhiΦ∖{𝜌} ⊨ 𝜌),dùngSATgiatăngthayvìdựnglạibộgiải.
+F6. So sánh hai phiên bản chính sách: liệt kê các yêu cầu truy cập được cấp ở phiên bản này nhưng bị
+từchốiởphiênbảnkia;địnhlượngchênhlệchbằngđếmmôhình.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhtínhđúngcủaphépnềnhóa: Φcómôhìnhtrênmiềnđãchokhivàchỉkhicôngthức
+nềnhóathỏađược;đánhgiákíchthướccôngthứctheo|𝑈|,|𝑅|,|𝑂|,|𝐴|vàđộsâulượngtừ. Chứng
+minh: nếuΦ = Φ ∧Φ vớitậpbiếnrờinhauvàΦ thỏađượcthìΦ ⊨ 𝜓 ⟺ Φ ⊨ 𝜓vớimọi𝜓
+1 2 2 1
+chỉchứabiếncủaΦ .
+1
+T2. Cài đặt bộ giải CDCL (học mệnh đề theo UIP thứ nhất, hai literal theo dõi, VSIDS, khởi động lại,
+giảđịnhchoSATgiatăngtheoEénvàSörensson2003). Chứngminhmệnhđềhọcđượclàhệquả
+logiccủatậpmệnhđềbanđầu(ứngviênM6).
+T3. Trích MUS bằng xóa dần và bằng QuickXplain (Junker 2004); chứng minh tính tối tiểu, phân tích
+sốlầngọibộgiải. Chứngminhđốingẫutậpchạm(Reiter1987): MUSđúnglàcáctậpchạmtốitiểu
+củahọMCSvàngượclại;liệtkêMUS/MCStheoMARCO(Liffitonvàcộngsự2016).
+13
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T4. Cài đặt bộ đếm mô hình chính xác dựa trên DPLL với phân rã thành phần và bộ nhớ đệm (theo
+sharpSAT, Thurley 2006). Chứng minh #(Φ ∧Φ ) = #Φ ⋅#Φ khi tập biến rời nhau và phép
+1 2 1 2
+biếnđổiTseitinvớiđịnhnghĩahaichiềubảotoànsốmôhình;nêukếtquả#SATlà#P-đầyđủ(Valiant
+1979).
+T5. Chứngminhquydẫncâuhỏi(iii)vềSATdựatrênđịnhlýsuydiễnngữnghĩaởmục1.4.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Bộdữliệutổnghợpmôphỏngmộttrườngđạihọc: tốithiểu2000ngườidùng,50vaitrò,5000tài
+nguyên,600quytắc,càicắm30mâuthuẫnđãbiết;côngcụpháthiệnđủ30mâuthuẫnvàmọiMUS
+báorađềutốitiểu.
+N2. Dữliệucôngkhai: cácbộgánquyềndùngtrongkhaiphávaitrò(vídụhealthcare,domino,fire‐
+wall1;Enevàcộngsự2008)bổsungràngbuộcphântáchnhiệmvụ,vàítnhất50chínhsáchIAM
+mẫucôngkhai.
+N3. Kết quả SAT/UNSAT trùng với MiniSat (qua PySAT) trên mọi ca kiểm thử. Trên ít nhất 100 bài
+chuẩncôngkhai(SATLIB,SATCompetition)màMiniSatgiảidưới10giây,bộgiảicủanhómgiải
+đượcítnhất80%trong100giâymỗibài,thờigiantrungvịkhôngquá10lầnMiniSat.
+N4. Số mô hình trùng với sharpSAT hoặc d4 trên ít nhất 100 công thức. Trên bộ dữ liệu lớn nhất, truy
+vấnđơncóthờigiantrungvịdưới0,5giây,phânvị95dưới3giây.
+6. Hướngmởrộng
+▷ SửachínhsáchvớisốthayđổinhỏnhấtbằngMaxSATcótrọngsố;sosánhvớiRC2(Ignatievvàcộng
+sự2019).
+▷ Thuộc tính số và thời gian bằng SMT, theo hướng công cụ Zelkova (Backes và cộng sự 2018); đối
+chứngbằngZ3.
+ĐỀTÀI03
+PuzzleSAT–giảivàsinhcâuđốlogicbằngquydẫnvềSAT
+Nộidunggiáotrình: 1.2.4Dạngchuẩntắc;1.2.5SAT;3.7Bàitoánliệtkê,quaylui
+Dạngsảnphẩm: Ứngdụngdiđộng(Android/iOS)vàphiênbảnweb
+Côngnghệgợiý: FlutterhoặcReactNative;lõiPython/Dart
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+CáccâuđốSudoku,Nonogram,Kakuro,StarBattlephổbiếntrongứngdụnggiảitrívàgiáodục. Bàitoán
+giảitổngquátcủanhiềuloạicâuđốnàylàNP-đầyđủ,nhưngcácbộgiảiSAThiệnđạixửlýtốtcáctrường
+hợpthựctế. Đềtàixâydựngứngdụngdiđộngcóthểgiải,kiểmtratínhduynhấtcủalờigiảivàsinhcâu
+đốmớicóđộkhóđiềuchỉnhđược.
+2. Môhìnhtoánhọc
+VớiSudoku 𝑛2 ×𝑛2 (thôngthường 𝑛 = 3), dùngbiến 𝑥 , nghĩalà ô(𝑟,𝑐) chứachữ số 𝑑, tổngcộng
+𝑟,𝑐,𝑑
+𝑛6 biến. Cácràngbuộc: mỗiôcóítnhấtmộtchữsố,⋁ 𝑥 ;mỗiôcónhiềunhấtmộtchữsố,mỗichữ
+𝑑 𝑟,𝑐,𝑑
+sốxuấthiệnđúngmộtlầntrongmỗihàng,cột,khối. Ràngbuộc“nhiềunhấtmột”AMO(𝑦 ,…,𝑦 )cóthể
+1 𝑘
+mãhóatheocặp,⋀ (¬𝑦 ∨¬𝑦 ),với(𝑘)mệnhđề,hoặcmãhóatuầntựSinzvới𝒪(𝑘)mệnhđềvà𝑘−1
+𝑖<𝑗 𝑖 𝑗 2
+biếnphụ. CâuđốcólờigiảiduynhấtkhivàchỉkhiΦ∧¬𝜎khôngthỏađược,trongđó𝜎làhộicácliteral
+14
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+củalờigiảiđãtìmđược. Vớilướiđầyđủ𝐺,tậpô𝑈 làtậpkhôngthểtránhnếutồntạilướihợplệ𝐺′ ≠ 𝐺
+khác𝐺đúngtrêncácôcủa𝑈.
+3. Yêucầuchứcnăng
+F1. Nhậpcâuđốbằnggiaodiệnchạm;hỗtrợtốithiểubốnloạicâuđố,trongđócóSudoku,Nonogram
+vàStarBattle(ràngbuộc“đúng𝑘”).
+F2. Nhậndạnglướitừảnhchụpngaytrênthiếtbị(pháthiệnlưới,hiệuchỉnhphốicảnh,nhậndạngchữ
+số);ngườidùngxácnhậntrướckhigiải.
+F3. Giảicâuđốvàhiểnthịlờigiải; chếđộgợiýtừngbướctheocáccấpsuyluậnởT5, mỗibướckèm
+lýdo.
+F4. Kiểmtratínhduynhấtcủalờigiải;nếukhôngduynhất,chỉrahailờigiảikhácnhau.
+F5. Sinhcâuđốmớicólờigiảiduynhất,phânloạiđộkhótheocấpsuyluậncầnthiết;chomộtlướiđầy
+đủ,tìmcâuđốcóítgợiýnhấtcóthể.
+F6. Lưulịchsử,thốngkêthờigiangiảicủangườichơi.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhtínhđúngcủamãhóa: tậplờigiảicủacâuđốsongánhvớitậpmôhìnhcủaΦ(nguyên
+lýsongánh,mục3.1.2).
+T2. ChứngminhmãhóatuầntựSinzbiểudiễnđúngràngbuộcAMOvàtổngquáthóacho“nhiềunhất
+𝑘”;sosánhsốmệnhđềvớimãhóatheocặp.
+T3. Cài đặt ba bộ giải: quay lui có heuristic MRV, DPLL trên CNF, và thuật toán X với dancing links
+(Knuth2000)chophủchínhxác;chứngminhthaotácgỡ–khôiphụcnúttrảcấutrúcvềđúngtrạng
+tháitrước;sosánhsốnútduyệt.
+T4. Thuậttoánsinhcâuđố: bắtđầutừlướiđầyđủngẫunhiên,xóadầngợiýkhitínhduynhấtcònđược
+bảotoàn. Chứngminhthuậttoándừngvàcâuđốsinhracólờigiảiduynhất,tốitiểutheobaohàm.
+T5. Cấpsuyluận: lantruyềnđơnvị;thămdòliteralthấtbại;lặphaimức. Chứngminhmỗicấpchỉsuy
+rahệquảlogiccủaΦvàsosánhvớicácquytắcsuyluậncủangườichơi.
+T6. Chứng minh: tập ô gợi ý 𝑆 (mang giá trị lấy từ 𝐺) xác định duy nhất 𝐺 khi và chỉ khi 𝑆 giao mọi
+tậpkhôngthểtránhcủa𝐺(ứngviênM6);dùngkếtquảnàytìmcâuđốítgợiýbằngliệtkêtậpchạm
+cócắttỉa(theoMcGuire,TugemannvàCivario2014).
+T7. ChứngminhbàitoánhoànthiệnSudoku𝑛2×𝑛2 làNP-đầyđủquaphépquydẫntừhoànthiệnhình
+vuôngLatinh(Colbourn1984)theoYatovàSeta(2003).
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Giải đúng 100% bộ Sudoku 17 gợi ý công khai của G. Royle (khoảng 49000 câu đố) và ít nhất
+200Nonogramtừmộtkhocôngkhai(vídụwebpbn.com). Trênmáytính,bộgiảinhanhnhấtkhông
+chậmquá2lầnquytrìnhthamchiếu(mãhóaCNFrồigiảibằngMiniSatquaPySAT);trênđiệnthoại
+tầmtrung,trungbìnhdưới0,1giâymỗiSudoku.
+N2. Mọicâuđốsinhrađượckiểmchứngduynhấtlờigiảibằngmộtbộgiảiđộclập. Với20lướilấytừ
+bộ17gợiý,tìmđượccâuđố17gợiýchoítnhấtmộtnửasốlướitrong1giờmỗilưới.
+N3. Nhận dạng đúng toàn bộ lưới trên ít nhất 95% của 200 ảnh tự chụp; báo cáo tương quan hạng
+Spearmangiữacấpđộkhóvàthờigiangiảicủaítnhất30ngườichơithử.
+6. Hướngmởrộng
+15
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+▷ TáilậpkếtquảđếmsốlướiSudoku9×9(FelgenhauervàJarvis2006)vàsốlướikhácnhauvềbản
+chấtbằngbổđềBurnside(RussellvàJarvis2006).
+▷ Táilậpbộkiểmtrakhôngtồntạicâuđố16gợiý(McGuirevàcộngsự2014)trênmộtmẫulưới.
+ĐỀTÀI04
+ViSearch–máytìmkiếmvănbảntiếngViệtvớichỉmụcngược
+Nộidunggiáotrình: 1.5 Tập hợp và phép toán; 1.5.6 Biểu diễn tập hợp trên máy tính; 5.3.3 Cây biểu
+thức
+Dạngsảnphẩm: Ứngdụngwebtìmkiếmtàiliệunộibộ
+Côngnghệgợiý: Python; lõi chỉ mục có thể viết bằng Rust/C++; FastAPI; Vue/React; SQLite cho
+siêudữliệu
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Cáccơquan,thưviệnvàdoanhnghiệpcókhovănbảnnộibộ(côngvăn,quychế,luậnvăn)cầntìmkiếm
+nhanh theo từ khóa và biểu thức Boole. Đề tài xây dựng máy tìm kiếm cho văn bản tiếng Việt, trong đó
+toànbộphépxửlýtruyvấnlàcácphéptoántậphợptrêndanhsáchtàiliệu. ĐâylàpháttriểncủaDựán
+1.2tronggiáotrình.
+2. Môhìnhtoánhọc
+Cho tập tài liệu 𝐷 = {𝑑 ,…,𝑑 } và từ điển 𝑇. Chỉ mục ngược là hàm 𝐼 ∶ 𝑇 → 2𝐷, 𝐼(𝑡) = {𝑑 ∈ 𝐷 ∶
+1 𝑁
+𝑡 ∈ 𝑑}. TruyvấnBoole𝑞 đượcđịnhnghĩađệquy: mộttừ𝑡cókếtquả𝐼(𝑡);⟦𝑞 AND𝑞 ⟧ = ⟦𝑞 ⟧∩⟦𝑞 ⟧;
+1 2 1 2
+⟦𝑞 OR𝑞 ⟧ = ⟦𝑞 ⟧∪⟦𝑞 ⟧;⟦NOT𝑞⟧ = 𝐷∖⟦𝑞⟧. Biểudiễn2𝐷 bằngdanhsáchđãsắpxếphoặcbằngxâu
+1 2 1 2
+bitđộdài𝑁. Đểxếphạng,dùngtrọngsốtfidf(𝑡,𝑑) = tf(𝑡,𝑑)⋅log(𝑁/|𝐼(𝑡)|)hoặcBM25;vớiđiểmcộng
+tính score(𝑑,𝑞) = ∑ 𝑤(𝑡,𝑑), các cận trên 𝑈 = max 𝑤(𝑡,𝑑) cho phép bỏ qua tài liệu không thể lọt
+𝑡∈𝑞 𝑡 𝑑
+vàotop-𝑘. Truyvấnchịulỗithaytừ𝑡bằng{𝑡′ ∈ 𝑇 ∶ ed(𝑡,𝑡′) ≤ 𝛿},vớiedlàkhoảngcáchLevenshtein.
+3. Yêucầuchứcnăng
+F1. Nạpkhovănbản(PDF,DOCX,TXT);táchâmtiết,chuẩnhóadấuthanhvàUnicodetiếngViệt;hỗ
+trợtìmkiếmcódấuvàkhôngdấu.
+F2. TruyvấnBoolevớiAND,OR,NOT,dấungoặcvàcụmtừchínhxác(dùngchỉmụcvịtrí);hiểnthị
+câytruyvấn.
+F3. XếphạngkếtquảtheoTF–IDFvàBM25,trảvềtop-𝑘bằngthuậttoáncócắttỉa;tríchđoạnvănbản
+chứatừkhóavàtôsáng.
+F4. Tìm kiếm chịu lỗi chính tả với 𝛿 ∈ {1,2}, coi lỗi dấu thanh là phép sửa chi phí thấp (dùng chung
+mô-đunvớiĐềtài34nếucó).
+F5. Cậpnhậtchỉmụctăngdầnkhithêmhoặcxóatàiliệu.
+F6. Mô-đunđánhgiá: tínhPrecision@𝑘,MAP,nDCG@𝑘trênbộtruyvấncónhãn;trangquảntrịthống
+kêkíchthướcchỉmụcvàphânbốthờigiantruyvấn.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Càiđặtphépgiao, hợp, hiệutrêndanhsáchđãsắpxếpvớiđộphứctạp𝒪(|𝐴|+|𝐵|); chứngminh
+tínhđúngbằngbấtbiếnvònglặp(ứngviênM6). Càiđặtphépgiaobằngtìmkiếmnhảy(galloping)
+khi|𝐴| ≪ |𝐵|vàphântíchđộphứctạp𝒪(|𝐴|log(|𝐵|/|𝐴|)).
+T2. Càiđặtbiểudiễnbitsetvàsosánhthựcnghiệmvớidanhsáchđãsắpxếptheomậtđộcủatập.
+16
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T3. TốiưutruyvấnbằngluậtDeMorganvàthứtựgiaotheokíchthướctăngdần;chứngminhphéptối
+ưugiữnguyênngữnghĩatruyvấn.
+T4. NéndanhsáchtàiliệubằngmãkhoảngcáchVBytevàbằngElias–Fano(Elias1974; Vigna2013);
+chứngminhElias–Fanobiểudiễn𝑛sốtăngdầntrong[0,𝑢)bằngkhôngquá2𝑛+𝑛⌈log (𝑢/𝑛)⌉bit;
+2
+tìmphầntửnhỏnhất≥ 𝑥trựctiếptrêndữliệunén.
+T5. CàiđặtWAND(Brodervàcộngsự2003)chotruyvấntop-𝑘;chứngminhWANDtrảvềđúngtop-𝑘
+nhưđánhgiávétcạn(vớiquytắcpháhòacốđịnh).
+T6. ChứngminhkhoảngcáchLevenshteinlàmetric;càiđặtcâyBK(BurkhardvàKeller1973)vàchứng
+minhphépcắttỉatheobấtđẳngthứctamgiáckhôngbỏsóttừnàotrongbánkính𝛿.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Khotốithiểu100000vănbảntiếngViệtthựctếcógiấyphépsửdụng(vídụtậpconWikipediatiếng
+Việt,vănbảnquyphạmphápluậtcôngkhai).
+N2. KếtquảBooletrùngvớitínhvétcạntrên2000truyvấnngẫunhiên;WANDtrùngvớiđánhgiávét
+cạntrên1000truyvấn.
+N3. Truy vấn Boole trung vị dưới 10 ms; top-10 trung vị dưới 30 ms, phân vị 95 dưới 200 ms. So với
+Lucene(quaPyserini)cùngbộtáchtừvàthamsốBM25: thờigiantrungvịkhôngchậmquá5lần,
+chỉ mục nén không lớn quá 1,5 lần; báo cáo số bit mỗi phần tử của VByte, Elias–Fano và Roaring
+bitmap.
+N4. Ítnhất50truyvấncónhãndohaingườigánđộclập(báocáohệsốkappa);nDCG@10khôngthấp
+hơnLuceneBM25quá0,02.
+6. Hướngmởrộng
+▷ TìmkiếmlaiBM25vàvectơnhúngvớichỉmụcHNSW(MalkovvàYashunin2020).
+▷ ChỉmụcFM(FerraginavàManzini2000)chotìmchuỗicontùyý;sosánhvớichỉmụcngược.
+ĐỀTÀI05
+CurriPath–lậplộtrìnhhọctậptheoquanhệtiênquyết
+Nộidunggiáotrình: 1.6.5Baođóng,thuậttoánWarshall; 1.6.7Quanhệthứtự,sơđồHasse; 4.3.4Đồ
+thịcóhướng
+Dạngsảnphẩm: Ứngdụngwebchosinhviênvàphòngđàotạo
+Côngnghệgợiý: Python;FastAPI;Reactvớithưviệnvẽđồthị(Cytoscape.js/D3)
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Chươngtrìnhđàotạođạihọccóhàngchụchọcphầnvớiquanhệtiênquyết. Sinhviênhọcchậmtiếnđộ,
+học vượt hoặc chuyển ngành cần một lộ trình hợp lệ và ngắn nhất; phòng đào tạo cần kiểm tra chương
+trìnhcóquanhệtiênquyếtvòngtrònhaykhông. ĐềtàipháttriểnDựán1.3củagiáotrìnhthànhmộtứng
+dụnghoànchỉnh.
+2. Môhìnhtoánhọc
+Chotậphọcphần𝐶 vàquanhệ𝑅 ⊆ 𝐶 ×𝐶,(𝑎,𝑏) ∈ 𝑅 nghĩalà𝑎làtiênquyếttrựctiếpcủa𝑏. Chương
+trìnhhợplệkhibaođóngbắccầu𝑅+ khôngcóphầntử(𝑎,𝑎);khiđó𝑅∗ = 𝑅+∪Δ làmộtquanhệthứ
+𝐶
+tựbộphậnvàsơđồHasselàrútgọnbắccầucủa𝑅. Mộtlộtrìnhlàhàm𝑠 ∶ 𝐶′ → {1,…,𝐻}trêntậphọc
+17
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+phầncònphảihọc𝐶′thỏa(𝑎,𝑏) ∈ 𝑅+ ⇒ 𝑠(𝑎) < 𝑠(𝑏)và|𝑠−1(ℎ)| ≤ 𝑘,∑ tc(𝑐) ≤ 𝐿vớimọihọc
+𝑐∈𝑠−1(ℎ)
+kỳℎ. Mụctiêu: cựctiểu𝐻. Ràngbuộcsonghành𝑄 ⊆ 𝐶 ×𝐶 đòihỏi𝑠(𝑎) ≤ 𝑠(𝑏)vớimọi(𝑎,𝑏) ∈ 𝑄;
+nhómtựchọn(𝐺 ,𝑚 )đòihỏi𝐶′ chứađúng𝑚 họcphầncủa𝐺 . Mỗihọcphần𝑐cungcấptậpkỹnăng
+𝑗 𝑗 𝑗 𝑗
+𝐾(𝑐);địnhhướngnghềnghiệpđượcchobởitậpkỹnăngmụctiêu𝐾∗.
+3. Yêucầuchứcnăng
+F1. Nhậpchươngtrìnhđàotạo(tệpCSV/Excel),kiểmtravòngtiênquyếtvàchỉrachutrìnhcụthểnếu
+có.
+F2. VẽsơđồHassetheotầng;tômàuhọcphầnđãhọc,đủđiềukiệnhọc,chưađủđiềukiện.
+F3. Nhậpbảngđiểmcủasinhviên,sinhlộtrìnhtốiưuvớigiớihạnsốhọcphầnvàsốtínchỉmỗikỳ;xét
+họcphầnchỉmởởkỳchẵnhoặclẻ,ràngbuộcsonghànhvànhómtựchọn(chọnhọcphầntựchọn
+đồngthờivớixếplịch).
+F4. Gợi ý học phần tự chọn theo định hướng nghề nghiệp: chọn tập học phần phủ 𝐾∗ với tổng tín chỉ
+nhỏnhất;hiểnthịđồthịhọcphần–kỹnăng.
+F5. Phântíchảnhhưởng: nếutrượthọcphần𝑐 thìtốtnghiệpchậmbaonhiêukỳ.
+F6. XuấtlộtrìnhraPDF;phânquyềntàikhoảnsinhviênvàcánbộđàotạo.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtthuậttoánWarshall(𝒪(𝑛3))vàphiênbảnbitset;baođóngvàrútgọnbắccầutrênDAGtheo
+thứ tự tô pô ngược bằng phép hợp bitset; sắp xếp tô pô Kahn và DFS. Chứng minh: một đồ thị có
+hướngcóthứtựtôpôkhivàchỉkhikhôngcóchutrình(ứngviênM6).
+T2. Khi𝑘 = ∞,chứngminhsốhọckỳtốithiểubằngsốđỉnhtrênđườngđidàinhấttrongDAGvàtính
+bằngquyhoạchđộngtheothứtựtôpô.
+T3. Với giới hạn 𝑘 học phần mỗi kỳ, bài toán là lập lịch có ràng buộc thứ tự 𝑃 |prec,𝑝 = 1|𝐶 ,
+𝑗 max
+NP-khókhi𝑘làmộtphầncủadữliệuvào(Ullman1975). CàiđặtthuậttoánCoffman–Graham(tối
+ưukhi𝑘 = 2), heuristicdanhsáchtheođộdàiđườngđicònlạivànhánhcậnchodữliệunhỏ; báo
+cáocậndướimax(đườngdàinhất,⌈|𝐶′|/𝑘⌉).
+T4. Khibỏràngbuộctínchỉ,chứngminhmọilịchdanhsách(khôngđểtrốngchỗkhicònhọcphầnsẵn
+sàng) có số học kỳ không quá (2−1/𝑘) lần tối ưu (Graham 1966); đo tỷ số thực nghiệm của các
+heuristic.
+T5. CàiđặtthuậttoánHu(1961)vàchứngminhnótốiưukhiquanhệtiênquyếtlàrừngcâyhướngvào
+(mỗihọcphầnlàtiênquyếttrựctiếpcủanhiềunhấtmộthọcphần); suyratrườnghợprừnghướng
+rabằngđảochiềulịch.
+T6. Gợi ý tự chọn là bài toán phủ tập có trọng số, NP-khó: chứng minh thuật toán tham lam đạt tỷ số
+𝐻(𝑑)với𝑑 = max |𝐾(𝑐)|(Chvátal1979);giảichínhxácbằngquyhoạchnguyênchodữliệunhỏ.
+𝑐
+T7. ChứngminhrútgọnbắccầucủamộtDAGlàduynhất.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Ápdụngchoítnhấtbốnchươngtrìnhđàotạothựctếcôngkhaicủaítnhấthaitrường;đốichiếusố
+họckỳtốithiểuvớikếhoạchđàotạochuẩn.
+N2. Trên1000bộdữliệungẫunhiênvới|𝐶′| ≤ 30,nhánhcậnchonghiệmtrùngvớitốiưucủaCP-SAT
+(GoogleOR-Tools);báocáotỷlệđạttốiưuvàsailệchlớnnhấtcủatừngheuristic,đốichiếuvớicận
+Graham;thuậttoánHuđạttốiưutrênmọirừngcâythửnghiệm. Báocáotỷsốlớnnhấtcủagợiýtự
+chọnthamlamsovớitốiưutrên200bộdữliệu.
+18
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N3. TrênDAGtổnghợp5000đỉnhvà25000cạnh, baođóngvàrútgọnbắccầuhoàntấtdưới60giây
+vànhanhhơnítnhất10lầncáchàmtươngứngcủaNetworkX.
+6. Hướngmởrộng
+▷ Lậplộtrìnhdướibấtđịnh: xácsuấttrượtướclượngtừdữliệu,môhìnhquátrìnhquyếtđịnhMarkov,
+cựctiểukỳvọngsốhọckỳ.
+▷ Lộtrìnhđamụctiêu(sốhọckỳ,cânbằngtải,sởthích): xâydựngvàtrựcquanhóabiênPareto.
+ĐỀTÀI06
+DupDetect–pháthiệntàiliệutrùnglặpvàhợpnhấtbảnghi
+Nộidunggiáotrình: 1.6.6Quanhệtươngđươngvàphânhoạch;1.7.5Hàmbăm;3.6.1NguyênlýDirich-
+let
+Dạngsảnphẩm: Dịchvụwebvàgiaodiệnkiểmtratrùnglặp
+Côngnghệgợiý: Python(lõibămvectơhóabằngNumPyhoặcviếtbằngRust);FastAPI;React;Redis
+(tùychọn)
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Kho luận văn, cơ sở dữ liệu khách hàng hay hệ thống tin tức thường chứa nhiều bản gần trùng nhau. So
+sánhtừngcặptrên𝑁 tàiliệutốnΘ(𝑁2)phépsosánh,khôngkhảthikhi𝑁 lêntớihàngtriệu. Đềtàixây
+dựngdịchvụpháthiệngầntrùnglặpdựatrêncáchàmbămcótínhchấtxácsuất,rồigomcácbảnghitrùng
+thànhlớptươngđươngđểhợpnhất.
+2. Môhìnhtoánhọc
+Mỗitàiliệu𝑑đượcbiểudiễnbằngtập𝑘-shingle𝑆(𝑑). ĐộtươngtựJaccard𝐽(𝐴,𝐵) = |𝐴∩𝐵|/|𝐴∪𝐵|.
+Vớihoánvịngẫunhiên𝜋 củavũtrụ, ℎ (𝐴) = min 𝜋(𝑥)thỏaPr[ℎ (𝐴) = ℎ (𝐵)] = 𝐽(𝐴,𝐵). Chữ
+𝜋 𝑥∈𝐴 𝜋 𝜋
+kýMinHashgồm𝑚 = 𝑏𝑟 giátrị,chiathành𝑏 dải,mỗidải𝑟 hàng;haitàiliệucóđộtươngtự𝑠trởthành
+cặpứngviênvớixácsuất1−(1−𝑠𝑟)𝑏. Quanhệ“gầntrùng”∼ ,𝐴 ∼ 𝐵 ⟺ 𝐽(𝐴,𝐵) ≥ 𝜏,phảnxạ,
+𝜏 𝜏
+đốixứngnhưngkhôngbắccầu;dịchvụdùngbaođóngbắccầucủanóđểthuđượcquanhệtươngđương
+vàphânhoạchtậptàiliệuthànhcáccụm. Vớivectơtrọngsố𝑢 ∈ ℝ𝑑,SimHashdùngℎ (𝑢) = sign(𝑟⋅𝑢),
+𝑟
+𝑟cócácthànhphầnchuẩnđộclập. Vớimãnguồn,winnowingbămmọi𝑘-gramtokenvàchọngiátrịnhỏ
+nhấttrongmỗicửasổ𝑤giátrịliêntiếplàmvântay.
+3. Yêucầuchứcnăng
+F1. Tảilênkhotàiliệuhoặcbảngbảnghi(họtên,địachỉ,sốđiệnthoại);chuẩnhóavănbảntiếngViệt.
+F2. Truyvấn“tìmcáctàiliệutươngtựvớitàiliệunày”vớingưỡng𝜏 dongườidùngchọn,theoJaccard
+(MinHash)hoặccosin(SimHash).
+F3. Gom cụm toàn bộ kho; hiển thị từng cụm, cặp có độ tương tự thấp nhất trong cụm và đề xuất bản
+ghiđạidiện.
+F4. KiểmtranhanhmộtphầntửđãcótrongkhohaychưabằngbộlọcBloom.
+F5. Kiểmtratrùnglặpbàitậplậptrình: chuẩnhóamãnguồnPython,C/C++thànhchuỗitoken(bỏchú
+thích,thaytênđịnhdanh),lấyvântaybằngwinnowing.
+F6. Giaodiệnhiểnthịhaitàiliệuhoặchaibàinộpcạnhnhau,tôsángphầntrùng.
+4. Yêucầuvềthuậttoánvàchứngminh
+19
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T1. Chứng minh Pr[ℎ (𝐴) = ℎ (𝐵)] = 𝐽(𝐴,𝐵) và công thức xác suất ứng viên 1−(1−𝑠𝑟)𝑏; chọn
+𝜋 𝜋
+(𝑏,𝑟)chongưỡng𝜏 vàvẽđườngcongchữS.DùngbấtđẳngthứcHoeffdingchứngminhPr[|𝐽−̂ 𝐽| ≥
+𝜀] ≤ 2𝑒−2𝑚𝜀2 với𝑚hoánvịđộclập.
+T2. Càiđặthọhàmbămℎ (𝑥) = ((𝑎𝑥+𝑏) mod 𝑝) mod 𝑀 thaychohoánvịngẫunhiên;chứngminh
+𝑎,𝑏
+họnàyphổquát(CartervàWegman1979), giảithíchvìsaođiềuđókhôngkéotheotínhmin-wise
+màMinHashcần(Brodervàcộngsự2000)vàđođộlệchcủa𝐽.̂
+T3. CàiđặtbộlọcBloom;chứngminhxácsuấtdươngtínhgiảxấpxỉ(1−𝑒−𝑘𝑛/𝑚)𝑘 vàgiátrị𝑘tốiưu
+𝑚 ln2. DùngnguyênlýDirichletgiảithíchvìsaovachạmbămlàkhôngtránhkhỏi.
+𝑛
+T4. Cài đặt cấu trúc hợp–tìm (union–find) với nén đường đi và hợp theo hạng; chứng minh kết quả là
+bao đóng bắc cầu của quan hệ ứng viên, tức là một phân hoạch; phát biểu “bao đóng phản xạ–đối
+xứng–bắccầulàquanhệtươngđươngnhỏnhấtchứaquanhệđãcho”làứngviênM6. Chứngminh
+∗
+cậnkhấuhao𝒪(𝑚log 𝑛)(HopcroftvàUllman1973).
+T5. Chứng minh Pr[ℎ (𝑢) = ℎ (𝑣)] = 1 − 𝜃(𝑢,𝑣)/𝜋 với 𝜃 là góc giữa hai vectơ (Charikar 2002);
+𝑟 𝑟
+chứngminhvới𝑤 = 𝑡−𝑘+1,winnowingpháthiệnmọiđoạntrùngdàiítnhất𝑡token(Schleimer,
+WilkersonvàAiken2003).
+T6. Cài đặt nối tập tương tự chính xác bằng lọc tiền tố (PPJoin, Xiao và cộng sự 2008). Chứng minh:
+vớithứtựtoàncụccốđịnh,nếu𝐽(𝐴,𝐵) ≥ 𝜏 thìtiềntốđộdài|𝐴|−⌈𝜏|𝐴|⌉+1của𝐴giaotiềntố
+tươngứngcủa𝐵. DùngkếtquảchínhxácnàylàmchuẩnđođộbaophủcủaLSH.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Khotốithiểu1000000tàiliệutiếngViệtcôngkhai,càithêmcụmgầntrùngsinhcókiểmsoát;báo
+cáođộchínhxácvàđộbaophủ;gomcụmtoànkhodưới1giờtrênmáytínhcánhân. Bộchuẩnhợp
+nhấtbảnghicónhãn(vídụDBLP–ACM,Abt–Buy;Köpcke,ThorvàRahm2010): báocáoF1.
+N2. Trên tập con 100000 tài liệu, so với PPJoin: số cặp ứng viên giảm ít nhất ba bậc độ lớn so với số
+mọicặp,độbaophủcủaLSHtại𝜏 = 0,8đạtítnhất0,95. Sovớidatasketchcùngthamsố(𝑏,𝑟):
+độbaophủchênhkhôngquá0,01,thônglượnglậpchỉmụckhôngthấphơnmộtnửa.
+N3. Với𝑛 ≥ 106 phầntử, tỷlệdươngtínhgiảcủabộlọcBloomnằmtrongsaisốtươngđối±10%so
+vớilýthuyết.
+N4. Trùnglặpmãnguồntrênmộtbộcôngkhaicónhãn(vídụSOCO,FIRE2014): F1khôngthấphơn
+JPlagquá0,05.
+6. Hướngmởrộng
+▷ Giảm bộ nhớ chữ ký bằng b-bit minwise hashing (Li và König 2010); phân tích phương sai của ước
+lượng.
+▷ Pháthiệntrùnglặptrênluồngtintứcvớicửasổthờigiantrượt,dùngbộlọccuckoo(Fanvàcộngsự
+2014).
+20
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓMB. THUẬTTOÁN,SỐHỌCVÀĐỘPHỨCTẠP
+ĐỀTÀI07
+CryptoChat–nhắntinmãhóavàkýsốRSAvớithưviệnsốlớntựxâydựng
+Nộidunggiáotrình: 2.3Thuậttoánsốhọc: Euclidmởrộng,lũythừanhanh,kiểmtranguyêntố;2.3.5
+HệmậtRSA;2.5Độphứctạp
+Dạngsảnphẩm: Ứngdụngnhắntinweb/diđộngphụcvụgiảngdạymậtmã
+Côngnghệgợiý: RusthoặcC++(lõisốlớn);Pythonchokiểmthử;WebSocket;Flutter/React
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mãhóakhóacôngkhailànềntảngcủagiaodịchđiệntử,chữkýsốvàchứngthưsố. Đềtàixâydựngtừ
+đầumộthệRSAhoànchỉnh,kểcảthưviệnsốnguyênlớn(pháttriểnDựán2.2củagiáotrình),rồidùng
+nó trong một ứng dụng nhắn tin có mã hóa đầu cuối và ký số tin nhắn. Sản phẩm có mục đích giáo dục;
+báocáophảinêurõcácđiểmkhácbiệtsovớihệthốngđạtchuẩnantoàncôngnghiệp.
+2. Môhìnhtoánhọc
+Chọn hai số nguyên tố lớn 𝑝 ≠ 𝑞, 𝑛 = 𝑝𝑞, 𝜑(𝑛) = (𝑝 −1)(𝑞 −1), 𝑒 với gcd(𝑒,𝜑(𝑛)) = 1, 𝑑 ≡ 𝑒−1
+(mod 𝜑(𝑛)). Mã hóa 𝑐 = 𝑚𝑒 mod 𝑛, giải mã 𝑚 = 𝑐𝑑 mod 𝑛. Ký số: 𝜎 = 𝐻(𝑀)𝑑 mod 𝑛, xác minh
+𝜎𝑒 ≡ 𝐻(𝑀) (mod 𝑛). Giải mã nhanh theo định lý phần dư Trung Hoa: 𝑚 = 𝑐𝑑mod(𝑝−1) mod 𝑝,
+𝑝
+𝑚 = 𝑐𝑑mod(𝑞−1) mod 𝑞, ghép 𝑚 từ (𝑚 ,𝑚 ). Phép nhân Montgomery: với 𝑁 lẻ, 𝑅 = 2𝑤ℓ > 𝑁 và
+𝑞 𝑝 𝑞
+𝑁′ ≡ −𝑁−1 (mod 𝑅),thủtụcREDCbiến𝑇 với0 ≤ 𝑇 < 𝑅𝑁 thành𝑇𝑅−1 mod 𝑁 chỉbằngphépnhân,
+phép cộng và dịch bit. Diffie–Hellman trên ℤ∗ với phần tử sinh 𝑔: hai bên công bố 𝑔𝑎, 𝑔𝑏 và cùng tính
+𝑝
+𝑔𝑎𝑏 mod 𝑝.
+3. Yêucầuchứcnăng
+F1. Thưviệnsốnguyênlớntựcàiđặt(khôngdùngsốnguyênvôhạncủangônngữởlõi): cộng,trừ,nhân
+thườngvàKaratsuba,chiacódư,lũythừamodulodùngnhânMontgomery,nghịchđảomodulo.
+F2. Sinhkhóa2048–3072bit;lưukhóabímậtđượcbảovệbằngmậtkhẩu.
+F3. Ứng dụng nhắn tin: thiết lập khóa phiên bằng Diffie–Hellman trên nhóm MODP 2048 bit (RFC
+3526)cóxácthựcbằngchữkýRSA;mãhóanộidungbằngmãkhối;kývàxácminhtừngtinnhắn.
+F4. RSA-OAEPvàchữkýtheoRFC8017(SHA-256lấytừthưviệnchuẩn),tươngthíchhaichiềuvới
+thưviệncryptography(OpenSSL).
+F5. Chế độ giảng dạy: hiển thị từng bước Euclid mở rộng, lũy thừa nhanh, Miller–Rabin, liên phân số
+trênsốnhỏ.
+F6. Mô-đuntấncôngminhhọa: Pollard𝜌với𝑛nhỏ,dùngchungmodulo,tấncôngpháttánHåstadkhi
+𝑒 = 3,tấncôngWienerkhi𝑑nhỏ,khaitháctínhđồngcấunhâncủaRSAkhôngđệm.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứng minh tính đúng của RSA với mọi 𝑚 ∈ ℤ , kể cả khi gcd(𝑚,𝑛) ≠ 1, dùng định lý Fermat
+𝑛
+nhỏvàđịnhlýphầndưTrungHoa(ứngviênM6).
+T2. Chứng minh tính đúng và độ phức tạp của Euclid mở rộng (𝒪(log𝑛) bước, theo định lý Lamé) và
+củalũythừanhanh(𝒪(log𝑒)phépnhânmodulo).
+21
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T3. PhântíchKaratsubabằngcôngthứctruyhồi𝑇(𝑛) = 3𝑇(𝑛/2)+𝒪(𝑛), suyra𝑇(𝑛) = Θ(𝑛log 2 3);
+xácđịnhthựcnghiệmngưỡngmàKaratsubanhanhhơnnhânthường.
+T4. CàiđặtMiller–Rabin;trìnhbàycậnxácsuấtsai4−𝑡 sau𝑡vòngvớicơsởngẫunhiên. Đohệsốtăng
+tốccủagiảimãCRTvàđốichiếuvớilýthuyết.
+T5. Chứng minh tính đúng của REDC (Montgomery 1985): kết quả đồng dư với 𝑇𝑅−1 modulo 𝑁 và
+nhỏhơn2𝑁 trướcphéptrừcuối. Lũythừamodulodùngchogiảimãvàkýkhôngrẽnhánhtheobit
+củasốmũbímật;giảithíchvìsao.
+T6. Cài đặt tấn công Wiener (1990): chứng minh, dựa trên định lý Legendre về liên phân số, rằng khi
+𝑞 < 𝑝 < 2𝑞 và𝑑 < 1𝑛1/4 thì𝑘/𝑑làmộtphânsốhộitụcủa𝑒/𝑛,với𝑒𝑑−𝑘𝜑(𝑛) = 1.
+3
+T7. ChỉraRSAkhôngđệmlàtấtđịnhvàcótínhđồngcấunhân,nênkhôngantoàntrướctấncôngchọn
+bản rõ và chọn bản mã; trình bày cấu trúc OAEP. Chứng minh tính đúng của tấn công Håstad (ba
+bảnmãcủacùng𝑚,𝑒 = 3,modulođôimộtnguyêntốcùngnhau).
+5. Dữliệuvàtiêuchínghiệmthu
+N1. ThưviệnsốlớnchokếtquảtrùngvớisốnguyêncủaPythontrên106phéptínhngẫunhiênđến8192
+bit,cócáccabiên(kiểmthửthuộctính).
+N2. Lũythừamodulo2048bitchậmkhôngquá10lầngmpy2.powmod(GMP)trêncùngmáy;sinhkhóa
+2048bitcóthờigiantrungvịdưới3giây.
+N3. Vượt qua toàn bộ các ca có nhãn hợp lệ/không hợp lệ của bộ véc-tơ kiểm thử Project Wycheproof
+choRSA-OAEPvàchữkýRSA;bảnmãvàchữkýtươngthíchhaichiềuvớicryptography. Chữ
+kýbịtừchốikhitinnhắnbịsửadùchỉmộtbit.
+N4. Tấn công Wiener khôi phục 𝑑 trên 100 khóa ngẫu nhiên thỏa điều kiện định lý. Báo cáo thời gian
+sinhkhóa,mãhóa,giảimãvớikhóa1024,2048,3072bit,cóvàkhôngcóCRT,Montgomery.
+6. Hướngmởrộng
+▷ Cơ chế đóng gói khóa hậu lượng tử ML-KEM (NIST FIPS 203, 2024) và lược đồ lai với Diffie–
+Hellman.
+▷ Tấncôngkênhthờigian(Kocher1996)vàkiểmđịnhthốngkêtínhhằngthờigiantheophươngpháp
+dudect(Reparazvàcộngsự2017).
+ĐỀTÀI08
+ShareKey–saolưubímậttheolượcđồngưỡngShamir
+Nộidunggiáotrình: 2.3.2Euclidmởrộng;2.3.3Sốhọcmodulo;3.3Hệsốnhịthức
+Dạngsảnphẩm: Ứngdụngdiđộngsaolưuvàkhôiphụckhóabímật
+Côngnghệgợiý: Flutter/ReactNative;lõiDart(biêndịchAOT)hoặcRust;mãQR
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mậtkhẩuchủ,khóakýsốhaykhóakhôiphụcdữliệucầnđượcsaolưusaochokhôngmộtngườigiữđơn
+lẻnàocóthểsửdụng, nhưngvẫnkhôiphụcđượckhimộtvàingườigiữbịmấtphầncủamình. Lượcđồ
+chiasẻbímậtngưỡng(𝑘,𝑛)củaShamirgiảiquyếtđúngyêucầunàybằngnộisuyđathứctrêntrườnghữu
+hạn. Đềtàixâydựngứngdụngchiabímậtthành𝑛mảnhdướidạngmãQRvàkhôiphụctừ𝑘 mảnhbất
+kỳ.
+22
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+2. Môhìnhtoánhọc
+Chọn số nguyên tố 𝑝 lớn hơn bí mật 𝑠 và lớn hơn 𝑛. Chọn ngẫu nhiên 𝑎 ,…,𝑎 ∈ ℤ , đặt 𝑓(𝑥) =
+1 𝑘−1 𝑝
+𝑠+𝑎 𝑥+⋯+𝑎 𝑥𝑘−1 ∈ ℤ [𝑥]. Mảnhthứ𝑖là(𝑖,𝑓(𝑖)),𝑖 = 1,…,𝑛. Với𝑘mảnh(𝑥 ,𝑦 ),bímậtđược
+1 𝑘−1 𝑝 𝑗 𝑗
+khôiphụcbằngnộisuyLagrange
+𝑘 𝑥
+𝑠 = 𝑓(0) = ∑𝑦 ∏ 𝑚 (mod 𝑝),
+𝑗 𝑥 −𝑥
+𝑗=1 𝑚≠𝑗 𝑚 𝑗
+trong đó phép chia là nhân với nghịch đảo modulo 𝑝 tính bằng Euclid mở rộng. Vectơ mảnh
+(𝑓(𝑥 ),…,𝑓(𝑥 )) là một từ mã Reed–Solomon (McEliece và Sarwate 1981). Trong lược đồ kiểm
+1 𝑛
+chứng Feldman, lấy số nguyên tố 𝑞 ∣ 𝑝 − 1, phần tử 𝑔 cấp 𝑞 trong ℤ∗, 𝑓 ∈ ℤ [𝑥]; người chia công bố
+𝑝 𝑞
+𝐶 = 𝑔𝑎 𝑗 mod 𝑝(𝑎 = 𝑠)vàngườigiữmảnh(𝑖,𝑦 )kiểmtra
+𝑗 0 𝑖
+𝑘−1
+𝑔𝑦 𝑖 ≡ ∏𝐶𝑖𝑗 (mod 𝑝).
+𝑗
+𝑗=0
+3. Yêucầuchứcnăng
+F1. Nhậpbímậtdạngvănbảnhoặctệp; chọn(𝑘,𝑛); sinh𝑛mảnhdướidạngmãQRvàchuỗivăn bản
+cómãkiểmtra.
+F2. Khôiphụcbímậtbằngcáchquét𝑘mãQRbấtkỳ;pháthiệnmảnhbịhỏnghoặcthuộcbộchiakhác.
+Khicónhiềuhơn𝑘mảnh,sửađượcvàchỉracácmảnhbịsửađổi(T5).
+F3. Haichếđộsốhọc: khốitrênℤ với𝑝từ61bitđến521bit,vàtheobytetrên𝔽 (𝑛 ≤ 255)chotệp
+𝑝 28
+lớn.
+F4. ChiasẻcóthểkiểmchứngtheoFeldman: ngườigiữkiểmtramảnhvớicáccamkếtcôngkhaitrước
+khilưu. Làmmớiđịnhkỳcácmảnhmàkhôngđổibímật(proactivesecretsharing);từchốikếthợp
+mảnhkhácphiênbản.
+F5. Chếđộminhhọa: với𝑘−1mảnh,hiểnthịrằngmọigiátrịbímậtđềutươngthíchvớimộtđathức.
+F6. Cấutrúctruycậpcótrọngsố: ngườigiữquantrọngnhậnnhiềumảnhhơn;hiểnthịsốtổhợpngười
+giữđủđiềukiệnkhôiphục.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứng minh: qua 𝑘 điểm có hoành độ phân biệt trên một trường tồn tại duy nhất một đa thức bậc
+nhỏhơn𝑘(dùngđịnhthứcVandermondehoặcsốnghiệmcủađathứctrêntrường);ứngviênM6.
+T2. Chứngminhtínhbímậthoànhảo: với𝑘−1mảnhbấtkỳ,mỗigiátrị𝑠′ ∈ ℤ ứngvớiđúngmộtđa
+𝑝
+thứctươngthích,nênphânphốicủa𝑠khôngđổikhibiếtcácmảnhđó.
+T3. Phântíchđộphứctạpnộisuy𝒪(𝑘2)phéptoántrêntrường;càiđặtEuclidmởrộngvàlũythừanhanh
+trênsốlớn;càiđặt𝔽 bằngbảnglog/mũ,chứngminh𝑥8+𝑥4+𝑥3+𝑥+1bấtkhảquytrên𝔽 .
+28 2
+T4. Đếmsốtậpngườigiữđủđiềukiệnkhôiphụctrongcấutrúccótrọngsốbằnghệsốnhịthứcvàquy
+hoạchđộng.
+T5. GiảimãBerlekamp–Welch: tìm𝐸 đơnkhởibậc𝑒và𝑄bậcnhỏhơn𝑘+𝑒thỏa𝑦 𝐸(𝑥 ) = 𝑄(𝑥 )
+𝑖 𝑖 𝑖
+vớimọi𝑖. Chứngminhkhisốmảnhsaikhôngquá𝑒và𝑛 ≥ 𝑘+2𝑒thìhệcónghiệmvàmọinghiệm
+cho𝑄/𝐸 = 𝑓.
+T6. ChứngminhtínhđúngcủaphépkiểmtraFeldman(1987)vàrằngmảnhkhôngnằmtrênđathứcđã
+camkếtbịpháthiện;giảithíchvìsaotínhbímậtchỉcònlàtínhtoán(𝑔𝑠đượccôngkhai)vàsosánh
+vớilượcđồPedersen(1991).
+23
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T7. Làmmớichủđộng(Herzbergvàcộngsự1995): mỗingườigiữ𝑖chiasẻmộtđathứcngẫunhiên𝛿
+𝑖
+bậcnhỏhơn𝑘với𝛿 (0) = 0. Chứngminhbímậtkhôngđổivàcáchệsốbậcdươngcủađathứcmới
+𝑖
+phânbốđều,độclậpvớiđathứccũ,khiítnhấtmột𝛿 đượcchọnngẫunhiênđều.
+𝑖
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Vớimọi(𝑘,𝑛),2 ≤ 𝑘 ≤ 𝑛 ≤ 20,và1000bímậtngẫunhiên,mọitập𝑘mảnhđềukhôiphụcđúng;
+với 20 < 𝑛 ≤ 100, kiểm tra 10000 tập 𝑘 mảnh ngẫu nhiên mỗi (𝑘,𝑛); kiểm thử thuộc tính rằng
+𝑘−1mảnhchokếtquảkhôngphụthuộcbímậtthật.
+N2. Với𝑛 ≤ 50vàmọi𝑒 ≤ ⌊(𝑛−𝑘)/2⌋mảnhbịsửangẫunhiên,khôiphụcđúng100%vàchỉrađúng
+cácmảnhsai. Feldman(𝑝2048bit,𝑞 256bit)pháthiệnmọimảnhbịsửatrongkiểmthử.
+N3. Chiatệp10MBvới(𝑘,𝑛) = (5,10)trên𝔽 : thônglượngchiavàkhôiphụckhôngchậmquá5lần
+28
+góishamircủaHashiCorpVault(Go)trêncùngmáy;báocáothờigiantrênđiệnthoạitầmtrung.
+N4. Ứngdụnghoạtđộngngoạituyếnhoàntoàn;khônggửibímậtquamạng.
+6. Hướngmởrộng
+▷ Chữkýngưỡngkhôngcầnghéplạikhóa,vídụFROST(KomlovàGoldberg2020).
+▷ Chiasẻbímậtchocấutrúctruycậptổngquát(Ito, SaitovàNishizeki1987); khảosátcậndướikích
+thướcmảnh.
+ĐỀTÀI09
+CodeGuard–xácthựcmãđịnhdanhvàmãpháthiện,sửalỗi
+Nộidunggiáotrình: 1.1.4Bitvàphéptoánbit;2.3Sốhọcmodulo;6.1Hàmđạisốlogic
+Dạngsảnphẩm: ThưviệnmãnguồnmởvàAPIwebxácthựcdữliệu
+Côngnghệgợiý: Python(thưviện, đónggóiPyPI;lõiCRCvàReed–SolomoncóphầnmởrộngC
+hoặcRust);FastAPI;trangtàiliệu
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Sốthẻthanhtoán,mãsáchISBN,mãvạchsảnphẩmEAN-13đềucóchữsốkiểmtrađểpháthiệnlỗinhập
+liệu; dữ liệu truyền qua mạng và lưu trên ổ đĩa được bảo vệ bằng mã CRC và mã Hamming. Đề tài xây
+dựngthưviệnvàAPIthốngnhấtđểsinh,kiểmtravà(khicóthể)sửalỗichocáchệmãnày,kèmphântích
+toánhọcchặtchẽvềkhảnăngpháthiệnlỗicủatừnghệ.
+2. Môhìnhtoánhọc
+10 13
+Mã ISBN-10 𝑥 …𝑥 hợp lệ khi ∑ 𝑖𝑥 ≡ 0 (mod 11). Mã EAN-13 hợp lệ khi ∑ 𝑤 𝑥 ≡ 0
+1 10 𝑖=1 𝑖 𝑖=1 𝑖 𝑖
+(mod 10) với 𝑤 ∈ {1,3} xen kẽ. Thuật toán Luhn nhân đôi các chữ số ở vị trí chẵn tính từ phải. Mã
+𝑖
+Hamming (7,4) là không gian con tuyến tính của 𝔽7 có ma trận kiểm tra 𝐻 gồm mọi cột khác không;
+2
+khoảngcáchcựctiểubằng3. MãCRCcoithôngđiệplàđathức𝑀(𝑥) ∈ 𝔽 [𝑥];từmãlà𝑀(𝑥)𝑥𝑟+𝑅(𝑥)
+2
+với𝑅(𝑥) = 𝑀(𝑥)𝑥𝑟 mod 𝐺(𝑥). MãReed–SolomonRS(𝑛,𝑘)trên𝔽 củamãQR(đathứcnguyênthủy
+28
+𝑥8 +𝑥4 +𝑥3 +𝑥2 +1)gồmcácđathứcbậcnhỏhơn𝑛chiahếtcho𝑔(𝑥) = ∏ 𝑛−𝑘−1 (𝑥−𝛼𝑖),với𝛼là
+𝑖=0
+phầntửnguyênthủy. MãVerhoeffdùngnhómnhịdiện𝐷 (cấp10, khônggiaohoán)kếthợpmộthoán
+5
+vịlặptheovịtrí.
+3. Yêucầuchứcnăng
+24
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+F1. Sinhvàkiểmtra: ISBN-10, ISBN-13, EAN-13, Luhn, IBAN(mod97), Verhoeff, cùngítnhấtmột
+mãđịnhdanhkhácdonhómtìmhiểu.
+F2. MãHamming(7,4)vàHammingmởrộng(8,4): mãhóa,giảimãhộichứng,sửamộtlỗi,pháthiện
+hailỗi.
+F3. CRCthamsốhóatheomôhìnhcủadanhmụcCRCRevEng(bậc,đathứcsinh,giátrịđầu,phảnxạ
+bit,XORcuối);càiđặttheobit,bảngtrabytevàslicing-by-8;ghépCRCcủahaikhốimàkhôngđọc
+lạidữliệu.
+F4. Reed–Solomontrên𝔽 : mãhóahệthống,sửalỗivàxóa;sinhkhốisửalỗichomãQRtheoISO/IEC
+28
+18004.
+F5. API web và trang minh họa mô phỏng lỗi; tài liệu thư viện tự sinh; đóng gói để cài đặt bằng trình
+quảnlýgói.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. ChứngminhISBN-10pháthiệnmọilỗisaimộtchữsốvàmọilỗiđổichỗhaichữsốkềnhau(dùng
+tínhnguyêntốcủa11);ứngviênM6.
+T2. ChứngminhEAN-13pháthiệnmọilỗisaimộtchữsốnhưngkhôngpháthiệnlỗiđổichỗhaichữsố
+kềnhaucóhiệubằng5; chứngminhtươngtựchoLuhnvàchỉracặp09 ↔ 90khôngbịpháthiện.
+Chứngminhkhôngcómã∑ 𝑤 𝑥 ≡ 0 (mod 10)nàopháthiệnđồngthờimọilỗisaimộtchữsố
+𝑖 𝑖 𝑖
+vàmọilỗiđổichỗkềnhau.
+T3. ChứngminhVerhoeff(1969)pháthiệnmọilỗisaimộtchữsốvàmọilỗiđổichỗkềnhau;giảithích
+vaitròcủatínhkhônggiaohoáncủa𝐷 (thamkhảoGumm1985).
+5
+T4. Chứngminhmãcókhoảngcáchcựctiểu𝑑pháthiệnđược𝑑−1lỗivàsửađược⌊(𝑑−1)/2⌋lỗi;áp
+dụngchoHamming.
+T5. Chứng minh CRC với 𝐺(𝑥) bậc 𝑟 có số hạng tự do khác 0 phát hiện mọi lỗi cụm độ dài không
+quá 𝑟. Chứng minh ánh xạ 𝑀(𝑥) ↦ 𝑀(𝑥)𝑥𝑟 mod 𝐺(𝑥) tuyến tính trên 𝔽 , suy ra tính đúng của
+2
+slicing-by-8(KounavisvàBerry2005)vàcủaphépghépCRChaikhối.
+T6. ChứngminhcậnSingleton𝑑 ≤ 𝑛−𝑘+1vàReed–Solomonđạtdấubằng. Giảimãtheohộichứng:
+Berlekamp–Massey(Massey1969),tìmkiếmChien,côngthứcForney; chứngminhsửađượcmọi
+tổhợp𝑡lỗivà𝑓 xóavới2𝑡+𝑓 ≤ 𝑛−𝑘.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Thựcnghiệmvétcạntoànbộlỗiđơnvàlỗiđổichỗkềnhauchotừnghệmã;tỷlệpháthiệnđođược
+trùngvớikếtquảchứngminh.
+N2. CRC-32trùngvớizlib.crc32trên106 chuỗingẫunhiên;giátrịkiểmtracủa123456789trùngvới
+danhmụcCRCRevEngchoítnhất30môhình. Slicing-by-8nhanhhơnítnhất2lầnbảngtrabyte
+vàkhôngchậmhơngóicrcmod;báocáotỷlệthônglượngsovớizlib.crc32.
+N3. Trên105 từmãRS(255,223)cósốlỗi,xóatronggiớihạn,sửađúng100%vàtrùngvớireedsolo;
+khốisửalỗitrùngvớikhốitrongmãQRdothưviệnsegnotạo.
+N4. Độphủkiểmthửcủathưviệntừ90%trởlên.
+6. Hướngmởrộng
+▷ GiảimãdanhsáchReed–SolomonbằngthuậttoánGuruswami–Sudan(1999).
+▷ MãđàiphunLT(Luby2002)chokênhxóa;đochiphígiảimãtheođộdàidữliệu.
+25
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI10
+ComplexityLab–phòngthínghiệmđovànhậndạngđộphứctạp
+Nộidunggiáotrình: 2.2Tìmkiếmvàsắpxếp;2.2.3Giớihạndướicủasắpxếp;2.5Độphứctạp;2.7.3
+Chiađểtrị
+Dạngsảnphẩm: Ứngdụngwebphụcvụdạyvàhọcthuậttoán
+Côngnghệgợiý: Python;FastAPI;React;thưviệnvẽbiểuđồ
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Ký hiệu tiệm cận là khái niệm trừu tượng đối với nhiều sinh viên. Đề tài phát triển Dự án 2.1 của giáo
+trình thành ứng dụng web cho phép người dùng nạp một hàm, tự động sinh dữ liệu với kích thước tăng
+dần,đothờigianvàsốphéptoáncơbản,sauđónhậndạnglớpđộphứctạpphùhợpnhất. Ứngdụngđồng
+thờitrựcquanhóahoạtđộngcủacácthuậttoánsắpxếpvàtìmkiếm.
+2. Môhìnhtoánhọc
+Chocáccặpsốliệu(𝑛 ,𝑡 ),𝑖 = 1,…,𝑚,vàhọmôhìnhℳ = {1,log𝑛,𝑛,𝑛log𝑛,𝑛2,𝑛3,2𝑛}. Vớimỗi
+𝑖 𝑖
+𝑔 ∈ ℳ,khớp𝑡 ≈ 𝑎𝑔(𝑛)+𝑏bằngbìnhphươngtốithiểu,tínhhệsốxácđịnh𝑅2;đồngthờiướclượngsố
+𝑔
+mũ𝑘trong𝑡 ≈ 𝑐𝑛𝑘 bằnghồiquytrênthanglog–log. Đểgiảmảnhhưởngcủanhiễuthờigian,cũngđếm
+số phép so sánh 𝐶(𝑛) và so với giá trị lý thuyết; với sắp xếp dựa trên so sánh, cận dưới là ⌈log 𝑛!⌉ =
+2
+Θ(𝑛log𝑛). PhântíchkhấuhaodùnghàmthếΦ ≥ 0,Φ = 0;chiphíkhấuhao𝑐̂ = 𝑐 +Φ −Φ thỏa
+0 𝑖 𝑖 𝑖 𝑖−1
+∑ 𝑐 ≤ ∑ 𝑐̂.
+𝑖 𝑖 𝑖 𝑖
+3. Yêucầuchứcnăng
+F1. Nạp hàm Python từ trình soạn thảo trên web (chạy trong môi trường cô lập có giới hạn thời gian,
+bộnhớ,khôngtruycậptệpvàmạng),chọnbộsinhdữliệu: ngẫunhiên,đãsắpxếp,sắpxếpngược,
+nhiềuphầntửtrùng.
+F2. Đothờigian(lặpnhiềulần,lấytrungvị),đếmphéptoáncơbảnvàđobộnhớđỉnh;vẽđồthịtuyến
+tínhvàlog–log.
+F3. Nhậndạngmôhình tốtnhấtcho thờigianvà bộnhớkèm𝑅2, khoảngtin cậycủasố mũ; cảnhbáo
+khicácmôhìnhkhóphânbiệt.
+F4. Vẽchiphíthựctếvàchiphíkhấuhaotừngthaotáccủamảngđộng;sinhdữliệuđốikhángbằngtác
+nhâncủaMcIlroy(1999)chosắpxếpnhanhtấtđịnhbấtkỳ.
+F5. Trựcquanhóatừngbướcítnhấttámthuậttoánsắpxếpvàhaithuậttoántìmkiếm,cóđiềukhiểntốc
+độ.
+F6. Bảng so sánh thuật toán theo ba trường hợp: tốt nhất, trung bình, xấu nhất. Chế độ thi đấu: người
+họcdựđoánđộphứctạp,hệthốngchấmtựđộng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Cài đặt và chứng minh tính đúng (bằng bất biến vòng lặp) của sắp xếp chèn, sắp xếp trộn, sắp xếp
+nhanh,sắpxếpvunđống,sắpxếpđếm. Tínhđúngcủasắpxếptrộn(kếtquảđượcsắpvàlàhoánvị
+củadữliệuvào)làứngviênM6.
+T2. Chứng minh cận dưới Ω(𝑛log𝑛) cho sắp xếp dựa trên so sánh bằng cây quyết định (mục 2.2.3,
+5.2.2).
+T3. Giải công thức truy hồi của sắp xếp trộn; chứng minh kỳ vọng số phép so sánh của sắp xếp nhanh
+ngẫunhiênlà2𝑛ln𝑛+𝒪(𝑛).
+26
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T4. Trìnhbàycơsởthốngkêcủaphươngphápnhậndạngmôhìnhvàcáctìnhhuốnglàmnósai(hằng
+sốlớn,hiệuứngbộnhớđệm,kíchthướcquánhỏ).
+T5. Chứngminhbằngphươngphápthếnăng(Tarjan1985)rằngmảngđộngnhânđôikhiđầyvàthunửa
+khicònmộtphầntưcóchiphíkhấuhao𝒪(1)mỗithaotác.
+T6. Càiđặtthuậttoánchọnphầntửthứ𝑘trongthờigiantuyếntínhxấunhất(Blum,Floyd,Pratt,Rivest
+vàTarjan1973);chứngminh𝑇(𝑛) ≤ 𝑇(⌈𝑛/5⌉)+𝑇(7𝑛/10+6)+𝒪(𝑛)kéotheo𝑇(𝑛) = 𝒪(𝑛).
+T7. Chứngminhbằnglậpluậnđốithủrằngtìmđồngthờiphầntửnhỏnhấtvàlớnnhấtcần⌈3𝑛/2⌉−2
+phépsosánhtrongtrườnghợpxấunhất(Pohl1972);càiđặtthuậttoánđạtđúngcậnnày.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Nhậndạngđúnglớpđộphứctạpcủaítnhất30thuậttoánchuẩn,gồmcáccặpkhóphânbiệt(𝑛log𝑛
+2
+và𝑛log 𝑛). Trênbộkiểmtraẩngồmítnhất50hàmdogiảngviêncungcấp,tỷlệđúngđạtítnhất
+85%vàkhôngthấphơngóibig_Otrêncùngbộ.
+N2. Sốphépsosánhđếmđượckhớpvớicôngthứclýthuyếttrongsaisốnêurõ;thuậttoánnhỏnhất–lớn
+nhấtdùngđúng⌈3𝑛/2⌉−2phépsosánh. TácnhânMcIlroylàmítnhấtbacàiđặtsắpxếpnhanhtất
+địnhcósốphépsosánhtăngbậchai.
+N3. Môi trường cô lập chặn được vòng lặp vô hạn, cấp phát quá mức, truy cập tệp và mạng trong bộ
+kiểmthửantoàn.
+6. Hướngmởrộng
+▷ Nhậndạngđộphứctạpnhiềuthamsố(vídụ𝒪((𝑛+𝑚)log𝑛))bằnghồiquynhiềubiến,theohướng
+trend-prof(Goldsmith,AikenvàWilkerson2007).
+▷ TựđộngsinhcôngthứctruyhồitừhàmđệquytrongmãnguồnrồigiảibằngbộgiảicủaĐềtài11.
+ĐỀTÀI11
+RecurSolver–giảicôngthứctruyhồicólờigiảitừngbước
+Nộidunggiáotrình: 2.7.3Chiađểtrịvàcôngthứctruyhồi;2.7.4Truyhồituyếntính;3.5Hàmsinh
+Dạngsảnphẩm: Ứngdụngwebgiảitoánkýhiệu
+Côngnghệgợiý: Python (lõi đại số tự cài đặt); FastAPI; giao diện hiển thị công thức bằng Math-
+Jax/KaTeX
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Phântíchthuậttoánđệquydẫntớicôngthứctruyhồi. Đềtàixâydựngứngdụngnhậnmộtcôngthứctruy
+hồi,nhậndạngloại,giảiracôngthứctườngminhvàtrìnhbàylờigiảitừngbướctheođúngphươngpháp
+củagiáotrình. Lõiđạisố(đathức,sốhữutỷ,nghiệmphươngtrìnhđặctrưng)donhómtựcàiđặt;thưviện
+SymPychỉdùngđểđốichứng.
+2. Môhìnhtoánhọc
+(i) Truy hồi tuyến tính thuần nhất hệ số hằng 𝑎 = 𝑐 𝑎 +⋯+𝑐 𝑎 có đa thức đặc trưng 𝜒(𝑟) =
+𝑛 1 𝑛−1 𝑘 𝑛−𝑘
+𝑟𝑘−𝑐 𝑟𝑘−1−⋯−𝑐 ;nếu𝜒cócácnghiệm𝑟 bội𝑚 thì𝑎 = ∑ (∑ 𝛽 𝑛𝑗)𝑟𝑛. (ii)Truyhồikhông
+1 𝑘 𝑖 𝑖 𝑛 𝑖 𝑗<𝑚 𝑖𝑗 𝑖
+𝑖
+thuầnnhấtvớivếphảidạng𝑃(𝑛)𝑠𝑛cónghiệmriêng𝑛𝑚𝑄(𝑛)𝑠𝑛,trongđó𝑚làbộicủa𝑠nhưmộtnghiệm
+của 𝜒. (iii) Truy hồi chia để trị 𝑇(𝑛) = 𝑎𝑇(𝑛/𝑏)+𝑓(𝑛) được giải bằng định lý thợ. (iv) Phương pháp
+hàmsinh: 𝐴(𝑥) = ∑ 𝑎 𝑥𝑛 làhàmhữutỷ;khaitriểnphânthứcđơngiảncho𝑎 . (v)Truyhồichiađểtrị
+𝑛 𝑛 𝑛
+27
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+khôngđềudạngAkra–Bazzi
+𝑚
+𝑇(𝑥) = ∑𝑎 𝑇(𝑏 𝑥+ℎ (𝑥))+𝑔(𝑥), 𝑎 > 0, 0 < 𝑏 < 1,
+𝑖 𝑖 𝑖 𝑖 𝑖
+𝑖=1
+𝑥 𝑔(𝑢) 𝑚
+𝑇(𝑥) = Θ(𝑥𝑝(1+∫ 𝑑𝑢)), với𝑝thỏa ∑𝑎 𝑏𝑝 = 1,
+𝑢𝑝+1 𝑖 𝑖
+1 𝑖=1
+dướicácđiềukiệnvềđộtăngcủa𝑔 vàℎ (AkravàBazzi1998;Leighton1996).
+𝑖
+3. Yêucầuchứcnăng
+F1. Nhập truy hồi bằng cú pháp tự nhiên, ví dụ a(n)=5a(n‐1)‐6a(n‐2)+2^n, a(0)=1, a(1)=4; tự
+nhậndạngloại.
+F2. Giảivàtrìnhbàytừngbước: phươngtrìnhđặctrưng,nghiệmvàbội,nghiệmtổngquát,hệphương
+trìnhđiềukiệnđầu,nghiệmcuốicùng.
+F3. Giảibằnghàmsinh,hiểnthịphépkhaitriểnphânthứcđơngiản.
+F4. Vớitruyhồichiađểtrị,xácđịnhtrườnghợpcủađịnhlýthợ,hoặcbáokhôngápdụngđượcvàgiải
+thíchlýdo;vớitruyhồikhôngđều,giảitheoAkra–Bazzi(𝑝chínhxáchoặctrongkhoảnghữutỷđộ
+rộng10−12;tíchphândạngđóngkhi𝑔(𝑢) = 𝑢𝑎log 𝑐 𝑢).
+F5. Đoántruyhồicấpnhỏnhấttừcácsốhạngđầucủadãy;tính𝑎 mod 𝑞 với𝑛đến1018.
+𝑛
+F6. Kiểmtrasốhọc: sosánh100sốhạngđầutínhtrựctiếpvớigiátrịcủacôngthứctườngminh. Khi
+cácnghiệmđặctrưngđềuhữutỷ,xuấtchứngminhLean4chocôngthứctườngminhbằngquynạp
+mạnh,khôngchứasorry.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Càiđặtsốhữutỷchínhxác,đathứchệsốhữutỷ,phépchiađathức,ướcchunglớnnhấtcủađathức
+(thuậttoánEuclidtrênđathức)vàphântíchkhôngchínhphương(Yun1976)đểtáchnghiệmbội.
+T2. Tìm nghiệm hữu tỷ bằng định lý nghiệm hữu tỷ; xử lý nghiệm vô tỷ bậc hai và nghiệm phức dưới
+dạngcănthức;vớibậccaohơn,côlậpnghiệmthựcbằngdãySturm(chứngminhđịnhlýSturm)và
+biểudiễnchínhxácbằngkhoảngcôlậphữutỷ.
+T3. Chứngminhđịnhlývềcấutrúcnghiệmtổngquát(khônggiannghiệmcósốchiều𝑘)vàđịnhlýthợ
+ởdạnggiáotrình. Trườnghợpđathứcđặctrưngcó𝑘nghiệmphânbiệtlàứngviênM6.
+T4. Chứng minh rằng hệ điều kiện đầu luôn có nghiệm duy nhất (ma trận Vandermonde suy rộng khả
+nghịch).
+T5. Akra–Bazzi: chứngminh𝑝tồntạivàduynhất(∑ 𝑎 𝑏𝑝liêntục,giảmngặttheo𝑝);trìnhbàychứng
+𝑖 𝑖 𝑖
+minhđịnhlýkhiℎ ≡ 0theoLeighton(1996).
+𝑖
+T6. CàiđặtBerlekamp–Massey(Massey1969)trênℚ;chứngminhnếudãythỏamộttruyhồituyếntính
+cấp𝐿thì2𝐿sốhạngđầuxácđịnhduynhấttruyhồicấpnhỏnhất.
+T7. PhươngphápFiduccia(1985): chứngminhnếu𝑥𝑛 ≡ ∑ 𝑟 𝑥𝑖 (mod 𝜒(𝑥))thì𝑎 = ∑ 𝑟 𝑎 ;
+𝑖<𝑘 𝑖 𝑛 𝑖<𝑘 𝑖 𝑖
+độphứctạp𝒪(𝑘2log𝑛)phéptoán,sovới𝒪(𝑘3log𝑛)củalũythừamatrậnđồnghành.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Giảiđúngtoànbộbàitậpvềtruyhồitrongchương2vàchương3củagiáotrình.
+N2. Trên3000truyhồingẫunhiênbậckhôngquá6(cónghiệmbội,nghiệmphức,vếphải𝑃(𝑛)𝑠𝑛),kết
+quả trùng với SymPy rsolve hoặc với kiểm tra số học chính xác 200 số hạng; thời gian trung vị
+khôngvượtquársolve.
+28
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N3. Vớiítnhất500dãyOEISthỏatruyhồituyếntínhhệsốhằng,Berlekamp–Masseytìmlạiđúngtruy
+hồivàcôngthứctườngminhkhớpvớitoànbộsốhạngtrongb-file.
+N4. Tính 𝑎 mod 𝑞 với 𝑛 ≤ 1018, 𝑘 ≤ 100 dưới 2 giây, nhanh hơn lũy thừa ma trận ít nhất 10 lần khi
+𝑛
+𝑘 = 100. Ítnhất100chứngminhLean4sinhrađềuquakiểmtra.
+6. Hướngmởrộng
+▷ Truyhồihệsốđathức: tìmnghiệmsiêubộibằngthuậttoánHyper(Petkovšek1992;Petkovšek,Wilf
+vàZeilberger1996).
+▷ Tiệmcậntựđộngbằngphântíchkỳdịcủahàmsinh(FlajoletvàSedgewick2009).
+29
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓMC. LÝTHUYẾTTỔHỢP
+ĐỀTÀI12
+TimeTabler–hệthốngxếpthờikhóabiểuhọckỳ
+Nộidunggiáotrình: 3.1Nguyênlýđếm;3.7.3Thuậttoánquaylui;3.8Tốiưutổhợp;4.6.2Tômàuđồ
+thị
+Dạngsảnphẩm: Ứngdụngwebchophòngđàotạo
+Côngnghệgợiý: Python;FastAPI;React(giaodiệnkéo–thảlịch);PostgreSQL
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Xếp thời khóa biểu là công việc lặp lại mỗi học kỳ ở mọi trường đại học và phổ thông, thường làm thủ
+công trên bảng tính. Đề tài phát triển Dự án 3.1 của giáo trình thành hệ thống web hoàn chỉnh: nhập dữ
+liệulớphọcphần,giảngviên,phòng,khunggiờ;xếplịchtựđộngthỏamọiràngbuộccứngvàtốiưuràng
+buộcmềm;chophépcánbộchỉnhtayvàkiểmtraxungđộttứcthời.
+2. Môhìnhtoánhọc
+Chotậplớphọcphần𝐿,tậpca𝑆,tậpphòng𝑃. Mỗilớpℓcógiảngviên𝑔(ℓ),sĩsố𝑛 ,tậpnhómsinhviên
+ℓ
+𝐾(ℓ). Nghiệmlàhàm𝜎 ∶ 𝐿 → 𝑆 ×𝑃,𝜎(ℓ) = (𝑠 ,𝑝 ),thỏacácràngbuộccứng:
+ℓ ℓ
+𝑔(ℓ) = 𝑔(ℓ′) ∨ 𝐾(ℓ)∩𝐾(ℓ′) ≠ ∅ ⇒ 𝑠 ≠ 𝑠 ; 𝜎(ℓ) ≠ 𝜎(ℓ′)(ℓ ≠ ℓ′); 𝑛 ≤ cap(𝑝 ).
+ℓ ℓ′ ℓ ℓ
+Ràngbuộcmềm(giảngviênkhôngdạyquábacaliêntiếp,hạnchếcatối,nguyệnvọnggiảngviên)được
+gộp thành hàm phạtΠ(𝜎) = ∑ 𝑤 𝜋 (𝜎) cần cực tiểu. Bỏ qua phòng, bài toán chọn ca là tô màu đồ thị
+𝑗 𝑗 𝑗
+xungđột𝐺 = (𝐿,𝐸),trongđóℓℓ′ ∈ 𝐸 khihailớpkhôngđượctrùngca. Khiđãcốđịnhca,phânphòng
+trongmỗicalàbàitoánghépcặptrênđồthịhaiphíalớp–phòng,vớicạnhℓ𝑝khi𝑛 ≤ cap(𝑝).
+ℓ
+3. Yêucầuchứcnăng
+F1. NhậpdữliệutừExceltheomẫu;kiểmtradữliệuthiếuhoặcmâuthuẫntrướckhixếp.
+F2. Xếplịchtựđộng;báocáocácràngbuộcmềmbịviphạm;nếukhôngcónghiệm,chỉratậpràngbuộc
+gâyxungđột.
+F3. Giaodiệnlịchtheogiảngviên,theophòng,theolớpsinhviên;kéo–thảđểchỉnh,hệthốngkiểmtra
+xungđộtngaylậptức.
+F4. Xếplạicụcbộkhimộtgiảngviênbáobậnmàítthayđổilịchhiệncónhất.
+F5. XuấtlịchraExcel,PDFvàđịnhdạnglịchiCalendar.
+F6. Ứngdụngdiđộng(hoặcứngdụngwebcàiđặtđược,PWA)chosinhviênvàgiảngviênxemlịchcá
+nhân;thôngbáođẩychỉgửitớinhữngngườibịảnhhưởngbởiphépxếplạiởF4.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Đếmkíchthướckhônggiantìmkiếm(|𝑆||𝑃|)|𝐿| vàướclượngsốnghiệmsaukhiápdụngtừngloại
+ràngbuộc.
+T2. Cài đặt quay lui với MRV, bậc lớn nhất, kiểm tra tiến (forward checking); chứng minh tính đầy đủ
+củathuậttoán(tìmđượcnghiệmnếutồntại).
+T3. CàiđặttômàuthamlamWelsh–PowellvàDSATUR;chứngminhcận𝜒(𝐺) ≤ Δ(𝐺)+1(ứngviên
+M6)vàcậndưới𝜒(𝐺) ≥ 𝜔(𝐺);dùngcliquelớntìmđượcđểchứngnhậnsốcatốithiểu.
+30
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T4. Chứngminhbàitoán“cólịchthỏamọiràngbuộccứngvớikhôngquá𝑘 ca”làNP-đầyđủvớimỗi
+𝑘 ≥ 3 cố định (quy dẫn từ 𝑘-tô màu). Chứng minh khi đã cố định ca, phân phòng trong một ca có
+nghiệm khi và chỉ khi, sau khi sắp lớp và phòng giảm dần, lớp thứ 𝑖 có sĩ số không vượt sức chứa
+phòngthứ𝑖(điềukiệnHallvớilâncậnlồngnhau);suyraphânphòngthamlamlàtốiưu.
+T5. Mô hình quy hoạch nguyên đầy đủ (biến 𝑥 ∈ {0,1}). Chứng minh nới lỏng LP của mô hình tô
+ℓ𝑠𝑝
+màu dạng gán chuẩn (𝑥 +𝑥 ≤ 𝑦 cho mỗi cạnh 𝑢𝑣) có giá trị bằng 2 khi 𝐺 có cạnh, nên vô
+𝑢𝑐 𝑣𝑐 𝑐
+dụnglàm cận dưới; bổ sung bất đẳng thức clique∑ 𝑥 ≤ 𝑦 , chứng minh cận LP mới không
+𝑣∈𝐾 𝑣𝑐 𝑐
+nhỏhơn|𝐾|. GiảibằngHiGHShoặcOR-ToolsCP-SATlàmđốichứng;báocáo𝐿𝐵,𝑈𝐵theoM4.
+T6. CảithiệnràngbuộcmềmbằngluyệnkimmôphỏnghoặctabuvớilâncậnchuỗiKempe(Đềtài20)
+vàlâncậnđổiphòng;đánhgiágiatănghàmphạttrongthờigiantỷlệvớibậccủalớpbịdichuyển,
+chứngminhtínhđúngcủaphépcậpnhật.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. BộITC2007Track3(xếplịchtheochươngtrìnhđàotạo),đủ21bộcomp01–comp21,khôngrútgọn:
+khôngviphạmràngbuộccứng;báocáohàmphạtmềmsovớikếtquảtốtnhấtđãcôngbố.
+N2. Đối chứng với mô hình OR-Tools CP-SAT do nhóm xây dựng, cùng giới hạn 10 phút mỗi bộ trên
+cùngmáy: hàmphạt,thờigianđạtnghiệmkhảthiđầutiên,𝐿𝐵theoM4.
+N3. Dữ liệu thật (đã ẩn danh) cấp trường hoặc liên khoa: tối thiểu 300 lớp học phần, 50 phòng, 30 ca;
+nghiệmkhảthiđầutiêntrong60giây;sosánhsốviphạmmềmvớilịchdongườixếp.
+N4. Xếplạicụcbộ(F4)trảkếtquảtrong5giây;kiểmtraxungđộtkhikéo–thảdưới100ms.
+6. Hướngmởrộng
+▷ Sinhcộtvớimỗicộtlàmộtlịchkhảthicủamộtgiảngviênhoặcmộtnhómsinhviên,chocậnLPmạnh
+hơnmôhìnhgán;kếthợpthànhthuậttoánnhánh–giá(branch-and-price).
+▷ Xếplịchbềnvững: cựctiểusốthayđổikỳvọngkhigiảngviênvắngtheophânphốichotrước; hoặc
+tốiưuđamụctiêucóxétcôngbằnggiữacácgiảngviên.
+ĐỀTÀI13
+RouteOpt–tốiưutuyếngiaohàngnhiềuxe
+Nộidunggiáotrình: 3.8.1–3.8.2Tốiưutổhợp,nhánhcận; 3.8.4Bàitoánngườidulịch; 4.5Đườngđi
+ngắnnhất
+Dạngsảnphẩm: Ứngdụngwebcóbảnđồchodoanhnghiệpgiaovận
+Côngnghệgợiý: Python;FastAPI;React+Leaflet;dữliệuOpenStreetMap
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Chiphívậnchuyểnchặngcuốichiếmtỷtrọnglớntrongthươngmạiđiệntử. ĐềtàipháttriểnDựán3.2
+củagiáotrình: xâydựngứngdụngnhậndanhsáchđơnhàngtạimộtthànhphốViệtNam,phâncôngcho
+độixecótảitrọnggiớihạnvàlậplộtrìnhchotừngxesaochotổngquãngđườngnhỏnhất.
+2. Môhìnhtoánhọc
+Bàitoánđịnhtuyếnxecóràngbuộctảitrọng(CVRP):đồthịđầyđủtrên𝑉 = {0,1,…,𝑛},đỉnh0làkho,
+𝑐 làđộdàiđườngđingắnnhấttrênmạngđườngthựctế,𝑞 làkhốilượngđơn𝑖,𝐾 xetảitrọng𝑄. Tìm
+𝑖𝑗 𝑖
+tốiđa𝐾 chutrìnhquakho,phủmỗikháchhàngđúngmộtlần,tổngkhốilượngmỗichutrìnhkhôngvượt
+𝑄,cựctiểutổngchiphí. Khi𝐾 = 1,𝑄 = ∞,bàitoántrởthànhTSP.ThuậttoántiếtkiệmClarke–Wright
+31
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+dùng𝑠 = 𝑐 +𝑐 −𝑐 . Khikháchhàng𝑖cókhungthờigian[𝑒 ,𝑙 ]vàthờigianphụcvụ𝑠 , xephải
+𝑖𝑗 0𝑖 0𝑗 𝑖𝑗 𝑖 𝑖 𝑖
+bắtđầuphụcvụtrongkhung(đượcphépchờnếuđếnsớm), tacóbàitoánVRPTW.CậnHeld–Karpcho
+TSPlàgiátrịlớnnhấttheo𝜋 ∈ ℝ𝑉 của
+𝐿(𝜋) = min (𝑤(𝑇)+∑𝜋 (deg (𝑣)−2)).
+𝑣 𝑇
+𝑇 là1-cây
+𝑣∈𝑉
+3. Yêucầuchứcnăng
+F1. Nhậpđơnhàng(địachỉhoặctọađộ,khốilượng,khunggiờtùychọn);mãhóađịachỉthànhtọađộ.
+F2. Tínhmatrậnkhoảngcáchtrênmạngđườngthật(tựcàiđặtDijkstratrênđồthịlấytừOpenStreetMap).
+F3. Lập tuyến cho đội xe; hiển thị trên bản đồ với màu riêng cho từng xe; thống kê quãng đường, tải
+trọngsửdụng.
+F4. Chỉnhtay: kéomộtđơnsangxekhác,hệthốngtínhlạichiphívàkiểmtraràngbuộc.
+F5. Xuấtlộtrìnhchotàixế(danhsáchđiểmdừngtheothứtự,liênkếtmởứngdụngbảnđồ).
+F6. Khungthờigiangiaohàng(VRPTW)vàthờigiandichuyểnphụthuộckhunggiờ(hồsơtốcđộgiờ
+caođiểmthỏatínhchấtFIFOnhưĐềtài18);hiểnthịthờigianchờvàđộtrễtạitừngđiểm.
+F7. Ứng dụng di động (PWA) cho tài xế cập nhật trạng thái giao hàng theo thời gian thực; khi có đơn
+mớihoặcđơnbịhủy,hệthốngtáitốiưuphầntuyếnchưathựchiệntrongvàigiây.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtnhánhcậnchoTSPvớicậnHeld–Karp,nhântử𝜋cậpnhậtbằngphươngphápdướigradient;
+chứngminh𝐿(𝜋) ≤ OPTvớimọi𝜋 (ứngviênM6);giảitốiưucóchứngnhậncácbàiTSPLIBđến
+khoảng50đỉnh(vídụeil51,berlin52).
+T2. CàiđặtClarke–Wright,2-optvàOr-optvớidanhsáchlánggiềnggầnvàbit“khôngcầnxét”(don’t-
+lookbits);chứngminhmỗibướccảithiệngiảmthựcsựchiphínêntìmkiếmcụcbộdừngsauhữu
+hạnbước.
+T3. Với chi phí thỏa bất đẳng thức tam giác, chứng minh thuật toán “gấp đôi cây khung” có tỷ số 2 và
+thuật toán Christofides có tỷ số 3/2; cài đặt Christofides với ghép cặp hoàn hảo trọng số nhỏ nhất
+trêntậpđỉnhbậclẻ(dùnglạithuậttoáncủaĐềtài24)vàđotỷsốthựctếsovớicậnHeld–Karp.
+T4. Chứng minh CVRP NP-khó (chứa TSP) và với số xe 𝐾 cố định, chỉ riêng việc kiểm tra tồn tại
+nghiệm khả thi đã NP-đầy đủ mạnh (quy dẫn từ bài toán xếp thùng); nêu hệ quả: tìm kiếm cục bộ
+cầnđượcphépđiquanghiệmviphạmtảitrọngvớihàmphạt.
+T5. Càiđặttìmkiếmlâncậnlớnthíchnghi(ALNS)theoRopkevàPisinger(2006)choVRPTWvớicác
+toán tử phá hủy–tái tạo; kiểm tra tính khả thi khung thời gian của một phép chèn trong 𝒪(1) nhờ
+các đại lượng tính trước dọc tuyến (thời điểm đến sớm nhất, thời điểm đến muộn nhất cho phép;
+CampbellvàSavelsbergh,2004),cóchứngminhtínhđúng.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Bộ CVRPLIB tập X (Uchoa và cộng sự, 2017) với 100–400 khách hàng và bộ Solomon (VRPTW,
+100 khách hàng): sai lệch so với nghiệm tốt nhất đã công bố (BKS) với giới hạn 60 giây mỗi bài;
+mụctiêuthamkhảosailệchtrungbìnhkhôngquá5%vớiCVRP.
+N2. SosánhvớiOR-Tools(bộđịnhtuyến,chiếnlượcguidedlocalsearch)vàPyVRPcùnggiớihạnthời
+gian,cùngmáy: chấtlượngnghiệmvàthờigian.
+N3. TSPLIB đến khoảng 1000 đỉnh: so sánh 2-opt/Or-opt và Christofides với cận Held–Karp và với
+LKH.
+32
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N4. Dữliệu1000–2000điểmgiaotạiHàNộihoặcTP.HồChíMinhtrênmạngđườngOpenStreetMap:
+matrậnkhoảngcáchtínhtrongkhôngquá15phút;sosánhvớiphươngánphânchiangẫunhiênvà
+phươngán“mỗixemộtquận”.
+6. Hướngmởrộng
+▷ ThuậttoánditruyềnlaiHGS(Vidal,2022)vớiphéptáchtuyến(Split)tốiưutừmộtlộtrìnhkhổnglồ;
+sosánhvớiALNStựcàiđặt.
+▷ VRPngẫunhiênhoặcđộng: nhucầuvàthờigiandichuyểnngẫunhiên,chínhsáchtáitốiưutrựctuyến
+đượcđánhgiábằngmôphỏng.
+ĐỀTÀI14
+BudgetSel–lựachọndanhmụcdựándướiràngbuộcngânsách
+Nộidunggiáotrình: 3.8.1Phátbiểutốiưutổhợp;3.8.2Thuậttoánnhánhcận;3.8.3Bàitoáncáitúi
+Dạngsảnphẩm: Ứngdụngwebhỗtrợraquyếtđịnhđầutư
+Côngnghệgợiý: Python;FastAPI;React;xuấtbáocáoExcel/PDF
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Cơquan,doanhnghiệp,quỹnghiêncứuphảichọnmộttậpdựántrongnhiềuđềxuấtvớingânsách,nhân
+lựcvàthờigianhạnchế. Ngoàigiớihạntàinguyêncòncóràngbuộclogic: haidựánloạitrừnhau,một
+dựánchỉđượclàmkhidựánkhácđãđượcchọn. ĐềtàipháttriểnDựán2.3củagiáotrìnhthànhcôngcụ
+raquyếtđịnhcógiaodiện,cósosánhphươngánvàphântíchđộnhạy.
+2. Môhìnhtoánhọc
+Bàitoáncáitúinhiềuchiềuvớiràngbuộclogic:
+𝑛
+max ∑𝑣 𝑥
+𝑗 𝑗
+𝑗=1
+với ∑𝑎 𝑥 ≤ 𝑏 (𝑖 = 1,…,𝑚), 𝑥 ≤ 𝑥 ((𝑗,𝑘) ∈ Dep),
+𝑖𝑗 𝑗 𝑖 𝑗 𝑘
+𝑗
+𝑥 +𝑥 ≤ 1 ((𝑗,𝑘) ∈ Excl), 𝑥 ∈ {0,1}𝑛.
+𝑗 𝑘
+Mỗiràngbuộclogiclàmộtmệnhđềtrênbiếnnhịphân: 𝑥 → 𝑥 tươngđương𝑥 ≤ 𝑥 ;¬(𝑥 ∧𝑥 )tương
+𝑗 𝑘 𝑗 𝑘 𝑗 𝑘
+đương𝑥 +𝑥 ≤ 1. Vớihaitiêuchígiátrị𝑣(𝑥)(cựcđại)vàrủiro𝑟(𝑥) = ∑ 𝑟 𝑥 (cựctiểu),nghiệm𝑥
+𝑗 𝑘 𝑗 𝑗 𝑗
+trội𝑦khi𝑣(𝑥) ≥ 𝑣(𝑦),𝑟(𝑥) ≤ 𝑟(𝑦)vàítnhấtmộtbấtđẳngthứcchặt;biênParetogồmcácnghiệmkhông
+bịtrội. VớitậpkịchbảnΛ,tiêuchíbềnvữnglàmax min ∑ 𝑣𝜆𝑥 .
+𝑥 𝜆∈Λ 𝑗 𝑗 𝑗
+3. Yêucầuchứcnăng
+F1. Nhậpdanhsáchdựán(giátrị,chiphítheotừngloạitàinguyên,ràngbuộclogic);kiểmtratínhkhả
+thicủadữliệu.
+F2. Chọnphươngpháp: vétcạn(𝑛 ≤ 25),quyhoạchđộng,nhánhcận,thamlam; hiểnthịnghiệm, giá
+trị,cậntrênvàkhoảngcách.
+F3. Sosánhtốiđabaphươngándongườidùngtựchọnvớinghiệmtốiưu.
+F4. Phân tích độ nhạy: vẽ giá trị tối ưu theo ngân sách; chỉ ra dự án “luôn được chọn” và “không bao
+giờđượcchọn”trongmộtkhoảngngânsách.
+33
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+F5. Xuấtbáocáogiảitrìnhlựachọn.
+F6. Tốiưuhaimụctiêu(giátrị,rủiro): tínhvàhiểnthịbiênPareto;ngườidùngchọnmộtđiểmtrênbiên
+đểxemdanhmụctươngứng.
+F7. Giátrịdựántheonhiềukịchbản: tìmnghiệmmax–min(nhưĐềtài39),sosánhvớinghiệmcựcđại
+giátrịkỳvọngvềmứcthiệthạitrongkịchbảnxấunhất.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Quyhoạchđộngchocáitúimộtchiều: chứngminhcôngthứctruyhồi(ứngviênM6),độphứctạp
+𝒪(𝑛𝐵)làgiảđathức;truyvếtnghiệmvớibộnhớ𝒪(𝑛+𝐵)bằngkỹthuậtchiađểtrị.
+T2. Nhánh cận với cận trên Dantzig (thư giãn liên tục, sắp theo tỷ số 𝑣 /𝑎 ); chứng minh cận Dantzig
+𝑗 𝑗
+lànghiệmtốiưucủabàitoánthưgiãnliêntục. Với𝑚 ≥ 2,dùngnớilỏngthaythế(surrogate): gộp
+cácràngbuộctàinguyênvớinhântử𝜇 ≥ 0thànhmộtràngbuộc;chứngminhcậnthuđượchợplệ
+vớimọi𝜇.
+T3. Chứngminhthuậttoánthamlamtheotỷsốcóthểtệtùyý;phiênbản“lấygiátrịlớnhơngiữanghiệm
+thamlamvàvậtcógiátrịlớnnhất”đạttỷsố1/2.
+T4. TrìnhbàyFPTASbằnglàmtròngiátrị;càiđặtvàđosaisốthựctế. Trìnhbàychứngminhrằngvới
+𝑚 ≥ 2,cáitúinhiềuchiềukhôngcóFPTAStrừkhiP=NP(MagazinevàChern,1984).
+T5. Khikhôngcóràngbuộcloạitrừvàmỗidựánphụthuộctrựctiếpvàonhiềunhấtmộtdựán(đồthị
+phụthuộclàrừng),càiđặtquyhoạchđộngtrêncây𝒪(𝑛𝐵)theothứtựduyệtDFS,chứngminhtính
+đúng;sosánhvớicáchgộpcâycontheocặptốn𝒪(𝑛𝐵2).
+T6. BiênParetobằngthuậttoánNemhauser–Ullmann(1969),chứngminhtínhđúng. Chứngminhbiên
+Paretocóthểgồm2𝑛 điểm(vídụ𝑣 = 𝑟 = 2𝑗,ngânsáchkhôngràngbuộc),nênkhôngthểliệtkê
+𝑗 𝑗
+toànbộbiêntrongthờigianđathức.
+T7. Max–min theo kịch bản: quy hoạch động giả đa thức khi số kịch bản cố định; chứng minh khi số
+kịchbảnthuộcdữliệuvào,bàitoánNP-khómạnh(quydẫntừphủtậpvớigiátrị0/1),suyrakhông
+cóthuậttoánxấpxỉvớitỷsốdươngnàotrừkhiP=NP.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Cáitúimộtchiều: cáclớpthựcthểkhócủaPisinger(2005)với𝑛đến104 vàhệsốđến106;nhánh
+cậnchocùnggiátrịvớiHiGHStrênmọibàiHiGHSgiảixongtrong60giây;quyhoạchđộngchạy
+trêncácbàicó𝑛𝐵 ≤ 109.
+N2. Cái túi nhiều chiều: bộ OR-Library của Chu và Beasley (1998) với𝑛 ∈ {100,250}, 𝑚 ∈ {5,10};
+báocáo𝐿𝐵,𝑈𝐵,gaptheoM4sau60giây,sosánhvớiHiGHSvàOR-ToolsCP-SATcùnggiớihạn
+thờigian.
+N3. Trênmọicacó𝑛 ≤ 25,cácphươngphápchínhxácvàbiênParetokhớpvétcạn;FPTASđạtsaisố
+khôngvượt𝜀trênmọica.
+N4. Danhmụcmôphỏngtốithiểu200dựáncóràngbuộclogicvà5loạitàinguyên;phântíchđộnhạy
+(F4)trảkếtquảtrong10giây.
+6. Hướngmởrộng
+▷ XấpxỉbiênParetovớisaisố(1+𝜀)trongthờigianđathứctheo𝑛và1/𝜀(PapadimitriouvàYannakakis,
+2000);sosánhkíchthướcvàchấtlượngvớibiênchínhxác.
+▷ Mô hình bền vững với giá trị dự án không chắc chắn theo tham số ngân sách Γ (Bertsimas và Sim,
+2003): chứngminhquyvề𝑛+1bàitoándanhnghĩa,đánhgiá“giácủatínhbềnvững”.
+34
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI15
+PassAudit–đánhgiáchínhsáchmậtkhẩubằngphépđếm
+Nộidunggiáotrình: 3.1Quytắccộng,quytắcnhân;3.2Cấuhìnhtổhợp;3.4Nguyênlýbùtrừ
+Dạngsảnphẩm: Ứngdụngwebvàtiệníchmởrộngtrìnhduyệt
+Côngnghệgợiý: TypeScript(tiệních);Python(phântích);React
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Cáctổchứcthườngquyđịnhchínhsáchmậtkhẩunhư“ítnhất8kýtự,cóchữhoa,chữthường,chữsốvà
+kýtựđặcbiệt”. Đềtàidùngphépđếmtổhợpđểđịnhlượngchínhxácsốmậtkhẩuthỏamộtchínhsách,
+sosánhcácchínhsáchvớinhauvàướclượngthờigiandòtìmvétcạn,đồngthờixâydựngtiệníchtrình
+duyệtđánhgiáđộmạnhmậtkhẩungaytrênmáyngườidùngmàkhônggửimậtkhẩuđi.
+2. Môhìnhtoánhọc
+Bảng chữ cái Σ = 𝐶 ⊔⋯⊔𝐶 gồm 𝑚 lớp ký tự rời nhau. Số xâu độ dàiℓ chứa ít nhất một ký tự của
+1 𝑚
+mỗilớpđượctínhbằngnguyênlýbùtrừ:
+ℓ
+𝑁(ℓ) = ∑ (−1)|𝐽|(|Σ|−∑|𝐶 |) .
+𝑗
+𝐽⊆{1,…,𝑚} 𝑗∈𝐽
+ℓ
+Số mật khẩu của chính sách “độ dài từ ℓ đến ℓ ” là ∑ 2 𝑁(ℓ); entropy tương ứng là log của số này
+1 2 ℓ=ℓ 2
+1
+khimậtkhẩuđượcchọnđều. Cácràngbuộckhác(khôngquá𝑟kýtựgiốngnhauliêntiếp,khôngchứatên
+đăng nhập) được đếm trên ô-tô-mát hữu hạn đơn định có trạng thái đầu𝑞 , ma trận chuyển 𝐴 (𝐴 là số
+0 𝑝𝑞
+kýtựđưa𝑝tới𝑞)vàvéc-tơchỉthịtrạngtháikếtthúcf: sốxâuđộdàiℓđượcchấpnhậnbằnge⊤𝐴ℓf.
+𝑞
+0
+3. Yêucầuchứcnăng
+F1. Trìnhsoạnchínhsáchmậtkhẩu;tínhchínhxácsốmậtkhẩuhợplệ(sốnguyênlớn)vàentropy.
+F2. Sosánhhaichínhsách;ướclượngthờigiandòvétcạntheotốcđộthửdongườidùngnhập.
+F3. Tiệníchtrìnhduyệtđánhgiámộtmậtkhẩucụthể: pháthiệnmẫutừđiển,mẫubànphím,ngàytháng,
+thaykýtựkiểu“a→@”;chạyhoàntoàncụcbộ.
+F4. Sinh mật khẩu ngẫu nhiên đều trong tập mật khẩu thỏa chính sách, và sinh cụm mật khẩu từ danh
+sáchtừtiếngViệt.
+F5. ƯớclượngđộđoánđượcbằngmôhìnhMarkovbậc𝑛huấnluyệntrêndữliệumậtkhẩuđãcôngbố
+côngkhaichonghiêncứu;sosánhsốlầnđoánướclượngvớientropylýthuyếtcủachínhsách.
+F6. KiểmtramậtkhẩucónằmtrongdanhsáchmậtkhẩuđãlộbằngbộlọcBloomnhúngtrongtiệních,
+hoàntoàncụcbộ.
+F7. Đếm mã PIN và mẫu mở khóa trên lưới 3×3 của điện thoại (quy tắc không nhảy qua điểm chưa
+dùng),thốngkêtheođộdài.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhcôngthứcbùtrừcho𝑁(ℓ)(ứngviênM6),kiểmtrabằngđếmvétcạnvớiΣnhỏ;chứng
+minhchínhsáchbắtbuộcđủloạikýtựlàmgiảmsốmậtkhẩusovớichínhsáchchỉquyđịnhđộdài,
+địnhlượngmứcgiảm.
+T2. Biên dịch chính sách (lớp ký tự bắt buộc, giới hạn lặp 𝑟, cấm chuỗi con cho trước bằng ô-tô-mát
+Aho–Corasick)thànhô-tô-máttích,tốithiểuhóabằngthuậttoánHopcroft𝒪(|𝑄||Σ|log|𝑄|);chứng
+35
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+minh công thức đếm e⊤𝐴ℓf và tính bằng lũy thừa nhanh ma trận với 𝒪(|𝑄|3logℓ) phép toán số
+𝑞
+0
+nguyênlớn.
+T3. Sinh ngẫu nhiên đều: chứng minh mỗi mật khẩu hợp lệ có cùng xác suất khi lấy mẫu theo số đếm
+trênô-tô-mát;sosánhvớilấymẫuloạibỏ(sốlầnlặpkỳvọng).
+T4. Bộ lọc Bloom (𝑚 bit, 𝑘 hàm băm, 𝑛 phần tử): chứng minh không có âm tính giả; dưới giả thiết
+bămngẫunhiênlýtưởng,mộtbitcốđịnhcònbằng0vớixácsuất(1−1/𝑚)𝑘𝑛,từđósuyraxấpxỉ
+(1−𝑒−𝑘𝑛/𝑚)𝑘 chotỷlệdươngtínhgiảvà𝑘 ≈ (𝑚/𝑛)ln2;giảithíchvìsaođâychỉlàxấpxỉ.
+T5. Ước lượng số lần đoán bằng phương pháp Monte Carlo của Dell’Amico và Filippone (2015) trên
+môhìnhMarkov: chứngminhướclượngkhôngchệch,đánhgiáphươngsaitheosốmẫu.
+T6. Đếm mẫu mở khóa bằng quy hoạch động trên (tập điểm đã dùng, điểm cuối); kiểm chứng tổng số
+mẫuđộdài4–9bằng389112.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Sốđếmkhớpvétcạntrênmọichínhsáchvới|Σ| ≤ 6,ℓ ≤ 7;sốmậtkhẩuvớiℓđến128tínhtrong
+dưới1giây;kiểmđịnh𝜒2 tínhđềucủabộsinhtrêncácchínhsáchcókhôngquá104 mậtkhẩu.
+N2. Sosánhướclượngđộmạnhvớizxcvbn(Wheeler,2016)trêntốithiểu105mậtkhẩuthử: tươngquan
+hạngSpearman,phântíchcáctrườnghợplệchlớn;ướclượngMonteCarlocókhoảngtincậy.
+N3. Bộ lọc Bloom chứa tối thiểu 107 mật khẩu đã lộ, không quá 20 MB, tỷ lệ dương tính giả đo được
+khớplýthuyết;tiệníchphảnhồidưới50msmỗilầngõvàkhônggửidữliệurangoài(kiểmchứng
+bằngcôngcụtheodõimạngcủatrìnhduyệt).
+6. Hướngmởrộng
+▷ Mô hình văn phạm phi ngữ cảnh xác suất (PCFG) cho mật khẩu (Weir và cộng sự, 2009); so sánh
+đườngcongđoánvớimôhìnhMarkov.
+▷ Chínhsáchmôtảbằngô-tô-mátkhôngđơnđịnh: đếmchínhxáclà#P-khó;càiđặtsơđồxấpxỉngẫu
+nhiênFPRAScho#NFA(Arenasvàcộngsự,2021)đểđếmvàlấymẫugầnđều.
+ĐỀTÀI16
+PairTest–sinhbộcakiểmthửtổhợp𝑡-wise
+Nộidunggiáotrình: 3.2Cấuhìnhtổhợp;3.6.1NguyênlýDirichlet;3.7.2Phươngphápsinh;3.8Tốiưu
+tổhợp
+Dạngsảnphẩm: Côngcụdònglệnhvàứngdụngwebchokỹsưkiểmthử
+Côngnghệgợiý: Python;FastAPI;React;tíchhợppytest/JUnit
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Một phần mềm có 10 tham số cấu hình, mỗi tham số 4 giá trị, có 410 ≈ 106 tổ hợp, không thể kiểm thử
+hết. Cácnghiêncứuthựcnghiệmchothấyphầnlớnlỗidotươngtáccủakhôngquáhaihoặcbathamsố.
+Kiểmthửtổhợp𝑡-wisechọnmộttậpnhỏcakiểmthửsaochomọibộgiátrịcủamọi𝑡thamsốđềuxuất
+hiện. Đềtàixâydựngcôngcụsinhbộcakiểmthửnhưvậy.
+2. Môhìnhtoánhọc
+Mảng phủ CA(𝑁;𝑡,𝑘,𝑣) là ma trận 𝑁 ×𝑘 trên bảng chữ {0,…,𝑣−1} sao cho với mọi tập 𝑡 cột, mỗi
+bộ trong 𝑣𝑡 bộ giá trị xuất hiện ở ít nhất một hàng. Số hàng tối thiểu ký hiệu CAN(𝑡,𝑘,𝑣). Có cận dưới
+36
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+CAN(𝑡,𝑘,𝑣) ≥ 𝑣𝑡,vàCAN(𝑡,𝑘,𝑣) = 𝒪(𝑣𝑡𝑡log𝑘). Ràngbuộcgiữathamsố(vídụ“hệđiềuhành=iOS
+thìtrìnhduyệt≠Edge”)loạibỏmộtsốbộkhỏiyêucầuphủ. Mảngphủđộmạnhthayđổibổsungmộthọ
+tậpcột𝒞,mỗi𝐶 ∈ 𝒞phảiđượcphủvớiđộmạnh|𝐶| > 𝑡.
+3. Yêucầuchứcnăng
+F1. Khaibáothamsố,giátrịvàràngbuộcbằngtệpYAMLhoặcgiaodiệnweb.
+F2. Sinhmảngphủcho𝑡 = 2,3,4;hiểnthịsốca,tỷlệphủ,sosánhvớisốtổhợpđầyđủ.
+F3. Kiểmtramộtbộcacósẵn: liệtkêcácbộ𝑡giátrịcònthiếu.
+F4. XuấtcakiểmthửraCSV,JSONvàmãkiểmthửthamsốhóachopytest/JUnit.
+F5. Sinhthêmcađểbổsungchobộcacósẵn(kiểmthửtăngdần).
+F6. Ràngbuộcthamsốlàbiểuthứclogictùyý;tínhhợplệcủatừngbộcầnphủđượckiểmtrabằngbộ
+giảiSAT(dùnglạiĐềtài02,PySATlàmđốichứng);báocáocácbộkhôngthểphủ.
+F7. Mảngphủđộmạnhthayđổi: ngườidùngkhaibáonhómthamsốcầnđộmạnhcaohơn(vídụ𝑡 = 4
+trongnhóm,𝑡 = 2toàncục).
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhcậndưới𝑣𝑡 vàcậndướimạnhhơnkhicóràngbuộc,dùngnguyênlýDirichlet.
+T2. XâydựngchínhxácCA(𝑞2;2,𝑞+1,𝑞)từ𝑞−1hìnhvuôngLatintrựcgiao,trướchếtkhi𝑞 nguyên
+tố, sau đó khi 𝑞 là lũy thừa nguyên tố bằng số học trên trường hữu hạn GF(𝑞) do nhóm tự cài đặt;
+chứngminhtínhphủ.
+T3. Chứngminhphépdựngtích: từCA(𝑁;2,𝑘,𝑣)vàCA(𝑀;2,ℓ,𝑣)dựngđượcCA(𝑁 +𝑀;2,𝑘ℓ,𝑣)
+(ứngviênM6);kếthợpvớiT2đểsinhmảnglớncóíthàng.
+T4. CàiđặtAETGvàIPOG(mởrộngchođộmạnhthayđổi). Chứngminhbằngphươngphápxácsuất
+rằngluôncómộthàngphủítnhấtmộtphần𝑣−𝑡 sốbộchưaphủ,suyracận𝒪(𝑣𝑡log((𝑘)𝑣𝑡))hàng;
+𝑡
+càiđặtthuậttoánmậtđộ(densityalgorithm)dùngphươngphápkỳvọngcóđiềukiệnđểđạtcậnnày
+mộtcáchtấtđịnh,cóchứngminh.
+T5. Đếm số bộ cần phủ (𝑘)𝑣𝑡; phân tích độ phức tạp thời gian và bộ nhớ của mỗi bước IPOG; thiết kế
+𝑡
+cấutrúcbảngbitchotậpbộchưaphủ.
+T6. Chứngminhbàitoán“mộtbộ𝑡giátrịcóphủđượcdướitậpràngbuộchaykhông”làNP-đầyđủkhi
+ràngbuộclàcôngthứcCNFtùyý;chứngminhtínhđúngcủaphépmãhóaSATởF6.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Mọimảngsinhra(kểcảkhicóràngbuộc)đượckiểmchứngphủđủbằngmộtbộkiểmtrađộclập.
+N2. SosánhsốhàngvàthờigianvớiPICTvàvớibảngkíchthướcmảngphủtốtnhấtđãcôngbố(bảng
+doColbournduytrì)trênítnhất50cấuhình,gồm𝑡 = 2với𝑘đến200và𝑡 = 3,4với𝑘đến30;mỗi
+cấuhìnhsinhxongtrong5phút.
+N3. Các mô hình có ràng buộc trong bộ chuẩn của Cohen, Dwyer và Shi (2008): số hàng, thời gian so
+vớiPICT.
+N4. Canghiêncứu: ứngdụngwebthậtcólỗicàicắm;sốlỗipháthiệnsovớikiểmthửngẫunhiêncùng
+sốca,lặpítnhất30lầnđểcókhoảngtincậy.
+6. Hướngmởrộng
+▷ Mảng định vị (locating arrays, Colbourn và McClary, 2008): không chỉ phát hiện mà còn xác định
+tươngtácgâylỗi;xâydựngvàđánhgiá.
+37
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+▷ TínhchínhxácCAN(𝑡,𝑘,𝑣)chothamsốnhỏbằngSAThoặcMaxSATcópháđốixứng;đốichiếuvới
+bảngđãcôngbố.
+ĐỀTÀI17
+ExamGen–sinhđềthihoánvịvàsơđồchỗngồichốnggianlận
+Nộidunggiáotrình: 3.2Hoánvị,chỉnhhợp;3.4.3Sốmấtthứtự;3.7Bàitoánliệtkê;4.6.2Tômàuđồ
+thị
+Dạngsảnphẩm: Ứngdụngwebchogiảngviênvàbộphậnkhảothí
+Côngnghệgợiý: Python;FastAPI;React;xuấtPDFbằngLATEXhoặcthưviệnPDF
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Khitổchứcthitrắcnghiệm,bộphậnkhảothítạonhiềumãđềbằngcáchhoánvịcâuhỏivàphươngán,rồi
+xếpchỗsaochothísinhngồigầnnhaukhôngcùngmãđề. Đềtàixâydựnghệthốngsinhmãđềtừngân
+hàngcâuhỏi,bảođảmcácmãđề“khácnhauđủnhiều”,xếpsơđồchỗngồivàchấmbàitựđộngtheođúng
+mãđề.
+2. Môhìnhtoánhọc
+Mộtđềgồm𝑞 câu,câu𝑖có𝑎 phươngán;mộtmãđềlàbộ(𝜋,𝜏 ,…,𝜏 ),trongđó𝜋 ∈ 𝑆 làhoánvịcâu
+𝑖 1 𝑞 𝑞
+hỏi và 𝜏 ∈ 𝑆 là hoán vị phương án. Số mã đề khả dĩ là 𝑞!∏ 𝑎 !. Hai mã đề được xem là khác biệt
+𝑖 𝑎 𝑖 𝑖 𝑖
+mạnh khi hoán vị tương đối của chúng là một mất thứ tự, tức là không câu nào ở cùng vị trí; số mất thứ
+tự là 𝐷 = 𝑞!∑ 𝑞 (−1)𝑖/𝑖!. Phòng thi là đồ thị lưới; quan hệ “ngồi gần” (kề ngang, dọc, chéo) cho đồ
+𝑞 𝑖=0
+thịvua;xếpmãđềlàtômàuđồthịnàysaochođỉnhkềkhácmàu. Tập𝐶 ⊆ 𝑆 làmãhoánvịvớikhoảng
+𝑞
+cáchtốithiểu𝑑 khihaihoánvịkhácnhaubấtkỳtrong𝐶 khácnhauởítnhất𝑑 vịtrí. Saukhichấm, mô
+hìnhIRThaithamsốchoxácsuấtthísinhnănglực𝜃trảlờiđúngcâu𝑖là𝑃 (𝜃) = 1/(1+𝑒−𝑎 𝑖 (𝜃−𝑏 𝑖 )).
+𝑖
+3. Yêucầuchứcnăng
+F1. Quảnlýngânhàngcâuhỏitheochủđềvàmứcđộ;trộnđềtheomatrậnđềthi.
+F2. Sinh𝑘mãđề;kiểmtravàhiểnthịkhoảngcáchgiữacáccặpmãđề.
+F3. Xếpsơđồchỗngồichophòngcókíchthướcvàchỗtrốngtùyý;xuấtdanhsáchdánphòng.
+F4. XuấtđềthivàđápánraPDF;chấmbàitừtệpkếtquảquétphiếu(CSV)theomãđề.
+F5. Thốngkêđộkhó,độphânbiệtcủatừngcâusaukhichấm.
+F6. Câu hỏi tham số hóa: mẫu câu có tham số ngẫu nhiên trong miền cho trước, đáp án tính tự động;
+phươngánnhiễusinhtừcáclỗisaiđiểnhình;đápánđượckiểmchứngbằngmộtbộtínhđộclập.
+F7. Phân tích câu hỏi theo IRT hai tham số: ước lượng 𝑎 , 𝑏 và năng lực 𝜃; vẽ đường cong đặc trưng
+𝑖 𝑖
+câuhỏivàhàmthôngtincủatừngmãđề.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứng minh công thức 𝐷 bằng nguyên lý bù trừ và bằng truy hồi 𝐷 = (𝑞 −1)(𝐷 +𝐷 );
+𝑞 𝑞 𝑞−1 𝑞−2
+chứngminh𝐷 /𝑞! → 𝑒−1.
+𝑞
+T2. Thuật toán Fisher–Yates; chứng minh mỗi hoán vị có xác suất 1/𝑞!. Sinh mất thứ tự ngẫu nhiên
+đều bằng lấy mẫu loại bỏ (tính số lần lặp kỳ vọng) và bằng thuật toán không loại bỏ của Martínez,
+PanholzervàProdinger(2008);trìnhbàychứngminhtínhđều.
+T3. DùnghìnhvuôngLatincấp𝑘đểtạo𝑘mãđềđôimộtmấtthứtự;chứngminhtínhchất.
+38
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T4. Mãhoánvị: chứngminhquảcầuHammingbánkính𝑟trong𝑆 có∑ 𝑟 (𝑞)𝐷 phầntử;chứngminh
+𝑞 𝑖=0 𝑖 𝑖
+mã cực đại (không thêm được phần tử) có cỡ ít nhất 𝑞!/∑ 𝑑−1 (𝑞)𝐷 (cận Gilbert–Varshamov) và
+𝑖=0 𝑖 𝑖
+mọimãcócỡkhôngquá𝑞!/(𝑑−1)!(cậnkiểuSingleton,ứngviênM6);càiđặtxâydựngthamlam
+ngẫunhiênhóa,sosánhcỡmãvớihaicận.
+T5. Chứng minh đồ thị vua trên lưới ít nhất 2×2 ô có sắc số 4, và tổng quát: đồ thị “không cùng mã
+trong khoảng cách Chebyshev 𝑟” trên lưới ít nhất (𝑟+1)×(𝑟+1) có sắc số (𝑟+1)2; xây dựng
+phéptôtườngminh;phòngcóôtrốngxửlýbằngDSATURkèmcậndướiclique.
+T6. IRT: chứng minh với tham số câu hỏi cố định (𝑎 > 0), hàm log hợp lý theo 𝜃 lõm chặt, nên ước
+𝑖
+lượng hợp lý cực đại (khi tồn tại) là duy nhất và tìm được bằng phương pháp Newton có tìm kiếm
+theotia;chỉrakhinàonghiệmkhôngtồntại. Ướclượngthamsốcâuhỏibằnghợplýcựcđạibiên
+vớithuậttoánEM(BockvàAitkin,1981).
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Ngânhàngtốithiểu3000câu (cóthểsinhmột phầntừmẫuthamsố hóa); sinh24 mãđềđúngma
+trậnđềthitrongdưới10giây;chấmbàiđúng100%trêntậpphiếuthửcóđápán.
+N2. Kiểmđịnh𝜒2 tínhđềucủabộsinhhoánvịvàbộsinhmấtthứtựvới𝑞 ≤ 8.
+N3. Mãhoánvị: bảngcỡmãtìmđượcsovớihaicậnởT4cho𝑞 ≤ 12vànhiềugiátrị𝑑.
+N4. IRT: trên dữ liệu mô phỏng 2000 thí sinh, 60 câu, sai số căn trung bình bình phương của tham số
+giảmkhităngcỡmẫu;kếtquảkhớpgóimirtcủaR(Chalmers,2012)trêncùngdữliệu.
+6. Hướngmởrộng
+▷ Lắprápđềsongsongbằngquyhoạchnguyên: cácmãđềđúngmatrậnđềthivàcóhàmthôngtinIRT
+gầnnhau(vanderLinden,2005).
+▷ Pháthiệnsaochépbàibằngchỉsốthốngkê(vídụchỉsố𝜔củaWollack,1997)kếthợpđồthịchỗngồi;
+đánhgiátỷlệbáođộnggiảtrêndữliệumôphỏng.
+39
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓMD. LÝTHUYẾTĐỒTHỊ
+ĐỀTÀI18
+ViRoute–tìmđườngđôthịtrêndữliệuOpenStreetMap
+Nộidunggiáotrình: 4.5Bàitoánđườngđingắnnhất;4.5.6ĐịnhtuyếntrênbảnđồViệtNam;4.2Biểu
+diễnđồthị
+Dạngsảnphẩm: Ứngdụngwebbảnđồtìmđường
+Côngnghệgợiý: PythonhoặcC++(lõi);osmnxđểtảidữliệu;FastAPI;React+Leaflet
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Ứngdụngbảnđồlàsảnphẩmtiêubiểucủalýthuyếtđồthị. ĐềtàipháttriểnDựán4.1củagiáotrình: xây
+dựng dịch vụ tìm đường cho một thành phố Việt Nam trên dữ liệu OpenStreetMap, với các thuật toán từ
+cơbảnđếntăngtốc,cóxétđườngmộtchiều,loạiphươngtiệnvàtắcđườngtheogiờ.
+2. Môhìnhtoánhọc
+Mạng đường là đồ thị có hướng có trọng số 𝐺 = (𝑉,𝐸,𝑤); đỉnh là giao lộ, cung là đoạn đường một
+chiều hoặc hai chiều, 𝑤(𝑒) là độ dài hoặc thời gian đi. Truy vấn (𝑠,𝑡) tìm đường đi 𝑃 cực tiểu 𝑤(𝑃) =
+∑ 𝑤(𝑒). Thuật toán A* dùng hàm ước lượng ℎ ∶ 𝑉 → ℝ ; ℎ chấp nhận được khi ℎ(𝑣) ≤ 𝑑(𝑣,𝑡),
+𝑒∈𝑃 ≥0
+nhấtquánkhiℎ(𝑢) ≤ 𝑤(𝑢,𝑣)+ℎ(𝑣)vớimọicung. Vớitrọngsốphụthuộcthờigian𝑤 (𝜃),yêucầutính
+𝑒
+chất FIFO: 𝜃 ≤ 𝜃 ⇒ 𝜃 +𝑤 (𝜃 ) ≤ 𝜃 +𝑤 (𝜃 ). Với giao thông công cộng theo lịch trình (GTFS),
+1 2 1 𝑒 1 2 𝑒 2
+mộtkếtnốilàbộ(bếnđi,bếnđến,giờđi,giờđến)thuộcmộtchuyếnxe;truyvấntìmhànhtrìnhđếnsớm
+nhấtcóxétthờigianđibộchuyểntuyến.
+3. Yêucầuchứcnăng
+F1. TảivàtiềnxửlýdữliệuOSMcủamộtquậnhoặcthànhphố;xâydựngdanhsáchkềcóhướng;lưu
+ởdạngnhịphângọn.
+F2. Chọn điểm đi, điểm đến trên bản đồ hoặc bằng ô tìm kiếm địa chỉ; hiển thị đường đi, độ dài, thời
+giandựkiến.
+F3. Tùychọnphươngtiện(ôtô,xemáy,đibộ)vớiquytắccấmvàtốcđộkhácnhau;tránhmộtkhuvực
+dongườidùngkhoanhvùng.
+F4. Hiểnthịtrựcquanvùngđỉnhđãduyệtcủatừngthuậttoánđểsosánh.
+F5. Địnhtuyếntheogiờkhởihànhvớihồsơtốcđộgiờcaođiểm.
+F6. Đềxuất𝑘đườngthaythếkhônglặp,lọcbỏcácđườnggầntrùngnhau.
+F7. Địnhtuyếnđaphươngthứcđibộ–xebuýttrêndữliệuGTFScôngkhai(củamộtthànhphốViệtNam
+nếucó,nếukhôngthìmộtthànhphốcóGTFSmở);hiểnthịhànhtrìnhvàcáclầnchuyểntuyến.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtDijkstravớihàngđợiưutiên;chứngminhtínhđúngbằngbấtbiến“mọiđỉnhđãcốđịnhcó
+nhãnbằngkhoảngcáchthật”;phântích𝒪((|𝑉|+|𝐸|)log|𝑉|).
+T2. CàiđặtA*vớiℎlàkhoảngcáchđườngtrònlớnchiavậntốctốiđa; chứngminhℎnhấtquán,nhất
+quánkéotheochấpnhậnđược,vàA*vớiℎnhấtquántrảvềđườngđingắnnhất(ứngviênM6).
+T3. Cài đặt Dijkstra hai chiều, ALT với điểm mốc và Contraction Hierarchies (Geisberger và cộng sự,
+2008);chứngminhcậndướiALTbằngbấtđẳngthứctamgiác;chứngminhtínhđúngcủatruyvấn
+40
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+CH:luôntồntạimộtđườngđingắnnhấtdạng“lênrồixuống”theothứhạngđỉnhtrongđồthịđãbổ
+sungcạnhtắt.
+T4. Chứngminh Dijkstra phụ thuộc thời gian cho kết quả đúng dưới tính chất FIFO và nêu phản ví dụ
+khiFIFObịviphạm.
+T5. Cài đặt thuật toán Yen cho 𝑘 đường đi ngắn nhất không lặp; chứng minh tính đúng và độ phức tạp
+𝒪(𝑘|𝑉|(|𝐸|+|𝑉|log|𝑉|)).
+T6. Cài đặt thuật toán quét kết nối CSA (Dibbelt và cộng sự, 2018) hoặc RAPTOR (Delling, Pajor và
+Werneck,2015)chotruyvấnđếnsớmnhất;chứngminhtínhđúng;đốichiếuvớiDijkstratrênđồthị
+mởrộngtheothờigian.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Trên 104 truy vấn ngẫu nhiên, mọi thuật toán cho cùng độ dài đường đi với Dijkstra; báo cáo thời
+giantruyvấnvàsốđỉnhduyệt.
+N2. Đồthịtoànthànhphố(HàNộihoặcTP.HồChíMinh)từOpenStreetMapvàđồthịchuẩnDIMACS
+9th Implementation Challenge cỡ 106 đỉnh (ví dụ USA‐road‐d.FLA): tiền xử lý CH dưới 15 phút,
+thờigiantruyvấntrungvịdưới5ms,nhanhhơnDijkstramộtchiềuítnhất100lần(mứcnàycầnlõi
+C++hoặcRust).
+N3. SosánhvớiOSRMtrêncùngdữliệuOSM:độdàiđườngđi,thờigiantruyvấn,thờigiantiềnxửlý;
+giảithíchcáckhácbiệt(hồsơphươngtiện,cấmrẽ).
+N4. GTFS: kết quả CSA/RAPTOR trùng với Dijkstra trên đồ thị mở rộng theo thời gian trên 103 truy
+vấn.
+6. Hướngmởrộng
+▷ Gánnhãntrungtâm(hublabeling)bằnggánnhãnmốccócắttỉa(Akiba,IwatavàYoshida,2013)cho
+truyvấncỡmicrogiây;phântíchđánhđổibộnhớ.
+▷ Địnhtuyếntùybiến(CustomizableRoutePlanning,Dellingvàcộngsự,2011): cậpnhậttrọngsốtheo
+tìnhtrạnggiaothôngtrongvàigiâymàkhôngtiềnxửlýlạitoànbộ.
+ĐỀTÀI19
+EpiNet–môphỏnglâynhiễmvàchiếnlượctiêmchủngtrênmạng
+Nộidunggiáotrình: 4.1Kháiniệmcơbản,bậcđỉnh;4.3Liênthông,BFS;4.3.3Đỉnhcắtvàtínhvững
+chắc
+Dạngsảnphẩm: Ứngdụngwebmôphỏngphụcvụgiảngdạyvàphântíchchínhsách
+Côngnghệgợiý: Python(lõimôphỏng); FastAPI;React+thưviệnvẽđồthị; WebWorkerchomô
+phỏngnhỏ
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Dịch bệnh, tin giả hay mã độc lan truyền theo cấu trúc mạng tiếp xúc. Cấu trúc mạng quyết định tốc độ
+lâylanvàhiệuquảcủabiệnphápcanthiệp. ĐềtàipháttriểnDựán4.2củagiáotrìnhthànhứngdụngweb
+môphỏngmôhìnhSIRtrêncácloạimạngkhácnhauvàsosánhchiếnlượctiêmchủngvớicùngsốliều.
+2. Môhìnhtoánhọc
+Mạngtiếpxúc𝐺 = (𝑉,𝐸). Mỗiđỉnhcótrạngtháitrong{𝑆,𝐼,𝑅}. Ởmỗibướcthờigianrờirạc,mộtđỉnh
+𝐼lâychomỗilánggiềng𝑆vớixácsuất𝛽vàchuyểnsang𝑅vớixácsuất𝛾. Tiêmchủnglàchọntập𝑊 ⊆ 𝑉,
+41
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+|𝑊| ≤ 𝑘, đặt sẵn trạng thái 𝑅; mục tiêu cực tiểu kỳ vọng số đỉnh từng nhiễm bệnh. Các mô hình mạng:
+Erdős–Rényi𝐺(𝑛,𝑝),Watts–Strogatz,Barabási–Albert. Trongxấpxỉtrườngtrungbìnhkhôngđồngnhất,
+ngưỡngdịchtỷlệvới⟨𝑘⟩/⟨𝑘2⟩,giảithíchvìsaomạngphitỷlệcóngưỡngrấtthấp. Trênmôhìnhcấuhình,
+khi mỗi cạnh truyền bệnh độc lập với xác suất 𝒯, dịch lớn chỉ xảy ra khi 𝒯 > 𝒯 = ⟨𝑘⟩/(⟨𝑘2⟩−⟨𝑘⟩)
+𝑐
+(Newman,2002).
+3. Yêucầuchứcnăng
+F1. Sinhmạngtheobamôhìnhhoặcnhậpmạngthật(danhsáchcạnh);hiểnthịphânbốbậc,hệsốphân
+cụm,đườngkính.
+F2. MôphỏngSIRvớithamsốđiềuchỉnh;hoạtcảnhlantruyềntrênđồthị;đườngcong𝑆(𝑡),𝐼(𝑡),𝑅(𝑡)
+trungbìnhquanhiềulầnchạyvàdảitincậy.
+F3. Chiếnlượctiêmchủng: ngẫunhiên,theobậc,theođộtrunggian,theođỉnhcắt,“tiêmcholánggiềng”
+(acquaintanceimmunization).
+F4. Sosánhchiếnlượcbằngbiểuđồquymôdịchtheosốliều.
+F5. MôhìnhSEIR,SIRthờigianliêntục;mạngnhiềulớp(giađình,trườnghọc,nơilàmviệc)vớihệsố
+lâyriêng;chiếnlượctiêmchủngthamlamcóđánhgiáMonteCarlo.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Càiđặtcácbộsinhmạngtrongthờigiantuyếntínhtheosốcạnh(BatageljvàBrandes,2005);chứng
+minh bậc trung bình kỳ vọng của 𝐺(𝑛,𝑝) bằng (𝑛−1)𝑝 và kiểm chứng thực nghiệm phân bố bậc
+củamôhìnhBarabási–Albert.
+T2. Cài đặt thuật toán Brandes tính độ trung gian 𝒪(|𝑉||𝐸|) và thuật toán Tarjan tìm đỉnh cắt; chứng
+minhtínhđúngcủatiêuchílow.
+T3. Chứng minh rằng khi 𝛾 = 1 (mỗi đỉnh nhiễm đúng một bước), tập đỉnh từng nhiễm có cùng phân
+phối với thành phần liên thông chứa nguồn trong đồ thị con thu được bằng cách giữ mỗi cạnh độc
+lậpvớixácsuất𝛽 (thẩmthấucạnh).
+T4. ThuậttoánNewman–Ziff(2000): cấutrúchợp–tìmvớihợptheohạngvànénđườngtínhkíchthước
+thànhphầnlớnnhấtchomọimứcthẩmthấutrongmộtlầnquét;chứngminhtínhđúngcủacấutrúc
+hợp–tìm(ứngviênM6),trìnhbàyphântíchkhấuhao𝒪(𝛼(𝑛))mỗithaotác(Tarjan,1975).
+T5. Mô phỏng hướng sự kiện cho SIR thời gian liên tục bằng hàng đợi ưu tiên, 𝒪((|𝑉|+|𝐸|)log|𝑉|)
+mỗilầnchạy;lậpluậntươngđươngvềphânphốivớithuậttoánGillespiekhicácthờigiancóphân
+phốimũ;xácđịnhsốlầnlặpđểsaisốchuẩnnhỏhơnngưỡngchotrước.
+T6. Rút ra 𝒯 trên mô hình cấu hình bằng quá trình phân nhánh và hàm sinh. Chỉ ra bằng phản ví dụ
+𝑐
+rằnghàm“sốđỉnhđượccứu”theotậptiêmchủngnóichungkhôngdướimôđun(khácbàitoáncực
+đại ảnh hưởng của Kempe, Kleinberg và Tardos, 2003), nên tham lam không có bảo đảm 1−1/𝑒;
+càiđặtthamlamvớiđánhgiálười(CELF,Leskovecvàcộngsự,2007).
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Mạngtổnghợpđến106đỉnhvàmạngthậtcôngkhai(mạngtiếpxúcSocioPatterns,cácmạngxãhội
+trongSNAP);mỗicấuhìnhchạyítnhất1000lầnvớihạtgiốngghilại;mộtlầnmôphỏngtrênmạng
+106 cạnhdưới2giây.
+N2. ĐốichứngphânphốiquymôdịchvớithưviệnEoN(MillervàTing)bằngkiểmđịnhKolmogorov–
+Smirnov;chỉsốtrungtâmkhớpNetworkXtrênmạngnhỏ.
+N3. Vớiphânbốbậccóphươngsaihữuhạn,ngưỡngướclượngbằngNewman–Ziffkhớp𝒯 lýthuyết
+𝑐
+vớisaisốtươngđốikhôngquá10%.
+42
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N4. Báocáotrảlờicâuhỏicủagiáotrình(chiếnlượchiệuquảnhấtvớicùngsốliềutrêntừngloạimạng;
+vìsaomạngphitỷlệdễtổnthươngtrướctấncôngcóchủđích),cósosánhthamlamCELF.
+6. Hướngmởrộng
+▷ Phá vỡ mạng tối ưu (network dismantling): chiến lược ảnh hưởng tập thể (Morone và Makse, 2015)
+hoặctruyềnniềmtin(Braunsteinvàcộngsự,2016);sosánhvớithamlamCELF.
+▷ Truy vết nguồn lây từ ảnh chụp trạng thái nhiễm bằng độ trung tâm tin đồn (Shah và Zaman, 2011);
+đánhgiáxácsuấtxácđịnhđúngnguồn.
+ĐỀTÀI20
+ExamSched–lậplịchthivàphânphòngthi
+Nộidunggiáotrình: 4.6.2Tômàuđồthị;4.7Luồngcựcđại;4.8Ghépcặptrênđồthịhaiphía
+Dạngsảnphẩm: Ứngdụngwebchophòngkhảothí
+Côngnghệgợiý: Python;FastAPI;React;xuấtExcel/PDF
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Cuốimỗihọckỳ,phòngkhảothíphảixếphàngtrămmônthivàocáccasaochokhôngsinhviênnàothi
+haimôncùngca,rồiphânsinhviênvàophòngthitheosứcchứavàphâncôngcánbộcoithi. Đềtàiphát
+triểnphần(a)và(c)củaDựán4.3tronggiáotrìnhthànhhệthốnghoànchỉnh.
+2. Môhìnhtoánhọc
+Đồthịxungđột𝐺 = (𝑀,𝐸): đỉnhlàmônthi,cạnhnốihaimôncóchungítnhấtmộtsinhviên;trọngsố
+cạnhlàsốsinhviênchung. Mộtlịchthilàphéptômàuđỉnh𝑐 ∶ 𝑀 → {1,…,𝑇}hợplệ;sốcatốithiểulà
+𝜒(𝐺). Ràngbuộcmềm: hạnchếsinhviênthihaicaliêntiếp,phạt∑ 𝑤 [|𝑐(𝑢)−𝑐(𝑣)| = 1]. Bộ
+𝑢𝑣∈𝐸 𝑢𝑣
+dữliệuTorontodùngchiphílâncậncủaCarter,LaportevàLee(1996),với𝑁 làtổngsốsinhviên:
+𝑆
+1 ⎧ {25−𝛿, 1 ≤ 𝛿 ≤ 5,
+Π(𝑐) = ∑ 𝑤 𝜋(|𝑐(𝑢)−𝑐(𝑣)|), 𝜋(𝛿) =
+𝑁 𝑆 𝑢𝑣∈𝐸 𝑢𝑣 ⎨ { ⎩ 0, 𝛿 > 5.
+Phânphòngtrongmộtcalàbàitoánluồng: nguồn→môn(sứcchứabằngsốsinhviêncủamôn)→phòng
+(sứcchứaphòng)→đích;cóphươngánkhivàchỉkhigiátrịluồngcựcđạibằngtổngsốsinhviên.
+3. Yêucầuchứcnăng
+F1. Nhập danh sách đăng ký thi, danh sách phòng, số ca khả dụng; dựng đồ thị xung đột và hiển thị
+thốngkê.
+F2. Xếplịchthivớisốcatốithiểutìmđược;chophépcốđịnhtrướccacủamộtsốmôn.
+F3. Phânphòngchotừngca;cảnhbáokhikhôngđủphòngvàchỉralátcắtcựctiểugâythiếu.
+F4. Phâncôngcánbộcoithicânbằngtải,tránhcánbộcoithimônmìnhgiảngdạy.
+F5. Tracứulịchthicánhânchosinhviên;xuấtlịchvàdanhsáchphòng.
+F6. Sinhviêncónhucầuđặcbiệt: phòngriêng,thêmthờigianlàmbài,khôngthihaicatrongcùngmột
+ngày;cácràngbuộcnàyđượcđưavàomôhìnhtômàuvàmôhìnhluồngphânphòng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Cài đặt Welsh–Powell, DSATUR và quay lui chính xác cho đồ thị nhỏ; dùng clique tìm được làm
+cậndướiđểchứngnhậntốiưukhihaicậntrùngnhau.
+43
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T2. Cài đặt Edmonds–Karp; chứng minh định lý luồng cực đại – lát cắt cực tiểu và độ phức tạp
+𝒪(|𝑉||𝐸|2).
+T3. Phâncôngcoithibằngghépcặphaiphía(Hopcroft–Karp)hoặcluồngcócậndưới;chứngminhđiều
+kiệntồntạitheođịnhlýHall.
+T4. Hoán đổi hai lớp màu (chuỗi Kempe): chứng minh phép hoán đổi giữ tính hợp lệ (ứng viên M6).
+CàiđặtluyệnkimmôphỏnghoặctabutrênlâncậnKempevớiđánhgiágiatăngchiphíΠ.
+T5. Môhìnhquyhoạchnguyênchotômàukèmbấtđẳngthứcclique(nhưĐềtài12)vàràngbuộcphá
+đốixứng;giảibằngHiGHShoặcOR-ToolsCP-SATlàmđốichứng.
+T6. Cận dưới sắc số phân số 𝜒 (𝐺) bằng sinh cột (Mehrotra và Trick, 1996): chứng minh 𝜔(𝐺) ≤
+𝑓
+𝜒 (𝐺) ≤ 𝜒(𝐺);bàitoánconlàtậpđộclậptrọngsốcựcđại. Chứngminhrằngởmỗivònglặp,nếu
+𝑓
+nghiệm đối ngẫu 𝑦 ≥ 0 của bài toán chủ thu hẹp có 𝜃 = max ∑ 𝑦 > 0 (cực đại trên mọi tập
+𝐼 𝑣∈𝐼 𝑣
+độclập𝐼)thì∑ 𝑦 /𝜃 ≤ 𝜒 (𝐺);dùng⌈𝜒 ⌉đểchứngnhậnsốcatốithiểukhicliquekhôngđủ.
+𝑣 𝑣 𝑓 𝑓
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Đủ13bộToronto: sốcavàchiphílâncậnΠsovớikếtquảtốtnhấtđãcôngbố;mụctiêuthamkhảo
+chênhlệchkhôngquá15%trênđasốbộ.
+N2. Bộ ITC 2007 Track 1 (lập lịch thi có phòng và ràng buộc bổ sung): nghiệm không vi phạm ràng
+buộccứngtrêntốithiểu8trong12bộ.
+N3. ĐốichứngvớiOR-ToolsCP-SAThoặcHiGHScùnggiớihạn10phút: sốca,chiphí,cáccậndưới
+(clique,⌈𝜒 ⌉,bộgiải)báocáotheoM4.
+𝑓
+N4. Dữ liệu ẩn danh của một trường: lịch không có xung đột, so sánh với lịch thực tế đã dùng; phân
+phòngchomọicatrongdưới5giây.
+6. Hướngmởrộng
+▷ Cận dưới bằng hàm theta của Lovász qua quy hoạch nửa xác định, với định lý kẹp𝜔(𝐺) ≤ 𝜗(𝐺) ≤
+𝜒(𝐺);sosánhvới𝜒 .
+𝑓
+▷ Lậplịchlạikhicóbiếnđộng(mônthibịdời,phònghỏng): cựctiểusốsinhviênbịảnhhưởng;đánh
+giátínhbềnvữngcủalịchbanđầu.
+ĐỀTÀI21
+SNA-Insight–phântíchmạngxãhộivàpháthiệncộngđồng
+Nộidunggiáotrình: 4.2Biểudiễnđồthị;4.3Liênthông,DFS,BFS;4.3.3Đỉnhcắt,cầu;4.3.5Lũythừa
+matrậnkề
+Dạngsảnphẩm: Bảngđiềukhiểnphântíchmạngtrênweb
+Côngnghệgợiý: Python;FastAPI;React+Sigma.js/Cytoscape.js
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Phântíchmạngxãhộigiúptìmngườicóảnhhưởng,pháthiệnnhómcộngđồng,nhậndiệntàikhoảnbất
+thường. Đềtàixâydựngbảngđiềukhiểnnhậnmộtmạng(mạngđồngtácgiả,mạngtríchdẫn,mạngtương
+tác)vàtínhtoáncácchỉsốtrungtâm,cấutrúcliênthôngvàcộngđồng.
+2. Môhìnhtoánhọc
+Đồthị𝐺 = (𝑉,𝐸)vôhướnghoặccóhướng,cóthểcótrọngsố. Chỉsốtrungtâm: bậc;độgần𝐶 (𝑣) =
+𝐶
+44
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+(𝑛 − 1)/∑ 𝑑(𝑣,𝑢); độ trung gian 𝐶 (𝑣) = ∑ 𝜎 (𝑣)/𝜎 ; PageRank là phân phối dừng r =
+𝑢 𝐵 𝑠≠𝑣≠𝑡 𝑠𝑡 𝑠𝑡
+𝛼𝑃⊤r+(1−𝛼)1/𝑛củabướcđingẫunhiêncódịchchuyển. Độđomô-đuncủaphânhoạch𝒞:
+1 𝑘 𝑘
+𝑄 = ∑(𝐴 − 𝑢 𝑣)[𝑐(𝑢) = 𝑐(𝑣)].
+2𝑚 𝑢𝑣 2𝑚
+𝑢,𝑣
+Dựđoánliênkếtgánđiểmchocặpđỉnhchưakề,vídụchỉsốAdamic–Adar
+1
+𝐴𝐴(𝑢,𝑣) = ∑ .
+log|𝑁(𝑤)|
+𝑤∈𝑁(𝑢)∩𝑁(𝑣)
+3. Yêucầuchứcnăng
+F1. NhậpmạngtừCSV,GraphMLhoặcthuthậptừnguồndữliệumở(vídụdữliệuđồngtácgiảtừcơ
+sởdữliệuthưmụcmở).
+F2. Tínhvàxếphạngcácchỉsốtrungtâm;hiểnthịphânbố;sosánhthứhạnggiữacácchỉsố.
+F3. Pháthiệnthànhphầnliênthông(liênthôngmạnhvớiđồthịcóhướng),cầu,đỉnhcắt.
+F4. Pháthiệncộngđồngvàtômàutheocộngđồng;hiểnthị𝑄.
+F5. Tìmđườngliênhệngắnnhấtgiữahaingười;đếmsốđườngđiđộdài𝑘bằnglũythừamatrậnkề.
+F6. Dự đoán liên kết bằng láng giềng chung, Jaccard, Adamic–Adar; đánh giá trên tách tập cạnh theo
+thờigian.
+F7. Mạngtheothờigian: pháthiệncộngđồngtrêntừnglátthờigian,ghépcộngđồnggiữacácláttheo
+chỉsốJaccard;hiểnthịsựhìnhthành,táchvànhậpcộngđồng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtthuậttoánBrandeschođộtrunggian;chứngminhcôngthứctíchlũyphụthuộc. Vớimạng
+lớn,ướclượngbằnglấymẫuđỉnhnguồn: chứngminhướclượngkhôngchệch;dùngbấtđẳngthức
+Hoeffdingvàchặnhợpđểchọnsốmẫubảođảmsaisốtuyệtđối𝜀trênđộtrunggianchuẩnhóacủa
+mọiđỉnhvớixácsuấtítnhất1−𝛿.
+T2. Cài đặt PageRank bằng phép lặp lũy thừa; chứng minh với 0 < 𝛼 < 1 phép lặp hội tụ (ánh xạ co
+theochuẩnℓ vớihệsố𝛼;ứngviênM6)vàđánhgiásốbướcđểsaisốnhỏhơn𝜀. Càiđặtthuậttoán
+1
+đẩy(push)củaAndersen,ChungvàLang(2006)choPageRankcánhânhóaxấpxỉ;chứngminhbất
+biếncủaphépđẩyvàtổngkhốilượngcôngviệc𝒪(1/(𝜀(1−𝛼))),khôngphụthuộckíchthướcđồ
+thị.
+T3. Cài đặt Louvain và Leiden (Traag, Waltman và van Eck, 2019); chứng minh biến thiên Δ𝑄 khi
+chuyển một đỉnh sang cộng đồng láng giềng tính được trong thời gian tỷ lệ với bậc; minh họa
+LouvaincóthểsinhcộngđồngkhôngliênthôngvàLeidenkhắcphụcđiềuđó.
+T4. Trìnhbàychứngminhbàitoáncựcđạimô-đunlàNP-khó(Brandesvàcộngsự,2008);kiểmchứng
+giớihạnphângiải(FortunatovàBarthélemy,2007)bằngtínhtoántrênvòngcácclique.
+T5. CàiđặtTarjanchothànhphầnliênthôngmạnhvàcầu;chứngminhsốđườngđiđộdài𝑘từ𝑢đến𝑣
+bằngphầntử(𝐴𝑘) (mục4.3.5).
+𝑢𝑣
+T6. Chứng minh các chỉ số láng giềng chung cho mọi cặp ở khoảng cách 2 tính được trong
+𝒪(∑ deg(𝑤)2);đánhgiádựđoánliênkếtbằngAUCvàprecision@𝑘.
+𝑤
+5. Dữliệuvàtiêuchínghiệmthu
+N1. KếtquảchỉsốtrùngvớiNetworkXtrêncácmạngchuẩn(Zacharykarateclub,cácmạngnhỏtrong
+SNAP).
+45
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N2. MạngSNAPcócộngđồngchuẩn(com‐DBLP,com‐Amazon,khoảng106 cạnh): thờigiantừngchỉsố,
+𝑄vàNMIsovớicộngđồngchuẩn;sosánh𝑄vàthờigianvớiigraphvàthưviệnleidenalg.
+N3. Độtrunggianxấpxỉtrênmạng106 cạnh: saisốthựcđosovớigiátrịchínhxác(tínhtrênmạngcon
+hoặcbằngigraph)nằmtrongcậnlýthuyết.
+N4. Canghiêncứu: mạngđồngtácgiảcủamộtlĩnhvựchoặcmộttrườngđạihọcViệtNam(dữliệuthư
+mụcmởnhưOpenAlex);diễngiảikếtquả,dựđoánliênkếtvớiAUCtrêntáchtheonăm.
+6. Hướngmởrộng
+▷ Suyluậnmôhìnhkhốingẫunhiên(stochasticblockmodel)vàphươngphápphổdùngmatrậnkhông
+quaylui(Krzakalavàcộngsự,2013);sosánhvớicựcđạimô-đungầnngưỡngpháthiện.
+▷ Học biểu diễn đỉnh (node2vec, Grover và Leskovec, 2016) cho dự đoán liên kết; so sánh với các chỉ
+sốheuristicởT6.
+ĐỀTÀI22
+NetGuard–đánhgiáđộvữngchắccủahạtầngmạng
+Nộidunggiáotrình: 4.3.3Đỉnhcắt,cầuvàtínhvữngchắccủamạng;4.7.2Luồngcựcđại–látcắtcực
+tiểu
+Dạngsảnphẩm: Ứngdụngwebchokỹsưvậnhànhmạng
+Côngnghệgợiý: Python;FastAPI;React+thưviệnvẽđồthị/bảnđồ
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mạng máy tính, lưới điện, mạng cấp nước cần tiếp tục hoạt động khi một vài thiết bị hoặc đường truyền
+hỏng. Đềtàixâydựngcôngcụđánhgiáđịnhlượngđộvữngchắccủamộthạtầngmạng: pháthiệnđiểm
+hỏngđơnlẻ, tínhsốđườngtruyềnđộclậpgiữahaiđiểm, môphỏngsựcốvàđềxuấtbổsungliênkếtđể
+tăngđộtincậy.
+2. Môhìnhtoánhọc
+Đồthị𝐺 = (𝑉,𝐸). Liênthôngđỉnh𝜅(𝐺)vàliênthôngcạnh𝜆(𝐺)làsốđỉnh,sốcạnhítnhấtcầnxóađể
+đồthịmấtliênthông;cóbấtđẳngthứcWhitney𝜅(𝐺) ≤ 𝜆(𝐺) ≤ 𝛿(𝐺). TheođịnhlýMenger,sốđường
+đirờicạnhcựcđạigiữa𝑠và𝑡bằngsốcạnhítnhấttách𝑠khỏi𝑡,vàbằnggiátrịluồngcựcđạikhimỗicạnh
+cósứcchứa1. Vớixácsuấthỏng𝑝 độclập,độtincậyhaiđầucuối𝑅 = Pr[𝑠và𝑡liênthông];nóthỏa
+𝑒 𝑠𝑡
+côngthứcphânrãtheomộtcạnh𝑒: 𝑅 (𝐺) = (1−𝑝 )𝑅 (𝐺/𝑒)+𝑝 𝑅 (𝐺−𝑒), trongđó𝐺/𝑒làđồ
+𝑠𝑡 𝑒 𝑠𝑡 𝑒 𝑠𝑡
+thịcocạnh𝑒và𝐺−𝑒làđồthịxóacạnh𝑒.
+3. Yêucầuchứcnăng
+F1. Nhậpcấuhìnhmạng(thiếtbị,liênkết,dunglượng)từtệphoặcvẽtrêngiaodiện.
+F2. Pháthiệnđỉnhcắt,cầu,khối2-liênthông;tômàucácđiểmhỏngđơnlẻ.
+F3. Tính𝜅(𝑠,𝑡),𝜆(𝑠,𝑡)vàhiểnthịcácđườngđirờinhau;tính𝜅(𝐺),𝜆(𝐺).
+F4. Mô phỏng: xóa thiết bị hoặc liên kết, cập nhật trạng thái liên thông; ước lượng 𝑅 bằng Monte
+𝑠𝑡
+Carlo.
+F5. Đềxuấtsốliênkếtítnhấtcầnbổsungđểmạngkhôngcòncầu.
+F6. Tính chính xác 𝑅 trên mạng cỡ nhỏ và vừa; hiển thị khoảng tin cậy của ước lượng Monte Carlo
+𝑠𝑡
+bêncạnhgiátrịchínhxác.
+46
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+F7. Bổsungcóchiphí: từdanhsáchliênkếtứngviêncógiá,đềxuấttậpliênkếtchiphínhỏđể𝜆(𝐺) ≥ 2
+(kếthợpĐềtài31);hiểnthịmọi𝜆(𝑠,𝑡)gọntrongmộtcâyGomory–Hu.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtTarjantìmđỉnhcắtvàcầutrong𝒪(|𝑉|+|𝐸|);chứngminhtiêuchídựatrênlow(𝑣).
+T2. ChứngminhđịnhlýMengerdạngcạnhtừđịnhlýluồngcựcđại–látcắtcựctiểu;càiđặttính𝜆(𝑠,𝑡)
+và𝜅(𝑠,𝑡)(táchđỉnhthànhhaiđỉnhnốibằngcungsứcchứa1). ChứngminhbấtđẳngthứcWhitney
+(ứngviênM6).
+T3. Chứng minh rằng nếu cây khối–cầu có ℓ ≥ 2 lá thì cần ít nhất ⌈ℓ/2⌉ cạnh bổ sung để loại hết cầu,
+vàchỉracáchđạtcậnnày(EswaranvàTarjan,1976).
+T4. Cài đặt Stoer–Wagner (1997) tính 𝜆(𝐺) có trọng số và thuật toán co cạnh ngẫu nhiên của Karger;
+chứngminhmộtlầnchạyKargertrảvềmộtlátcắtcựctiểuchotrướcvớixácsuấtítnhất1/(𝑛),suy
+2
+rađồthịcókhôngquá(𝑛)látcắtcựctiểu;xácđịnhsốlầnlặpứngvớixácsuấtthấtbại𝛿.
+2
+T5. CâyGomory–HutheothuậttoánGusfield(1990)với𝑛−1lầngọiluồngcựcđại; trìnhbàychứng
+minhrằng𝜆(𝑠,𝑡)bằngtrọngsốnhỏnhấttrênđường𝑠–𝑡trongcây.
+T6. Độtincậy: trìnhbàykếtquảtính𝑅 là#P-khó(Valiant,1979;ProvanvàBall,1983);càiđặtphân
+𝑠𝑡
+rãcạnhcóghinhớkếthợprútgọnnốitiếp–songsong;chứngminhtínhđúngcủacôngthứcphânrã
+vàcácphéprútgọn.
+T7. BổsungliênkếtcótrọngsốđểloạihếtcầulàNP-khó(EswaranvàTarjan,1976);càiđặtmộtthuật
+toán xấp xỉ tỷ số 2 đã công bố (Frederickson và JáJá, 1981; Khuller và Thurimella, 1993), tự trình
+bàychứngminhtỷsố,vàđốichứngvớinghiệmtốiưubằngquyhoạchnguyêntrênmạngnhỏ.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Toàn bộ mạng trong Internet Topology Zoo và lưới điện chuẩn IEEE 118 nút, 300 nút dạng đồ thị:
+𝜅,𝜆,cầu,đỉnhcắt,câyGomory–HutrùngvớiNetworkX.
+N2. Đồ thị lớn công khai trong SNAP (ví dụ roadNet‐PA, khoảng 1,5×106 cạnh): tìm cầu, đỉnh cắt,
+khối2-liênthôngdưới5giây;sosánhthờigianvớiNetworkXvàigraph.
+N3. Độtincậy: giátrịchínhxáckhớpvétcạntrênmạng|𝐸| ≤ 20vàtínhđượctrêncácmạngTopology
+Zoocókhôngquá60cạnh;khoảngtincậy95%củaMonteCarlochứagiátrịchínhxácvớitầnsuất
+xấpxỉ95%quanhiềulầnlặp.
+N4. Bổsungliênkết: tỷsốchiphíthựcđosovớinghiệmtốiưu(HiGHS)trênmạngnhỏkhôngvượtquá
+2.
+6. Hướngmởrộng
+▷ Độtincậytoànmạng: sơđồxấpxỉngẫunhiênthờigianđathức(FPRAS)chođộkhôngtincậytoàn
+mạng(Karger,1999),hoặctínhchínhxácbằngsơđồquyếtđịnhnhịphân(BDD).
+▷ Hỏng có tương quan theo nhóm rủi ro chung (shared risk link group): tìm lát cắt gồm ít nhóm rủi ro
+nhấtlàbàitoánNP-khó;xâydựngthuậttoánchínhxácchomạngvừavàheuristicchomạnglớn.
+47
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI23
+MatchHub–ghépcặpthựctậpvàphânphòngkýtúcxá
+Nộidunggiáotrình: 4.1.4Đồthịphânđôi;4.8Ghépcặptrênđồthịhaiphía
+Dạngsảnphẩm: Ứngdụngwebchonhàtrường,sinhviênvàdoanhnghiệp
+Côngnghệgợiý: Python;FastAPI;React;PostgreSQL
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mỗinămnhàtrườngphânsinhviênvàovịtríthựctậptheonguyệnvọngcủacảhaiphía,phânphòngký
+túc xá, phân giảng viên hướng dẫn. Cách phân thủ công dễ gây bất công và tạo ra các cặp “cùng muốn
+đổi”(khôngổnđịnh). Đềtàixâydựngnềntảngghépcặphỗtrợnhiềutiêuchí: sốcặptốiđa,tổngmứchài
+lòngtốiđa,vàghépcặpổnđịnh.
+2. Môhìnhtoánhọc
+Đồthịhaiphía𝐺 = (𝑆 ∪𝑃,𝐸),𝑆 làsinhviên,𝑃 làvịtrí. (i)Ghépcặpcựcđạivềsốcạnh. (ii)Bàitoán
+phân công: với ma trận lợi ích 𝑢 , tìm ghép cặp hoàn hảo cực đại tổng lợi ích. (iii) Ghép cặp ổn định:
+𝑠𝑝
+mỗibêncódanhsáchưutiên;ghépcặp𝜇khôngổnđịnhnếutồntạicặp(𝑠,𝑝) ∉ 𝜇mà𝑠thích𝑝hơn𝜇(𝑠)
+và 𝑝 thích 𝑠 hơn 𝜇(𝑝). Mở rộng sang vị trí có chỉ tiêu (bài toán tuyển sinh, many-to-one). (iv) Bài toán
+bạncùngphòngổnđịnh(stableroommates): ghépcặptrênđồthịkhônghaiphía,mỗingườixếphạngmọi
+ngườikhác;nghiệmổnđịnhcóthểkhôngtồntại.
+3. Yêucầuchứcnăng
+F1. Cổngnhậpnguyệnvọngchosinhviênvàdoanhnghiệp;hạnchót;kiểmtradữliệu.
+F2. Chạybachếđộghépcặp;sosánhkếtquảtheosốcặp,tổnglợiích,sốcặpchặn(blockingpair),thứ
+hạngnguyệnvọngtrungbình.
+F3. Giảithíchchotừngsinhviênvìsaokhôngnhậnđượcnguyệnvọngcaohơn(chỉrarằngvịtríđóđã
+nhậnsinhviênđượcưutiênhơn).
+F4. Phânphòngkýtúcxávớiràngbuộcgiớitính,sứcchứa,nguyệnvọngởcùngbạn.
+F5. Ghépbạncùngphòngtheodanhsáchưutiênlẫnnhau;khikhôngtồntạinghiệmổnđịnh,chỉracấu
+trúcgâybấtổnvàđềxuấtghépcặpcóítcặpchặn.
+F6. Ràngbuộcđadạng: tỷlệtốithiểutheongànhhọctạimỗidoanhnghiệp;cảnhbáokhiràngbuộcmâu
+thuẫn với tính ổn định và tìm ghép cặp thỏa ràng buộc có ít cặp chặn nhất bằng quy hoạch nguyên
+(HiGHS).
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtGale–Shapley(phíasinhviênđềnghị);chứngminhthuậttoándừngsaukhôngquá𝑛2lờiđề
+nghị,kếtquảổnđịnh(ứngviênM6)vàlàghépcặpổnđịnhtốtnhấtchophíađềnghị.
+T2. CàiđặtHopcroft–Karp𝒪(|𝐸|√|𝑉|);chứngminhđịnhlýBergevềđườngtăngvàđịnhlýHall.
+T3. CàiđặtthuậttoánHungary𝒪(𝑛3);chứngminhtínhtốiưuquađốingẫu(thếvị𝑢 +𝑣 ≥ 𝑐 ).
+𝑠 𝑝 𝑠𝑝
+T4. Chứng minh rằng Gale–Shapley không bị thao túng bởi phía đề nghị (khai báo thật là chiến lược
+trội);minhhọaphíacònlạicóthểthaotúng.
+T5. Chứngminhđịnhlý“bệnhviệnnôngthôn”(Roth,1986)chobàitoáncóchỉtiêu: mọighépcặpổn
+địnhcócùngtậpsinhviênđượcghépvàcùngsốsinhviêntạimỗivịtrí;vịtríchưađủchỉtiêunhận
+cùngmộttậpsinhviêntrongmọighépcặpổnđịnh.
+T6. Vớibàitoánmột–một: càiđặtthuậttoántìmcácphépquay(rotation)vàliệtkêmọighépcặpổnđịnh
+48
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+(GusfieldvàIrving,1989);tìmghépcặpổnđịnhcôngbằng(egalitarian,cựctiểutổngthứhạng)bằng
+baođóngtrọngsốcựcđạitrênposetphépquay,quyvềlátcắtcựctiểu(Irving,LeathervàGusfield,
+1987);chứngminhtínhđúngcủaquydẫn.
+T7. CàiđặtthuậttoánIrving(1985)chostableroommatestrong𝒪(𝑛2);chứngminhthuậttoántìmđược
+nghiệmổnđịnhkhivàchỉkhinghiệmtồntại.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Dữ liệu tổng hợp 10000 sinh viên, 1000 vị trí có chỉ tiêu, danh sách ưu tiên sinh theo mô hình
+Mallows (có tương quan); Gale–Shapley chạy dưới 1 giây; mọi kết quả ổn định được kiểm chứng
+khôngcócặpchặn.
+N2. Hungary trùng với scipy.optimize.linear_sum_assignment trên 200 ma trận ngẫu nhiên; ma
+trận2000×2000giảitrongdưới30giây.
+N3. Stableroommates,liệtkêghépcặpổnđịnhvànghiệmcôngbằngkhớpvétcạnvới𝑛 ≤ 10;trênbài
+lớnkhớpthưviệnmatching(Wilde,KnightvàGillard,2020).
+N4. Sosánhcácchếđộtheosốcặp,tổnglợiích,sốcặpchặn,thứhạngtrungbình;nghiệmcôngbằngso
+vớinghiệmtốiưuchotừngphía.
+6. Hướngmởrộng
+▷ Danh sách ưu tiên có thứ hạng ngang nhau: cực đại số cặp trong ghép cặp ổn định yếu là NP-khó
+(Manlovevàcộngsự,2002);càiđặtvàđánhgiácácthuậttoánxấpxỉtỷsố3/2đãcôngbố(McDermid,
+2009;Király,2013).
+▷ Ghépcặpphổbiến(popularmatching)vớiưutiênmộtphía(Abrahamvàcộngsự,2007);sosánhvới
+ghépcặpổnđịnh.
+ĐỀTÀI24
+CleanRoute–lộtrìnhxevệsinhmôitrường(bàitoánngườiđưathư)
+Nộidunggiáotrình: 4.4.1ĐồthịEuler;4.5Đườngđingắnnhất;4.8Ghépcặp;4.1.2Địnhlýbắttay
+Dạngsảnphẩm: Ứngdụngwebcóbảnđồchocôngtymôitrườngđôthị
+Côngnghệgợiý: Python;FastAPI;React+Leaflet;dữliệuOpenStreetMap
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Xe quét đường, xe thu gom rác, xe phun nước rửa đường, nhân viên ghi chỉ số công tơ phải đi qua mọi
+đoạnphố củamộtkhuvựcrồitrởvềđiểmxuấtphát. Khácvớibàitoánngườidulịch(điquamọiđiểm),
+đây là bài toán người đưa thư Trung Hoa, có lời giải tối ưu trong thời gian đa thức nhờ lý thuyết đồ thị
+Eulervàghépcặp.
+2. Môhìnhtoánhọc
+Cho đồ thị vô hướng liên thông có trọng số 𝐺 = (𝑉,𝐸,𝑤). Tìm chu trình đóng đi qua mỗi cạnh ít nhất
+mộtlầnvớitổngđộdàinhỏnhất. Gọi𝑂 ⊆ 𝑉 làtậpđỉnhbậclẻ;theođịnhlýbắttay|𝑂|chẵn. Độdàitối
+ưubằng
+𝑤(𝐸)+min ∑ 𝑑(𝑢,𝑣),
+𝑀
+{𝑢,𝑣}∈𝑀
+với 𝑀 chạy trên các ghép cặp hoàn hảo của đồ thị đầy đủ trên 𝑂, trong đó 𝑑 là khoảng cách ngắn nhất
+trong𝐺. Vớiđồthịcóhướng(đườngmộtchiều),bàitoánquyvềluồngchiphínhỏnhấtcânbằngbánbậc
+49
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+vàovàbánbậcra. Mạngđườngthựctếlàđồthịhỗnhợp(cócảcạnhhaichiềuvàcungmộtchiều),khiđó
+bài toán là NP-khó (Papadimitriou, 1976). Khi chỉ một tập con cạnh𝑅 ⊆ 𝐸 bắt buộc phục vụ, ta có bài
+toánngườiđưathưnôngthôn(RPP).
+3. Yêucầuchứcnăng
+F1. Chọnkhuvựctrênbảnđồ,tảimạngđường;ngườidùngcóthểloạitrừhoặcbắtbuộcmộtsốđoạn.
+F2. Tínhlộtrìnhtốiưu;hiểnthịthứtựđi,cácđoạnphảiđilặp,tổngquãngđườngvàphầnquãngđường
+tăngthêm.
+F3. Hỗtrợđườngmộtchiều(trườnghợpcóhướng)vàchialộtrìnhcho𝑘xevớigiớihạnquãngđường
+mỗixe.
+F4. XuấtlộtrìnhtừngbướcchotàixếvàtệpGPX.
+F5. Chỉphụcvụmộttậpconđoạnphố(vídụcáctrụcchính),đượcđiquacácđoạnkhácmàkhôngphục
+vụ.
+F6. Hạnchếquayđầuxevàrẽtráitạigiaolộbằngchiphíphạtrẽ;hiểnthịsốlầnquayđầu,rẽtráitrước
+vàsautốiưu.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứng minh định lý Euler: đồ thị liên thông có chu trình Euler khi và chỉ khi mọi đỉnh bậc chẵn
+(ứngviênM6,chiều“đủ”);càiđặtthuậttoánHierholzer𝒪(|𝐸|).
+T2. Chứng minh tính đúng của công thức tối ưu: tập cạnh đi lặp trong một lời giải tối ưu có thể phân
+tíchthànhcácđườngđinốitừngcặpđỉnhbậclẻ.
+T3. Ghép cặp hoàn hảo trọng số cực tiểu: quy hoạch động trên tập con 𝒪(2|𝑂||𝑂|) khi |𝑂| ≤ 22 làm
+lờigiảikiểmthử; càiđặtthuậttoánbônghoa(blossom)cótrọngsốcủaEdmonds(1965),𝒪(|𝑂|3),
+chứng nhận tối ưu bằng nghiệm đối ngẫu. Với |𝑂| lớn, giải trên đồ thị thưa 𝑘 láng giềng gần nhất
+rồikiểmtrachiphírútgọncủamọicặpcònlạiđểchứngnhậnhoặcbổsungcạnh.
+T4. Trườnghợpcóhướng: chứngminhđiềukiệntồntạichutrìnhEulercóhướng;quyvềluồngchiphí
+nhỏnhất. Trườnghợphỗnhợp: càiđặtmộtheuristicđãcôngbố(vídụcủaFrederickson,1979)cùng
+cậndướitừnớilỏngLP;báocáokhoảngcáchtheoM4.
+T5. Người đưa thư nông thôn: trình bày chứng minh NP-khó (Lenstra và Rinnooy Kan, 1976); cài đặt
+heuristickiểuChristofidescủaFrederickson(1979)(câykhungnhỏnhấtnốicácthànhphầnbắtbuộc,
+rồighépcặpđỉnhbậclẻ),trìnhbàyphântíchtỷsố3/2.
+T6. Phạt rẽ: dựng đồ thị cung (đỉnh là cung của mạng đường, cung là phép rẽ được phép kèm chi phí
+phạt);chứngminhtươngứngmột–mộtgiữahànhtrìnhcóphạtrẽvàđườngđitrênđồthịcung;bài
+toánphụcvụcóphạtrẽquyvềTSPbấtđốixứngtrêntậpcungbắtbuộc(BenaventvàSoler,1999).
+T7. Chiacho𝑘xe: táchchutrìnhtốiưuthành𝑘đoạn(Frederickson,HechtvàKim,1978);chứngminh
+tỷsố2−1/𝑘chobàitoáncựctiểuđộdàituyếndàinhất.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Một quận đầy đủ (tối thiểu 104 cạnh) và toàn bộ mạng đường của một thành phố cỡ vừa (khoảng
+105 cạnh): lộtrìnhtốiưutínhtrongkhôngquá10phút;báocáotỷlệquãngđườngđilặp.
+N2. Ghép cặp: giá trị trùng với networkx.max_weight_matching (đổi dấu trọng số, maxcardinal‐
+ity=True)trênđồthịđầyđủđến500đỉnh,cóchứngnhậnđốingẫu;sosánhthờigianvớiBlossom
+V(Kolmogorov,2009).
+N3. Bộ thực thể chuẩn của bài toán định tuyến cung (các bộ RPP và người đưa thư hỗn hợp do nhóm
+Corberán,ĐạihọcValenciacôngbố): khoảngcáchsovớinghiệmtốiưuđãcôngbố;đốichứngvới
+50
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+môhìnhquyhoạchnguyêngiảibằngHiGHStrênbàinhỏ.
+N4. Trênđồthịnhỏ(|𝐸| ≤ 15),kếtquảtrùngvớivétcạn;lộtrìnhxuấtrađượckiểmtratựđộnglàchu
+trìnhđiquamọicạnhbắtbuộc.
+6. Hướngmởrộng
+▷ Bàitoánđịnhtuyếncungcótảitrọng(CARP)choxeráccógiớihạnkhốilượng: thuậttoánmemetic
+củaLacomme,PrinsvàRamdane-Chérif(2004)vớiphéptáchtuyếntốiưu.
+▷ Bàitoánngườiđưathưcógió(windypostman: chiphíhaichiềukhácnhau,NP-khótheoGuan,1984)
+vàlậplộtrìnhnhiềungàyvớitầnsuấtphụcvụkhácnhautheođoạnphố.
+ĐỀTÀI25
+FreqPlan–phânbổkênhtầnsốchomạngkhôngdây
+Nộidunggiáotrình: 4.6.2Tômàuđồthị;4.6.1Đồthịphẳng;3.7.3Quaylui
+Dạngsảnphẩm: ỨngdụngweblậpkếhoạchkênhchomạngWiFi/diđộng
+Côngnghệgợiý: Python;FastAPI;React(mặtbằngtòanhà,bảnđồ)
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+CácđiểmtruycậpWiFihoặctrạmphátgầnnhaudùngcùngkênhsẽgâynhiễu. Băngtần2,4GHzchỉcó
+bakênhkhôngchồnglấn;kênhkềnhaucũnggâynhiễumộtphần. Đềtàixâydựngcôngcụlậpkếhoạch
+kênh cho mạng WiFi của một tòa nhà hoặc khuôn viên, đưa về bài toán tô màu đồ thị và các biến thể có
+ràngbuộckhoảngcách.
+2. Môhìnhtoánhọc
+Đồ thị nhiễu 𝐺 = (𝑉,𝐸), đỉnh là điểm truy cập, cạnh nối hai điểm có cường độ tín hiệu lẫn nhau vượt
+ngưỡng; trọng số 𝑤 là mức nhiễu. Gán kênh 𝑓 ∶ 𝑉 → {1,…,𝑘}. Bài toán tô màu chuẩn: 𝑢𝑣 ∈ 𝐸 ⇒
+𝑢𝑣
+𝑓(𝑢) ≠ 𝑓(𝑣). Gánnhãn𝐿(2,1): |𝑓(𝑢)−𝑓(𝑣)| ≥ 2khi𝑑(𝑢,𝑣) = 1và|𝑓(𝑢)−𝑓(𝑣)| ≥ 1khi𝑑(𝑢,𝑣) = 2.
+Khisốkênhkhôngđủ,cựctiểutổngnhiễu∑ 𝑤 𝟙[𝑓(𝑢) = 𝑓(𝑣)]. Khiđiểmtruycập𝑣cần𝑤 kênh
+𝑢𝑣∈𝐸 𝑢𝑣 𝑣
+liềnkề(băng5GHzvớiđộrộng20/40/80MHz),phépgánlàánhxạ𝑣 ↦ [𝑓(𝑣),𝑓(𝑣)+𝑤 −1]saocho
+𝑣
+khoảng của hai đỉnh kề không giao nhau. Nếu cạnh được xác định bởi ngưỡng khoảng cách, 𝐺 là đồ thị
+đĩađơnvị.
+3. Yêucầuchứcnăng
+F1. Nhậpmặtbằngvàvịtríđiểmtruycập;ướclượngđồthịnhiễutheomôhìnhsuyhaođườngtruyền
+hoặctừdữliệuđo.
+F2. Gánkênhtheobachếđộ: tômàuchuẩnvớisốkênhtốithiểu,gánnhãn𝐿(2,1),cựctiểunhiễuvới
+sốkênhcốđịnh.
+F3. Bảnđồnhiệtnhiễutrướcvàsautốiưu;xuấtcấuhìnhchotừngthiếtbị.
+F4. Cậpnhậtcụcbộkhithêmmộtđiểmtruycậpmàítthayđổikênhhiệncónhất.
+F5. Chọnđồngthờikênhvàmứccôngsuấtphát(tậpmứcrờirạc),đồthịnhiễuphụthuộccôngsuất;mô
+hìnhquyhoạchnguyênkênh–côngsuấtgiảibằngHiGHShoặcOR-ToolsCP-SATlàmđốichứng.
+F6. Băng5GHzvớiđộrộngkênhthayđổi: gánkhoảngkênhliềnkềchomỗiđiểmtruycập,cựctiểusố
+kênhsửdụnghoặctổngnhiễu.
+4. Yêucầuvềthuậttoánvàchứngminh
+51
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T1. CàiđặtDSATUR,Welsh–Powell, quayluichínhxác; chứngminh𝜒(𝐺) ≤ Δ(𝐺)+1vànêuđịnh
+lýBrooks.
+T2. Chứng minh rằng mọi đồ thị phẳng tô được bằng 5 màu (định lý năm màu), dùng công thức Euler
+đểchứngminhtồntạiđỉnhbậckhôngquá5.
+T3. Với bài toán cực tiểu nhiễu, cài đặt tìm kiếm cục bộ và chứng minh: với 𝑘 kênh luôn tồn tại cách
+gáncótổngnhiễukhôngvượtquá 1 ∑𝑤 (lậpluậnkỳvọng),vàtìmkiếmcụcbộmộtđỉnhcũng
+𝑘 𝑢𝑣
+đạtcậnnày(ứngviênM6).
+T4. Chứngminhcận𝜆 (𝐺) ≤ Δ2+2Δbằngthuậttoánthamlam.
+2,1
+T5. Tínhchínhxác𝜒(𝐺)bằngbùtrừ(Björklund, HusfeldtvàKoivisto, 2009): chứngminh𝐺tôđược
+bằng𝑘màukhivàchỉkhi∑ (−1)|𝑉∖𝑋|𝑖(𝑋)𝑘 > 0,với𝑖(𝑋)làsốtậpđộclập(kểcảtậprỗng)
+𝑋⊆𝑉
+nằm trong 𝑋; cài đặt trong thời gian 𝒪(2𝑛𝑛) (bỏ qua chi phí số học) và so sánh với quay lui trên
+𝑛 ≤ 25.
+T6. Đồthịđĩađơnvị: chứngminhtôthamlamtheothứtựhoànhđộtăngdầndùngkhôngquá3𝜔(𝐺)−2
+màu,suyratỷsốxấpxỉ3(Peeters,1991;Gräf,StumpfvàWeißenfels,1998);tính𝜔chínhxáctrên
+đồthịđĩađơnvịchobiếttọađộtrongthờigianđathức(Clark,ColbournvàJohnson,1990)đểlàm
+cậndưới.
+T7. Chứngminhtôthamlamtrựctuyến(First-Fit)cóthểdùng𝑛/2màutrênđồthịhaiphía𝑛đỉnh(đồ
+thịvươngmiệnvớithứtựxấu),minhhọagiớihạncủacậpnhậtcụcbộởF4.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Mặt bằng thật của một tòa nhà hoặc khuôn viên (tối thiểu 100 điểm truy cập) và đồ thị đĩa đơn vị
+tổnghợpđến105 đỉnh.
+N2. BộchuẩntômàuDIMACS(cáchọDSJC,le450,queen): sốmàusovớigiátrịtốtnhấtđãcôngbố;
+sosánhvớiOR-ToolsCP-SAT(giớihạn10phút)vàcácchiếnlượcthamlamcủaNetworkX.
+N3. Trênđồthị𝑛 ≤ 25, quay lui, bù trừvà CP-SATcho cùng𝜒; trên đồthị lớnbáo cáo𝐿𝐵, 𝑈𝐵 theo
+M4.
+N4. Sốkênhvàtổngnhiễucủatừngthuậttoán;tỷsốthựcđocủathamlamtheohoànhđộsovới𝜔trên
+đồthịđĩađơnvị.
+6. Hướngmởrộng
+▷ Gánkênhphântán: mỗiđiểmtruycậpchỉbiếtlánggiềng;thuậttoánngẫunhiêntôΔ+1màutrong
+𝒪(log𝑛)vòngvớixácsuấtcao(theohướngcủaLuby,1986);môphỏnggiaothức.
+▷ MôhìnhnhiễuvậtlýSINRthaychođồthịnhiễu;sosánhphươngángánkênhtheohaimôhình.
+ĐỀTÀI26
+ProjectCPM–quảnlýtiếnđộdựántheophươngphápđườnggăng
+Nộidunggiáotrình: 4.3.4Đồthịcóhướng;4.5Đườngđingắnnhất(đườngđidàinhấttrênDAG);1.6.7
+Quanhệthứtự
+Dạngsảnphẩm: ỨngdụngwebquảnlýdựánkèmsơđồGantt
+Côngnghệgợiý: PythonhoặcTypeScript;React;thưviệnvẽGantt
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Cácdựánxâydựng,phầnmềm,tổchứcsựkiệngồmnhiềucôngviệccóquanhệtrước–sau. Phươngpháp
+52
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+đường găng (CPM) và PERT xác định thời gian hoàn thành sớm nhất, các công việc găng mà mọi chậm
+trễđềulàmchậmdựán,vàthờigiandựtrữcủacáccôngviệccònlại. Đềtàixâydựngứngdụngquảnlý
+tiếnđộdựatrêncácthuậttoánđồthịnày.
+2. Môhìnhtoánhọc
+Công việc 𝑗 có thời lượng 𝑑 ; quan hệ trước–sau tạo DAG 𝐺 = (𝐽,𝐴). Thời điểm bắt đầu sớm 𝐸𝑆 =
+𝑗 𝑗
+max (𝐸𝑆 + 𝑑 ) (bằng 0 nếu không có công việc trước), thời gian dự án 𝑇 = max (𝐸𝑆 + 𝑑 );
+(𝑖,𝑗)∈𝐴 𝑖 𝑖 𝑗 𝑗 𝑗
+thời điểm kết thúc muộn 𝐿𝐹 = min (𝐿𝐹 − 𝑑 ) (bằng 𝑇 nếu không có công việc sau); dự trữ
+𝑗 (𝑗,𝑘)∈𝐴 𝑘 𝑘
+slack = 𝐿𝐹 −𝑑 −𝐸𝑆 . Côngviệcgănglàcôngviệccódựtrữbằng0. PERTdùngướclượngbađiểm
+𝑗 𝑗 𝑗 𝑗
+(𝑎,𝑚,𝑏): kỳ vọng (𝑎+4𝑚+𝑏)/6, phương sai ((𝑏 −𝑎)/6)2. Trong bài toán có ràng buộc tài nguyên
+(RCPSP),tàinguyên𝑘cósứcchứa𝑅 ,côngviệc𝑗dùng𝑟 đơnvịsuốtthờigianthựchiện,vàtạimọithời
+𝑘 𝑗𝑘
+điểmtổngnhucầukhôngvượt𝑅 . Trongbàitoánrútngắntuyếntính,𝑑 ∈ [𝑑 ,𝑑 ]vớichiphí𝑐 (𝑑 −𝑑 ).
+𝑘 𝑗 𝑗 𝑗 𝑗 𝑗 𝑗
+3. Yêucầuchứcnăng
+F1. Nhậpcôngviệc,thờilượng,quanhệtrước–sau(bốnkiểuFS,SS,FF,SFcóđộtrễ);pháthiệnquan
+hệvòngtròn.
+F2. Tính𝐸𝑆,𝐸𝐹,𝐿𝑆,𝐿𝐹,dựtrữ;tôđỏđườnggăngtrênsơđồmạngvàsơđồGantt.
+F3. PhântíchPERT:xácsuấthoànthànhtrướchạn(xấpxỉchuẩn)vàmôphỏngMonteCarlo.
+F4. Rútngắntiếnđộ(crashing): chọncôngviệcrútngắnvớichiphínhỏnhấtđểđạthạnmới.
+F5. Cậpnhậttiếnđộthựctếvàtínhlạiđườnggăng.
+F6. Lập lịch có ràng buộc tài nguyên: biểu đồ sử dụng tài nguyên, cảnh báo quá tải, lịch khả thi do
+heuristicsinhra.
+F7. Ràngbuộcđộtrễtốiđagiữahaicôngviệc(vídụtháocốpphatrongvòng7ngàysaukhiđổbêtông);
+pháthiệnhệràngbuộcmâuthuẫnvàchỉrachutrìnhgâymâuthuẫn.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Càiđặtsắpxếptôpôvàquyhoạchđộngtính𝐸𝑆,𝐿𝐹 trong𝒪(|𝐽|+|𝐴|); chứngminh𝑇 bằngđộ
+dàiđườngđidàinhất(tínhtheothờilượngđỉnh)trongDAG.
+T2. Chứng minh: tồn tại ít nhất một đường găng (ứng viên M6), và mọi đường đi gồm toàn công việc
+găngtừnguồnđếnđíchcóđộdài𝑇.
+T3. GiảithíchvìsaođườngđidàinhấttrênđồthịtổngquátlàNP-khónhưngtrênDAGgiảiđượctrong
+thờigiantuyếntính.
+T4. ChứngminhrằngướclượngPERTdựatrênmộtđườnggăngduynhấtcóxuhướnglạcquan(dùng
+𝔼[max] ≥ max𝔼),minhhọabằngmôphỏng.
+T5. Vớiđộtrễtốithiểuvàtốiđa,đồthịràngbuộccóthểcóchutrình: chứngminhhệràngbuộckhảthi
+khivàchỉkhiđồthịkhôngcóchutrìnhđộdàidương, vàlịchsớmnhấtchobởiđườngđidàinhất;
+càiđặtBellman–Ford𝒪(|𝐽||𝐴|)cótríchxuấtchutrình.
+T6. Rút ngắn tiến độ tối ưu: lập mô hình quy hoạch tuyến tính; chứng minh chi phí tối thiểu là hàm
+lồi,tuyếntínhtừngkhúctheohạnhoànthành;càiđặttheocáchtiếpcậnluồngchiphínhỏnhấtcủa
+Fulkerson(1961)vàđốichiếuvớiHiGHS.
+T7. RCPSP:trìnhbàychứngminhNP-khó(Blazewicz,LenstravàRinnooyKan,1983);càiđặtlượcđồ
+sinh lịch (SGS) nối tiếp và song song; chứng minh SGS nối tiếp chỉ sinh lịch tích cực (active) và
+tậplịchtíchcựcluônchứamộtlịchtốiưu,trongkhicóthựcthểmàSGSsongsongbỏlỡmọilịch
+tốiưu(Kolisch,1996);cảithiệnbằngđiềuchỉnhhaichiều(forward–backwardimprovement,Valls,
+BallestínvàQuintanilla,2005).
+53
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+5. Dữliệuvàtiêuchínghiệmthu
+N1. PSPLIB(KolischvàSprecher,1997),cácbộJ30vàJ120: vớiJ30báocáosailệchtrungbìnhsovới
+nghiệmtốiưuđãbiết,vớiJ120sovớicậndướiđườnggăng,ởgiớihạn5000lịchđượcsinh;sosánh
+vớiOR-ToolsCP-SATcùnggiớihạnthờigian.
+N2. KếtquảCPMtrùngvớitínhtaytrêndựánmẫu10côngviệcvàvớimộtlờigiảiđộclập(đườngđi
+dàinhấtbằngNetworkX)trên1000DAGngẫunhiên.
+N3. Dựán2×104côngviệc: tínhlạitiếnđộsaumỗithayđổidưới1giây;rútngắntiếnđộkhớpHiGHS
+trênmọicathử.
+6. Hướngmởrộng
+▷ RCPSP đa chế độ hoặc ngẫu nhiên (thời lượng là biến ngẫu nhiên, tối ưu chính sách lập lịch thay vì
+lịchcốđịnh);đánhgiábằngmôphỏng.
+▷ Cận dưới mạnh cho RCPSP bằng nới lỏng LP của mô hình theo các tập công việc có thể thực hiện
+đồngthời(Mingozzivàcộngsự,1998),giảibằngsinhcột;giảichínhxácJ30bằngnhánhcận.
+ĐỀTÀI27
+EvacFlow–lậpkếhoạchsơtánbằngluồngtheothờigian
+Nộidunggiáotrình: 4.7.1 Mạng, luồng, lát cắt; 4.7.2 Định lý luồng cực đại – lát cắt cực tiểu; 4.7.3
+Ford–Fulkerson,Edmonds–Karp
+Dạngsảnphẩm: Ứngdụngwebchothiếtkếantoànphòngcháy
+Côngnghệgợiý: Python;FastAPI;React(mặtbằngtòanhà,hoạtcảnh)
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Thiết kế lối thoát nạn cho trung tâm thương mại, trường học, chung cư cần trả lời: thời gian tối thiểu để
+mọingườirakhỏitòanhàlàbaonhiêu,vàhànhlangnàolànútcổchai. Đềtàimôhìnhhóatòanhàbằng
+mạngcósứcchứa,xâydựngmạngmởrộngtheothờigianvàdùngluồngcựcđạiđểtínhkếhoạchsơtán
+tốiưu.
+2. Môhìnhtoánhọc
+Mạng𝑁 = (𝑉,𝐴): đỉnhlàphòng,núthànhlang,cầuthang,lốira;cung(𝑢,𝑣)cósứcchứa𝑐 (người/đơn
+𝑢𝑣
+vịthờigian)vàthờigianđi𝜏 ∈ ℕ;đỉnh𝑣 cósốngườibanđầu𝑏 vàsứcchứalưugiữ. Mạngmởrộng
+𝑢𝑣 𝑣
+theo thời gian 𝑁 có các bản sao 𝑣 , 𝜃 = 0,…,𝑇; cung (𝑢 ,𝑣 ) sức chứa 𝑐 ; cung chờ (𝑣 ,𝑣 ).
+𝑇 𝜃 𝜃 𝜃+𝜏 𝑢𝑣 𝜃 𝜃+1
+𝑢𝑣
+Mọingườisơtánđượctrongthờigian𝑇 khivàchỉkhiluồngcựcđạitrên𝑁 từsiêunguồntớisiêuđích
+𝑇
+bằng∑ 𝑏 . Thờigiansơtántốithiểu𝑇∗ làgiátrị𝑇 nhỏnhấtnhưvậy. Luồngsớmnhất(earliestarrival
+𝑣 𝑣
+flow)làluồngđộngđồngthờicựcđạilượngngườiđãtớilốiratạimọithờiđiểm𝜃 ≤ 𝑇. Vớimộtnguồn
+và một đích, luồng động cực đại trong thời gian 𝑇 đạt được bằng luồng lặp theo thời gian (temporally
+repeated)dựngtừmộtluồngtĩnhchiphínhỏnhấtvớichiphí𝜏 (FordvàFulkerson,1958).
+3. Yêucầuchứcnăng
+F1. Vẽhoặcnhậpmặtbằngnhiềutầng;khaibáosứcchứahànhlang,cửa,cầuthangvàsốngườiởtừng
+phòng.
+F2. Tính𝑇∗ vàkếhoạchsơtán: sốngườiđiquamỗicửaởmỗithờiđiểm;hoạtcảnhdòngngười.
+F3. Chỉralátcắtcựctiểu(nútcổchai)vàmôphỏngphươngáncảitạo(mởrộngcửa,thêmlốithoát).
+54
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+F4. Kịchbảnsựcố: mộtcầuthangbịchặn;sosánh𝑇∗ giữacáckịchbản.
+F5. Đườngcongsốngườiđãthoáttheothờigiancủakếhoạchtốiưu𝑇∗ vàcủaluồngsớmnhất.
+F6. Đốichiếukếhoạchluồngvớimôphỏngđámđông(môhìnhtrườngsàndạngô-tô-máttếbàotựcài
+đặt,hoặcphầnmềmmởJuPedSim,Vadere);hiệuchỉnhsứcchứavàthờigianđicủamôhìnhluồng
+từkếtquảmôphỏng;thảoluậngiớihạncủamôhìnhluồng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtEdmonds–KarpvàDinic;chứngminhđịnhlýluồngcựcđại–látcắtcựctiểu(bổđềđốingẫu
+yếu“giátrịluồngkhôngvượtsứcchứalátcắt”làứngviênM6),độphứctạpcủaEdmonds–Karpvà
+𝒪(|𝑉|2|𝐸|)củaDinic.
+T2. Chứngminhtínhđúngcủamạngmởrộngtheothờigian: mỗiluồngđộngkhảthitrongthờigian𝑇
+tươngứngvớimộtluồngtĩnhtrên𝑁 vàngượclại.
+𝑇
+T3. Chứng minh giá trị luồng cực đại trên𝑁 không giảm theo 𝑇; dùng tính đơn điệu để tìm𝑇∗ bằng
+𝑇
+tìmkiếmnhịphânvàphântíchsốlầngọiluồngcựcđại.
+T4. Chứngminhtínhnguyên: khimọisứcchứanguyên,tồntạiluồngcựcđạinguyên,nênkếhoạchsơ
+tántínhtheosốngườilàhợplệ.
+T5. Luồngđộngcựcđạimộtnguồn–mộtđích(FordvàFulkerson,1958): càiđặtluồngchiphínhỏnhất
+bằngđườngtăngngắnnhấtcóthếvị, dựngluồnglặptheothờigianvàchứngminhtốiưu; sosánh
+giátrịvàthờigiantínhvớicáchdùngmạngmởrộng,vốncókíchthướcgiảđathứctheo𝑇.
+T6. Luồngsớmnhấtvớimộtđích(siêuđích): trìnhbàyđịnhlýtồntại(Gale,1959;BaumannvàSkutella,
+2009 cho trường hợp nhiều nguồn); tính trên mạng mở rộng bằng cách tăng luồng lần lượt tới các
+bản sao đích theo thứ tự thời gian, chứng minh mỗi bước không làm giảm lượng đã tới ở các mốc
+trước;sosánhvớikếhoạchchỉtốiưu𝑇∗.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Mặt bằng thật hoặc theo bản vẽ công khai của một tòa nhà tối thiểu 20 tầng hoặc một khuôn viên
+nhiềutòanhà,tốithiểu5000người,bướcthờigian1giây: tính𝑇∗ trongkhôngquá5phút;báocáo
+nútcổchaivàhiệuquảphươngáncảitạo.
+N2. Luồng cực đại trùng NetworkX trên mọi mạng thử nhỏ; so sánh thời gian Dinic tự cài đặt với OR-
+Tools(SimpleMaxFlow)trênmạngmởrộngcỡ106 cung.
+N3. Luồng động cực đại theo Ford–Fulkerson và theo mạng mở rộng cho cùng giá trị trên mọi ca một
+nguồn–mộtđích.
+N4. Sailệchgiữa𝑇∗ củamôhìnhluồngvàthờigiansơtántừmôphỏngđámđôngđượcbáocáovàgiải
+thích.
+6. Hướngmởrộng
+▷ Bàitoánvậnchuyểnnhanhnhấtnhiềunguồn(quickesttransshipment): thuậttoánđathứccủaHoppe
+vàTardos(2000),hoặcxấpxỉ(1+𝜀)bằngmạngmởrộngcôđặc(FleischervàSkutella,2007).
+▷ Thờigianđiphụthuộcmậtđộngười(luồngphụ thuộctải), hoặcsơtánbềnvữngtrướccáckịchbản
+chặnlốingẫunhiên.
+55
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI28
+DeadlockWatch–pháthiệnbếtắcbằngđồthịchờ
+Nộidunggiáotrình: 4.3.2DuyệtđồthịDFS,BFS;4.3.4Liênthôngtrongđồthịcóhướng
+Dạngsảnphẩm: Côngcụgiámsátchocơsởdữliệuvàchươngtrìnhđaluồng
+Côngnghệgợiý: PythonhoặcJava/Go;giaodiệnwebtheothờigianthực(WebSocket)
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Bế tắc xảy ra khi một nhóm tiến trình hoặc giao dịch chờ tài nguyên của nhau theo vòng tròn, khiến hệ
+thốngđứngyên. Hệquảntrịcơsởdữliệuvàhệđiềuhànhpháthiệnbếtắcbằngcáchtìmchutrìnhtrong
+đồthịchờ. Đềtàixâydựngcôngcụthuthậpthôngtinkhóatừmộtứngdụngđaluồnghoặcmộtcơsởdữ
+liệu,dựngđồthịchờtheothờigianthực,pháthiệnvàgiảithíchbếtắc.
+2. Môhìnhtoánhọc
+Đồthịcấppháttàinguyênlàđồthịhaiphíacóhướngtrêntậptiếntrình𝒫vàtàinguyênℛ: cung𝑃 → 𝑅
+làyêucầu,cung𝑅 → 𝑃 làcấpphát. Khimỗitàinguyêncómộtthểhiện,rútgọnđượcđồthịchờ𝑊 trên
+𝒫: 𝑃 → 𝑃 khi𝑃 chờtàinguyênđangdo𝑃 giữ. Hệởtrạngtháibếtắckhivàchỉkhi𝑊 cóchutrình;
+𝑖 𝑗 𝑖 𝑗
+cáctiếntrìnhbếtắcthuộccácthànhphầnliênthôngmạnhkhôngtầmthường. Khitàinguyêncónhiềuthể
+hiện,chutrìnhlàđiềukiệncầnnhưngchưađủ;khiđódùngthuậttoánpháthiệndựatrênvéc-tơtàinguyên
+khảdụng. Trạngtháilàantoànkhitồntạithứtự𝑃 ,…,𝑃 saochonhucầutốiđacònlạicủamỗitiến
+𝑖 𝑖
+1 𝑛
+trìnhđượcđápứngtừtàinguyênkhảdụngcộngtàinguyêndocáctiếntrìnhđứngtrướctrảlại(thuậttoán
+Banker).
+3. Yêucầuchứcnăng
+F1. Thưviệnthuthậpsựkiệnxin,nhận,trảkhóachomộtngônngữ(bọclớpkhóachuẩn)hoặcđọcbảng
+khóacủaPostgreSQL.
+F2. Hiểnthịđồthịchờcậpnhậttheothờigianthực;tôsángchutrìnhkhixuấthiện.
+F3. Báocáobếtắc: cáctiếntrình,tàinguyên,vếtngănxếpnơixinkhóa;đềxuấtnạnnhâncầnhủytheo
+chiphínhỏnhất.
+F4. Phântíchtĩnhthứtựxinkhóatrongmãnguồnđểcảnhbáonguycơbếtắctrướckhichạy.
+F5. ChếđộtránhbếtắcchotàinguyênnhiềuthểhiệntheothuậttoánBanker: hoãnyêucầudẫntớitrạng
+tháikhôngantoàn.
+F6. Pháthiệnbếtắcphântángiữanhiềunúttraođổithôngđiệp(môphỏngnhiềumáy)theothuậttoán
+Chandy–Misra–Haas.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhvớitàinguyênmộtthểhiện: bếtắckhivàchỉkhiđồthịchờcóchutrình.
+T2. CàiđặtpháthiệnchutrìnhbằngDFSbamàuvàtìmthànhphầnliênthôngmạnhbằngTarjanhoặc
+Kosaraju;chứngminhtínhđúngvàđộphứctạptuyếntính.
+T3. Pháthiệnchutrìnhgiatăngkhithêmcung: càiđặtthuậttoánduytrìthứtựtôpôđộngcủaPearcevà
+Kelly (2006), chứng minh tính đúng; trình bày cận tổng 𝒪(𝑚3/2) cho 𝑚 phép thêm cung (Bender,
+Fineman,GilbertvàTarjan,2016);sosánhthựcnghiệmvớichạylạitoànbộ.
+T4. Chứngminhrằngnếumọitiếntrìnhxinkhóatheomộtthứtựtoànphầncốđịnhtrêntàinguyênthì
+khôngthểxảyrabếtắc(liênhệquanhệthứtự,mục1.6.7;ứngviênM6).
+T5. Banker: chứng minh từ trạng thái an toàn luôn hoàn thành được mọi tiến trình, chọn tham lam bất
+56
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+kỳ tiến trình đáp ứng được không làm sai kết luận, và kiểm tra an toàn chạy trong𝒪(𝑚𝑛2) (𝑛 tiến
+trình,𝑚loạitàinguyên).
+T6. Chọn nạn nhân: chứng minh khi mỗi tiến trình chờ đúng một tiến trình (khóa độc quyền, bậc ra
+khôngquá1), mỗithànhphầnmạnhkhôngtầmthườnglàmộtchutrìnhđơn, nêntậpnạnnhânchi
+phínhỏnhấttìmđượctrongthờigiantuyếntính;vớikhóachiasẻ,bàitoánlàtậpđỉnhphảnhồicó
+trọngsố,NP-khó(Karp,1972).
+T7. Chandy–Misra–Haas: chứng minh trong mô hình AND, với kênh tin cậy và không có hủy tự phát,
+thuậttoánpháthiệnmọibếtắcvàkhôngbáobếtắcgiả.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Bộchươngtrìnhthửcócàisẵnbếtắc(nămtriếtgiaăntối,chuyểnkhoảnhaichiều,chutrìnhquaba
+khóatrởlên,khóachiasẻ): pháthiện100%trườnghợp,khôngbáođộnggiảtrêncácchươngtrình
+khôngbếtắc.
+N2. Chiphígiámsátkhôngquá10%với1000luồngvà105 sựkiệnkhóamỗigiây;đồthịchờ105 đỉnh
+với106 phépthêmcung: sosánhpháthiệngiatăngvớichạylạitoànbộ.
+N3. Đốichứngvớibộpháthiệncósẵn(ThreadMXBean.findDeadlockedThreadscủaJVMhoặcbộphát
+hiệnbếtắccủaPostgreSQL)vềkếtquảvàđộtrễpháthiện.
+N4. Banker và Chandy–Misra–Haas được kiểm thử trên mô phỏng kịch bản ngẫu nhiên (hạt giống cố
+định);kếtquảkhớpbộpháthiệntậptrung.
+6. Hướngmởrộng
+▷ BếtắctrongmôhìnhORvàmôhìnhtổngquát𝑝-trong-𝑞(pháthiện“nútthắt”;BrachavàToueg,1987).
+▷ KiểmchứngmôhìnhtínhkhôngbếtắccủagiaothứckhóabằngTLA+ hoặcSPIN;đốichiếuvớikết
+quảphântíchtĩnhởF4.
+ĐỀTÀI29
+DepResolver–phângiảiphụthuộcgóiphầnmềm
+Nộidunggiáotrình: 4.3.4Đồthịcóhướng,sắpxếptôpô;1.2.5BàitoánSAT;2.5.6LớpNP
+Dạngsảnphẩm: Côngcụdònglệnhvàdịchvụwebphântíchphụthuộc
+Côngnghệgợiý: Python;FastAPI;React(đồthịphụthuộctươngtác)
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Trìnhquảnlýgói(pip,npm,apt,cargo)phảichọnphiênbảnchohàngtrămgóisaochomọiràngbuộcphụ
+thuộcvàxungđộtđềuthỏa. BàitoánnàyNP-đầyđủnhưngđượcgiảihiệuquảtrongthựctếbằngbộgiải
+SAT.Đềtàixâydựngbộphângiảiphụthuộcchomộthệsinhtháigói(vídụPyPIhoặcnpm,trêntậpcon),
+kèmgiảithíchkhikhôngcólờigiải.
+2. Môhìnhtoánhọc
+Mỗicặp(gói𝑝,phiênbản𝑣)làmộtbiến𝑥 . Ràngbuộc: (i)mỗigóiđượccàinhiềunhấtmộtphiênbản,
+𝑝,𝑣
+AMO{𝑥 } ;(ii)phụthuộc𝑥 → ⋁ 𝑥 với𝐷làtậpphiênbảncủa𝑞thỏakhoảngphiênbảnyêu
+𝑝,𝑣 𝑣 𝑝,𝑣 𝑣′∈𝐷 𝑞,𝑣′
+cầu;(iii)xungđột¬𝑥 ∨¬𝑥 ;(iv)yêucầucủangườidùnglàcácmệnhđềđơnvị. Mụctiêuphụ: ưu
+𝑝,𝑣 𝑞,𝑤
+tiênphiênbảnmớinhất,cựctiểusốgóithayđổi. Saukhichọnđượctậpgói,thứtựcàiđặtlàmộtthứtựtô
+pôcủađồthịphụthuộc. RàngbuộcAMOtrên𝑛biếnmãhóatheocặpcần(𝑛)mệnhđề;mãhóabộđếm
+2
+tuầntự(Sinz,2005)chỉcần𝒪(𝑛)mệnhđềvới𝑛−1biếnphụ.
+57
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+3. Yêucầuchứcnăng
+F1. Đọcsiêudữliệugóivàcúphápkhoảngphiênbản(>=1.2,<2.0,^1.4);dựngđồthịphụthuộc.
+F2. Phângiảiyêucầucàiđặt;xuấttệpkhóaphiênbảnvàthứtựcàiđặt.
+F3. Khikhôngcólờigiải,giảithíchbằngchuỗiphụthuộcmâuthuẫnngắngọn(dựatrênMUS).
+F4. Hiểnthịđồthịphụthuộc,pháthiệnphụthuộcvòng,phântích“góinàokéotheogóinày”.
+F5. Môphỏngnângcấp: nhữnggóinàophảithayđổikhinângmộtgóilênphiênbảnmới.
+F6. Phântíchlỗhổngbảomậtlantruyềnquaphụthuộcbắccầudựatrêncơsởdữliệulỗhổngcôngkhai
+(vídụOSV):liệtkêđườngphụthuộcdẫntớiphiênbảncólỗhổng;đềxuấttậpnângcấpítthayđổi
+nhấtloạibỏmọilỗhổngđãbiết.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. ChứngminhbàitoáncàiđặtgóilàNP-đầyđủbằngquydẫntừ3-SAT(Mancinellivàcộngsự,2006).
+Chứng minh khi mọi ràng buộc phụ thuộc chỉ có dạng cận dưới (>=) và không có xung đột, chọn
+phiênbảnmớinhấtchomọigóicầncàiluônlànghiệm,nênbàitoánthuộcP;chỉraloạiràngbuộc
+nàolàmbàitoántrởthànhNP-khó.
+T2. CàiđặtbộgiảiDPLL/CDCL(cóthểdùnglạitừĐềtài01hoặc02)vớichiếnlượcchọnbiếnưutiên
+phiên bản mới; chứng minh tính đúng của mã hóa. So sánh mã hóa AMO theo cặp với mã hóa bộ
+đếm tuần tự; chứng minh mọi phép gán biến gốc thỏa AMO mở rộng được thành nghiệm của mã
+hóa,vàmọinghiệmcủamãhóathỏaAMOtrênbiếngốc(ứngviênM6).
+T3. CàiđặtsắpxếptôpôvàTarjan;vớiphụthuộcvòng,càiđặttheotừngthànhphầnliênthôngmạnh.
+T4. Tối ưu thứ cấp theo nhiều tiêu chí xếp thứ tự từ điển (ưu tiên phiên bản mới, ít gói thay đổi) bằng
+tìmkiếmlặp(ràngbuộcdầnhàmmụctiêu)hoặcMaxSAT;báocáochấtlượngnghiệmtheoM4.
+T5. Giải thích xung đột theo kiểu PubGrub (Weizenbaum, 2018): suy diễn các bất tương thích (incom-
+patibility)bằnghợpgiảikhigặpxungđột;chứngminhmỗigiảithíchsinhralàmộtbácbỏhợpgiải
+hợp lệ; so sánh với MUS trích bằng thuật toán xóa dần và QuickXplain (Junker, 2004) theo số lần
+gọibộgiảivàđộdàigiảithích.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Tậpconthậtcủamộtkhogói(tốithiểu2×104 gói,2×105 phiênbản;vídụkhoDebiantừcáctệp
+Packages, hoặc PyPI): kết quả phân giải được cài thử trong môi trường cô lập không phát sinh lỗi
+phụthuộc.
+N2. Bộ thực thể của cuộc thi MISC (dự án Mancoosi, định dạng CUDF): tỷ lệ giải được và chất lượng
+theotiêuchícủacuộcthi,sosánhvớimôhìnhMaxSATgiảibằngRC2trongPySAT.
+N3. So sánh với trình phân giải chính thức (pip, uv hoặc apt) trên 500 yêu cầu: tỷ lệ tìm được lời giải,
+thờigian(mụctiêu: 95%yêucầudưới10giây),sốgóikhácbiệt,độdàigiảithíchkhithấtbại.
+N4. BộgiảiSATtựcàiđặtsovớiCaDiCaLhoặcMiniSat(quaPySAT)trêncùngcáccôngthứcmãhóa:
+thờigianvàsốxungđột.
+6. Hướngmởrộng
+▷ Phântíchkhảnăngtiếpcậnlỗhổngởmứchàm(đồthịgọihàmliêngói)đểloạicáccảnhbáokhông
+thểbịkíchhoạt.
+▷ Phângiảigiatăngvàổnđịnhkhikhogóithayđổihằngngày: táisửdụngmệnhđềhọcđược,cựctiểu
+thayđổisovớitệpkhóahiệncó.
+58
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓME. LÝTHUYẾTCÂY
+ĐỀTÀI30
+ZipLab–côngcụnéntệpHuffmanvàLZ77
+Nộidunggiáotrình: 5.1Câycógốc;5.2.3MãtiềntốvàmãHuffman;2.5Độphứctạp
+Dạngsảnphẩm: Ứngdụngmáytínhđểbànvàthưviệnnén
+Côngnghệgợiý: PythonhoặcC++/Rust(lõi);Qt/PySidehoặcTauri(giaodiện)
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Néndữliệukhôngmấtthôngtinlàứngdụngtrựctiếpcủalýthuyếtcây: mãHuffmanlàmãtiềntốtốiưu,
+vàthuậttoánDEFLATEcủaZIP/gzipkếthợpLZ77vớimãHuffman. ĐềtàipháttriểnDựán5.1củagiáo
+trình thành công cụ nén, giải nén có định dạng tệp riêng, giao diện đồ họa và phân tích hiệu năng so với
+cáccôngcụphổbiến.
+2. Môhìnhtoánhọc
+ChobảngchữΣvớitầnsuất𝑝 . Mãtiềntốtươngứngvớicâynhịphânđầyđủcólálàcáckýtự;độdài
+𝑎
+trungbình𝐿 = ∑ 𝑝 ℓ ,vớiℓ làđộsâucủalá𝑎. BấtđẳngthứcKraft: tồntạimãtiềntốnhịphânvớiđộ
+𝑎 𝑎 𝑎 𝑎
+dàiℓ khivàchỉkhi∑ 2−ℓ 𝑎 ≤ 1. Entropy𝐻 = −∑ 𝑝 log 𝑝 ;mãHuffmanthỏa𝐻 ≤ 𝐿 < 𝐻+1.
+𝑎 𝑎 𝑎 𝑎 2 𝑎 Huff
+LZ77thaychuỗilặpbằngcặp(khoảngcáchlùi,độdài)trongcửasổtrượt.
+3. Yêucầuchứcnăng
+F1. Nén và giải nén tệp, thư mục; định dạng tệp có phần đầu, bảng mã chính tắc (canonical Huffman)
+vàmãkiểmtraCRC-32.
+F2. Bachếđộ: Huffmantĩnh,Huffmanthíchnghi,LZ77+Huffman.
+F3. HiểnthịcâyHuffman,bảngmã,entropyvàđộdàitrungbìnhcủatệpđãnén.
+F4. Báocáotỷlệnénvàtốcđộ;sosánhtrựctiếpvớigzip,zstd,xznếucótrênmáy.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Cài đặt Huffman bằng hàng đợi ưu tiên 𝒪(|Σ|log|Σ|); chứng minh tính tối ưu bằng lập luận tham
+lamvàtraođổi(bổđềhaikýtựtầnsuấtnhỏnhấtlàanhemởđộsâulớnnhất).
+T2. ChứngminhbấtđẳngthứcKraftvàcận𝐻 ≤ 𝐿 < 𝐻 +1.
+T3. CàiđặtmãHuffmanchínhtắc;chứngminhbảngmãđượcxácđịnhduynhấtbởidãyđộdàitừmã.
+T4. CàiđặtLZ77vớitìmkiếmkhớpbằngbảngbăm;phântíchđộphứctạptheokíchthướccửasổ. Cài
+đặtHuffmanthíchnghi(FGKhoặcVitter)vàchứngminhtínhchấtanhem(siblingproperty)được
+bảotoàn.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Bộ dữ liệu chuẩn Canterbury hoặc Silesia và năm loại tệp tự chọn (văn bản tiếng Việt, mã nguồn,
+CSV,ảnhBMP,tệpđãnén);mọitệpgiảinéngiốnghệtbảngốc(sosánhbăm).
+N2. Biểuđồđánhđổitỷlệnén–thờigian;độdàitrungbìnhđođượcnằmtrongkhoảng[𝐻,𝐻+1)đối
+vớiHuffmantĩnhtheokýtự.
+6. Hướngmởrộng
+59
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+▷ Mãsốhọc(arithmeticcoding)hoặcANS;sosánhvớiHuffmankhiphânphốilệchmạnh.
+▷ Đọcvàghiđúngđịnhdạnggzipchuẩn(RFC1952).
+ĐỀTÀI31
+FiberNet–thiếtkếmạngcápquangliêntỉnh
+Nộidunggiáotrình: 5.4Câykhungnhỏnhất,Kruskal,Prim;5.4.5Thiếtkếmạngcápquang;4.3.3Cầu
+vàtínhvữngchắc
+Dạngsảnphẩm: Ứngdụngwebcóbảnđồchoquyhoạchhạtầng
+Côngnghệgợiý: Python;FastAPI;React+Leaflet
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Quyhoạchmạngtruyềndẫn(cápquang,đườngống,lướiđiện)cầnkếtnốimọiđiểmvớichiphínhỏnhất,
+đồng thời bảo đảm mạng không bị chia cắt khi một tuyến bị đứt. Cây khung nhỏ nhất cho chi phí thấp
+nhấtnhưngmỗicạnhcủanóđềulàcầu. ĐềtàipháttriểnDựán5.2củagiáotrình: thiếtkếvàđánhgiácác
+phươngánmạngcho63tỉnhthành(hoặc34tỉnhthànhtheođơnvịhànhchínhmới),cânbằnggiữachiphí
+vàđộtincậy.
+2. Môhìnhtoánhọc
+Đồ thị đầy đủ 𝐾 trên tập tỉnh, trọng số 𝑤 là khoảng cách đường tròn lớn (công thức haversine) nhân
+𝑛 𝑢𝑣
+hệ số địa hình, hoặc chi phí theo hành lang tuyến khả dụng. Cây khung nhỏ nhất 𝑇∗ = argmin 𝑤(𝑇).
+𝑇
+Mạng2-liênthôngcạnhrẻnhất: tìm𝐻 ⊆ 𝐸 với𝜆(𝑉,𝐻) ≥ 2, cựctiểu𝑤(𝐻); bàitoánNP-khó, cócận
+dưới𝑤(𝐻∗) ≥ 𝑤(𝑇∗)vànghiệmxấpxỉ.
+3. Yêucầuchứcnăng
+F1. Nhậptọađộcácđiểm(tỉnh,trạm);tùychọnmatrậnchiphíriêngvàcáccạnhbịcấm.
+F2. TínhvàhiểnthịMSTtrênbảnđồ;tổngchiềudàicáp;trựcquanhóatừngbướcKruskalvàPrim.
+F3. Tínhphươngán2-liênthôngcạnhbằngheuristic;hiểnthịchiphítăngthêmsovớiMST.
+F4. Môphỏngsựcố: cắtmộttuyếnbấtkỳ,báosốtỉnhmấtkếtnối;sosánhcácphươngán.
+F5. Đềxuấtphươngáncânbằng: thêm𝑟cạnhvàoMSTđểgiảmsốtỉnhbịảnhhưởngnhiềunhất,với𝑟
+dongườidùngchọn.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. ChứngminhtínhchấtlátcắtvàtínhchấtchutrìnhcủaMST;từđóchứngminhtínhđúngcủaKruskal
+vàPrim.
+T2. Cài đặt Kruskal với hợp–tìm 𝒪(𝑚log𝑚), Prim với đống nhị phân 𝒪(𝑚log𝑛); so sánh trên đồ thị
+đầyđủvàđồthịthưa.
+T3. ChứngminhMSTlàduynhấtkhicáctrọngsốđôimộtphânbiệt.
+T4. Càiđặtheuristictăngcường2-liênthông(vídụthêmcạnhnốicáclácủacâykhối–cầu,tươngtựĐề
+tài22);báocáotỷsốsovớicậndưới𝑤(𝑇∗)vàvớinghiệmtốiưutrênđồthịnhỏ.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Tọađộtrungtâmhànhchínhcáctỉnhthànhtừnguồncôngkhai; tổngchiềudàiMSTtrùngvớikết
+quảcủalờigiảiđốichứng.
+60
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N2. Báocáobảngsosánhchiphí–sốtỉnhmấtkếtnốitrongtrườnghợpxấunhấtchoítnhấtbaphương
+án.
+6. Hướngmởrộng
+▷ BàitoáncâySteiner(chophépthêmđiểmtrungchuyển): heuristicdựatrênMSTcủabaođóngmetric,
+tỷsốxấpxỉ2.
+▷ Câykhungnhỏnhấtcóràngbuộcbậc(giớihạnsốcổngcủathiếtbị).
+ĐỀTÀI32
+ExplainTree–hệhỗtrợquyếtđịnhbằngcâyquyếtđịnhcógiảithích
+Nộidunggiáotrình: 5.2.2Câyquyếtđịnh;5.2.3Entropy;5.3Duyệtcây;1.2.4Dạngchuẩntắctuyển
+Dạngsảnphẩm: Ứngdụngwebhọcmáycógiảithích
+Côngnghệgợiý: Python(lõitựcàiđặt);FastAPI;React;scikit-learnchỉđểđốichứng
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Trong các lĩnh vực cần giải trình như xét duyệt hồ sơ, tư vấn học tập, đánh giá rủi ro tín dụng, mô hình
+phảiđưaralýdochotừngquyếtđịnh. Câyquyếtđịnhlàmôhìnhcóthểđọcđượctrựctiếp: mỗiđườngđi
+từgốctớilálàmộthộicácđiềukiện. ĐềtàipháttriểnDựán5.3củagiáotrìnhthànhứngdụngwebxây
+dựng,đánhgiá,cắttỉavàgiảithíchcâyquyếtđịnhtrêndữliệubảng. Sảnphẩmlàcôngcụhỗtrợ,không
+thaythếquyếtđịnhcủachuyêngia.
+2. Môhìnhtoánhọc
+Tập mẫu 𝐷 với nhãn lớp; entropy 𝐻(𝐷) = −∑ 𝑝 log 𝑝 . Độ lợi thông tin của thuộc tính 𝐴:
+𝑐 𝑐 2 𝑐
+IG(𝐷,𝐴) = 𝐻(𝐷)−∑ |𝐷 𝑣 |𝐻(𝐷 ); tỷ số độ lợi GR = IG/SplitInfo. Cây quyết định biểu diễn hàm
+𝑣 |𝐷| 𝑣
+phânlớp𝑓;tậpđầuvàođượcphânvàolớp𝑐 làhợprờicủacácôứngvớicáclámangnhãn𝑐,tứclàmột
+biểuthứcdạngtuyểnchuẩntắctrêncácđiềukiệnngưỡng.
+3. Yêucầuchứcnăng
+F1. TảidữliệuCSV;chọncộtmụctiêu;xửlýthuộctínhrờirạc,liêntục(chọnngưỡng)vàgiátrịthiếu.
+F2. XâydựngcâytheoID3vàC4.5;điềuchỉnhđộsâutốiđa,sốmẫutốithiểuởlá;vẽcâytươngtác.
+F3. Cắttỉa(giảmlỗihoặctheochiphí–độphứctạp);sosánhđộchínhxáctrướcvàsautrêntậpkiểmtra.
+F4. Giải thích từng dự đoán: đường đi quyết định, quy tắc dạng “NẾU … THÌ …”; xuất toàn bộ cây
+thànhtậpquytắc.
+F5. Phântíchphảnthựctế: thayđổiítnhấtthuộctínhnàođểđổikếtquảdựđoán.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. ChứngminhIG(𝐷,𝐴) ≥ 0(dùngtínhlõmcủaentropyhoặcbấtđẳngthứcJensen)vàđẳngthứcxảy
+rakhi𝐴độclậpvớinhãntrên𝐷.
+T2. Chứngminhthuậttoánchọnngưỡngtốiưuchothuộctínhliêntụcchỉcầnxétcácđiểmgiữahaigiá
+trịliêntiếpcónhãnkhácnhau;phântíchđộphứctạp𝒪(𝑛log𝑛)chomỗithuộctính.
+T3. ChứngminhmọihàmBoole𝑛biếnbiểudiễnđượcbằngmộtcâyquyếtđịnh,vàtồntạihàmcầncây
+có2𝑛 lá(vídụhàmchẵnlẻ).
+T4. Càiđặttìmphảnthựctếbằngduyệtcâyvàchứngminhkếtquảlàtốitiểutheosốthuộctínhthayđổi.
+61
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Ítnhấtbabộdữliệucôngkhaicógiấyphép(vídụtừkhoUCI);báocáođộchínhxác,F1bằngkiểm
+chứngchéo10lần.
+N2. SosánhvớiDecisionTreeClassifiercủascikit-learnvàgiảithíchcáckhácbiệtquansátđược.
+N3. Báocáocómụcthảoluậnvềthiênlệchdữliệuvàgiớihạnkhiápdụngvàoquyếtđịnhliênquanđến
+conngười.
+6. Hướngmởrộng
+▷ Rừngngẫunhiênvàđộquantrọngthuộctính;đánhđổigiữađộchínhxácvàkhảnănggiảithích.
+▷ Kiểmtratínhcôngbằngtheonhóm(tỷlệdươngtínhgiữacácnhóm).
+ĐỀTÀI33
+CalcTree–máytínhbiểuthứcvàđạohàmkýhiệu
+Nộidunggiáotrình: 5.3.2Bakiểuduyệtcây;5.3.3CâybiểuthứcvàkýphápBaLan;2.7Đệquy,quy
+nạpcấutrúc
+Dạngsảnphẩm: Ứngdụngwebvàdiđộngdạngmáytínhkhoahọc
+Côngnghệgợiý: TypeScripthoặcPython;React/Flutter;hiểnthịcôngthứcbằngKaTeX
+Mứcđộ: ★☆☆☆(cơbản) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Máy tính khoa học, trình biên dịch và hệ đại số máy tính đều biểu diễn biểu thức bằng cây. Đề tài xây
+dựngmáytínhbiểuthứccókhảnăngphântíchcúpháp,chuyểnđổigiữacáckýpháp,tínhgiátrị,tínhđạo
+hàmkýhiệuvàrútgọnbiểuthức,đồngthờihiểnthịtrựcquancâybiểuthứcvàcácphépduyệt.
+2. Môhìnhtoánhọc
+Tậpbiểuthứcℰđịnhnghĩađệquy: hằngsố,biến𝑥,và𝑓(𝑒 ,…,𝑒 )với𝑓 thuộctậpphéptoánvàhàmsơ
+1 𝑘
+cấp. Câybiểuthứclàcâycógốccóthứtự;duyệttiềnthứtựchokýphápBaLan,hậuthứtựchokýphápBa
+Lanngược. Đạohàmlàhàm𝜕 ∶ ℰ → ℰđịnhnghĩađệquytheocấutrúc,vídụ𝜕(𝑒 ⋅𝑒 ) = 𝜕𝑒 ⋅𝑒 +𝑒 ⋅𝜕𝑒 ,
+1 2 1 2 1 2
+𝜕(sin𝑒) = cos𝑒⋅𝜕𝑒.
+3. Yêucầuchứcnăng
+F1. Nhậpbiểuthứctrungtốvớingoặc,lũythừakếthợpphải,dấutrừmộtngôi,hàmsơcấp;báolỗicú
+phápcóvịtrí.
+F2. Hiểnthịcâybiểuthức;chuyểnsangtiềntố,hậutố;hoạtcảnhbakiểuduyệt.
+F3. Tínhgiátrịvớibiếnđượcgán;vẽđồthịhàmsốmộtbiến.
+F4. Đạohàmkýhiệu(cấptùyý),rútgọnbiểuthức;hiểnthịkếtquảdạngcôngthứctoán.
+F5. Lịchsửtínhtoán,biếnngườidùngđịnhnghĩa.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Càiđặtthuậttoánsânga(shunting-yard)củaDijkstravàbộphântíchđệquyxuống;chứngminhhai
+bộphântíchchocùngcâytrênmọibiểuthứchợplệ(kiểmthửthuộctính)vàchứngminhvănphạm
+khôngnhậpnhằng.
+T2. Chứngminhbằngquynạpcấutrúc: tínhgiátrịbiểuthứchậutốbằngngănxếpchođúnggiátrịcủa
+cây;độsâungănxếptốiđakhôngvượtquáđộcaocâycộngmột(vớitoántửhaingôi),vàcậnnày
+62
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+đạtđược.
+T3. Chứngminhtínhđúngcủaphépđạohàmkýhiệubằngquynạpcấutrúc,đốichiếuvớicácquytắc
+đạohàm.
+T4. Thiếtkếhệluậtrútgọn;chứngminhhệluậtdừng(dùnghàmđogiảmthựcsự)vàphântíchđộphức
+tạp.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Bộ 500 biểu thức thử: giá trị tính được trùng với thư viện tham chiếu (sai số tương đối < 10−12);
+đạohàmđượckiểmtrabằngsaiphânhữuhạntạicácđiểmngẫunhiên.
+N2. Ứngdụngchạyđượctrêntrìnhduyệtđiệnthoại,phảnhồitứcthờivớibiểuthứcdưới200kýtự.
+6. Hướngmởrộng
+▷ Tíchphânkýhiệuchomộtlớphàmhạnchế(đathức,phânthứcđơngiản).
+▷ Chuyểncâybiểuthứcthànhmãmáyảongănxếpvàtrìnhthôngdịch.
+ĐỀTÀI34
+ViType–gợiýtừvàkiểmtrachínhtảtiếngViệt
+Nộidunggiáotrình: 5.1Câyvàcâycógốc;5.2.1Câytìmkiếm;5.3Duyệtcây;2.7Quyhoạchđộng
+Dạngsảnphẩm: Tiệníchbànphímhoặctiệníchsoạnthảoweb
+Côngnghệgợiý: TypeScript(tiệníchtrìnhduyệt)hoặcKotlin(bànphímAndroid);Python(xửlýdữ
+liệu)
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Bànphímđiệnthoạivàtrìnhsoạnthảocầngợiýtừkhigõvàpháthiệnlỗichínhtả. TiếngViệtcóđặcthù
+vềdấuthanh, kiểugõTelex/VNIvàtáchâmtiết. Đềtàixâydựngtiệníchgợiývàsửalỗichínhtảtiếng
+Việtdựatrêncâytiềntố(trie),câyBKvàquyhoạchđộngkhoảngcáchsửa.
+2. Môhìnhtoánhọc
+Từđiển𝑊 vớitầnsuấtfreq(𝑤). Trielàcâycógốc,mỗicạnhgánmộtkýtự,mỗitừứngvớimộtđườngđi
+từgốc. KhoảngcáchLevenshtein𝑑(𝑥,𝑦)làsốphépchèn,xóa,thayítnhấtbiến𝑥thành𝑦,tínhbằngquy
+hoạchđộng𝐷[𝑖][𝑗] = min(𝐷[𝑖−1][𝑗]+1, 𝐷[𝑖][𝑗−1]+1, 𝐷[𝑖−1][𝑗−1]+[𝑥 ≠ 𝑦 ]). 𝑑làmộtmetric,
+𝑖 𝑗
+dođócâyBKcắttỉađượctìmkiếmtheobấtđẳngthứctamgiác. QuytắcchínhtảâmtiếttiếngViệt(phụ
+âmđầu,vần,thanh)đượcmôtảbằngô-tô-máthữuhạn.
+3. Yêucầuchứcnăng
+F1. Gợiý𝑘từhoặccụmtừcótầnsuấtcaonhấttheotiềntốđanggõ,chấpnhậngõkhôngdấu.
+F2. ChuyểnđổiTelex/VNIsangUnicodedựngsẵn;chuẩnhóavịtrídấuthanh.
+F3. Pháthiệnâmtiếtsaicấutrúcvàtừkhôngcótrongtừđiển;đềxuấtsửatrongkhoảngcáchsửa≤ 2.
+F4. Gợiýtừtiếptheodựatrênmôhìnhbigram;họctừmớicủangườidùng.
+F5. Hoạtđộngcụcbộtrênthiếtbị,khônggửivănbảnngườidùngrangoài.
+4. Yêucầuvềthuậttoánvàchứngminh
+63
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T1. Cài đặt trie có lưu top-𝑘 tại mỗi nút; chứng minh độ phức tạp truy vấn 𝒪(|𝑝|+𝑘) và phân tích bộ
+nhớ;sosánhvớitrienén(radixtree).
+T2. ChứngminhcôngthứcquyhoạchđộngLevenshteinvàchứngminh𝑑thỏabatiênđềmetric.
+T3. CàiđặtcâyBK;chứngminhtínhđúngcủaquytắccắttỉa|𝑑(𝑞,𝑢)−𝑑(𝑢,𝑐)| ≤ 𝑟khitìmcáctừ𝑐có
+𝑑(𝑞,𝑐) ≤ 𝑟.
+T4. Càiđặtô-tô-mátkiểmtraâmtiếttiếngViệt; chứngminhô-tô-mátchấpnhậnđúngtậpâmtiếttheo
+bảngcấutrúcâmtiếtđãđặctả.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. TừđiểnvàkhovănbảntiếngViệtcógiấyphépmở(tốithiểu30000từvàcụmtừ); bộlỗichínhtả
+thửđượcsinhcókiểmsoát.
+N2. Báocáotỷlệsửađúngởvịtríđềxuấtthứnhấtvàtrongbađềxuấtđầu;thờigiangợiýdưới20ms.
+6. Hướngmởrộng
+▷ KhoảngcáchDamerau–Levenshtein(thêmphépđổichỗ)vàtrọngsốtheovịtríphím.
+▷ Ô-tô-mátLevenshteinđểtìmkiếmgầnđúngtrựctiếptrêntrie.
+64
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓMF. ĐẠISỐLOGIC
+ĐỀTÀI35
+LogicSynth–trìnhtổnghợpmạchlogictổhợp
+Nộidunggiáotrình: 6.1.3Hệđầyđủ;6.2Dạngchuẩntắc,implicantnguyêntố;6.3BìaKarnaugh,Quine–
+McCluskey;6.4.1TừhàmBooletớimạch
+Dạngsảnphẩm: Ứngdụngwebthiếtkếmạchsố
+Côngnghệgợiý: Python;FastAPI;React(vẽsơđồmạchbằngSVG)
+Mứcđộ: ★★☆☆(khá) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+TốithiểuhóahàmBoolegiúpgiảmsốcổng,diệntíchchipvàđiệnnăng. ĐềtàipháttriểnDựán6.1của
+giáotrình: trìnhtổnghợplogicnhậnbảngchânlýhoặcbiểuthức,tốithiểuhóa,ánhxạsangthưviệncổng
+chotrước,xuấtsơđồmạchvàmãVerilog.
+2. Môhìnhtoánhọc
+Hàm Boole 𝑓 ∶ {0,1}𝑛 → {0,1,−} (có giá trị tùy định). Implicant là tích các literal 𝑚 thỏa 𝑚 ≤ 𝑓;
+implicantnguyêntốlàimplicantkhôngthểbỏbớtliteral. Bàitoántốithiểuhaimức: chọntậpimplicant
+nguyêntốphủmọimintermcủa𝑓 vớitổngchiphínhỏnhất,làbàitoánphủtậphợp. PhươngphápPetrick
+biểu diễn điều kiện phủ thành biểu thức tích của các tổng và khai triển thành tổng của các tích. Ánh xạ
+côngnghệ: thaymạchAND–ORbằngmạchchỉgồmNANDhoặcNORdựatrêntínhđầyđủcủacáchệ
+này.
+3. Yêucầuchứcnăng
+F1. Nhậphàmbằngbảngchânlý,danhsáchminterm/maxterm,biểuthức,hoặcmôtảnhiềuđầura.
+F2. Vẽ bìa Karnaugh (đến 6 biến) với các nhóm được tô màu; hiển thị bảng Quine–McCluskey từng
+bước.
+F3. Tốithiểuhóadạngtổngcáctíchvàtíchcáctổng;xửlýgiátrịtùyđịnh;tốiưunhiềuđầuracóchia
+sẻimplicant.
+F4. Ánhxạ sangthư việncổng (AND/OR/NOT,chỉ NAND, chỉNOR) vớichi phí dongười dùngkhai
+báo;vẽsơđồmạch.
+F5. XuấtmãVerilogvàtệpkiểmthử(testbench)tựsinh.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhmọidạngtổngcáctíchtốithiểu(theosốliteral)chỉgồmimplicantnguyêntố.
+T2. CàiđặtQuine–McCluskey; chứngminhbướcgộptìmđượcđủmọiimplicantnguyêntố; phântích
+độphứctạpvàsốimplicantnguyêntốcóthểlêntớiΩ(3𝑛/𝑛).
+T3. Cài đặt phương pháp Petrick và nhánh cận cho bài toán phủ; chứng minh tính đúng của việc chọn
+trướcimplicantnguyêntốcốtyếu.
+T4. Chứngminh{NAND}và{NOR}làhệđầyđủ;chứngminhtínhđúngcủaphépbiếnđổiAND–OR
+sangNAND–NAND.
+5. Dữliệuvàtiêuchínghiệmthu
+65
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N1. Mọimạchđầurađượckiểmchứngtươngđươngvớihàmđầuvàobằngduyệttoànbộbảngchânlý
+(𝑛 ≤ 16).
+N2. SosánhsốliteralvớicôngcụEspressohoặcABCtrêncácmạchchuẩnMCNCcỡnhỏ.
+6. Hướngmởrộng
+▷ ThuậttoánheuristicEspressochohàmnhiềubiến.
+▷ Môphỏngsơđồmạchtrựctiếptrênwebvớiđầuvàobậttắtvàhiểnthịhiệntượngchạyđua(hazard).
+ĐỀTÀI36
+CPU8Sim–môphỏngbộxửlý8bittừcổnglogic
+Nộidunggiáotrình: 6.4.1TừhàmBooletớimạchđiện;6.4.2BộcộngvàALU;2.3.1Biểudiễnsố;2.3.2
+ThuậttoánEuclid
+Dạngsảnphẩm: Ứngdụngwebmôphỏngkiếntrúcmáytínhphụcvụgiảngdạy
+Côngnghệgợiý: TypeScript+React(môphỏngtrêntrìnhduyệt)hoặcPython+giaodiệnweb
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+ĐềtàipháttriểnDựán6.2củagiáotrình: xâydựngtừcổnglogiclênmộtbộxửlý8bitchạyđượcchương
+trình,minhhọaconđườngtừđạisốBooletớimáytính. Toànbộmạchđượcmôphỏngởmứccổng,người
+họcquansátđượctínhiệucủatừngdâytrongmỗichukỳxungnhịp.
+2. Môhìnhtoánhọc
+Bộcộngtoànphần: 𝑠 = 𝑎⊕𝑏⊕𝑐 , 𝑐 = 𝑎𝑏∨𝑐 (𝑎⊕𝑏). Bộcộngnhìntrướcsốnhớdùng𝑔 = 𝑎 𝑏 ,
+in out in 𝑖 𝑖 𝑖
+𝑝 = 𝑎 ⊕𝑏 ,𝑐 = 𝑔 ∨𝑝 𝑐 . Phéptrừtrongbiểudiễnbùhai: 𝑎−𝑏 = 𝑎+𝑏̄+1 (mod 28). Mạchtuần
+𝑖 𝑖 𝑖 𝑖+1 𝑖 𝑖 𝑖
+tựlàhàmchuyểntrạngthái𝛿 ∶ {0,1}𝑠 ×{0,1}𝑘 → {0,1}𝑠 đượccậpnhậttheoxungnhịp. Tậplệnhtối
+thiểu: LOAD,STORE,ADD,SUB,AND,JMP,JZ,HALT.
+3. Yêucầuchứcnăng
+F1. Thưviệnthànhphầnmứccổng: bộcộng,bộdồnkênh,bộgiảimã,thanhghi,bộnhớ,bộđếmchương
+trình,đơnvịđiềukhiển;mọithànhphầnlớnđượcghéptừthànhphầnnhỏhơn.
+F2. Hợpngữ(assembler)chuyểnchươngtrìnhnguồnsangmãmáy;bộnạpchươngtrìnhvàobộnhớ.
+F3. Chạytừngchukỳ,từnglệnhhoặcliêntục;hiểnthịthanhghi,bộnhớ,cờvàsơđồđườngdữliệuvới
+tínhiệuđanghoạtđộng.
+F4. Chươngtrìnhmẫu: dãyFibonacci,UCLNbằngthuậttoánEuclid,nhânbằngcộngvàdịchbit.
+F5. Đếmsốcổng,độsâumạch(đườnggăng)củaALUtheotừngkiểubộcộng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhtínhđúngcủabộcộnggợnsóng𝑛bitbằngquynạptheo𝑛;chứngminhphéptrừtheo
+bùhaichokếtquảđúngmodulo2𝑛 vàđiềukiệntrànsốcódấu𝑉 = 𝑐 ⊕𝑐 .
+𝑛 𝑛−1
+T2. So sánh độ sâu mạch: bộ cộng gợn sóng Θ(𝑛) và bộ cộng nhìn trước số nhớ dạng cây Θ(log𝑛);
+chứngminhbằngcôngthứctruyhồi.
+T3. Đặc tả ngữ nghĩa tập lệnh và chứng minh bộ mô phỏng mức cổng cho cùng trạng thái với bộ mô
+phỏngmứclệnh(kiểmthửđốichứngngẫunhiêntrên104 chươngtrình).
+66
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T4. ChứngminhchươngtrìnhUCLNdừngvàchokếtquảđúng,dựatrêntínhđúngcủathuậttoánEuclid
+(mục2.3.2).
+5. Dữliệuvàtiêuchínghiệmthu
+N1. ALUđượckiểmtravétcạntrêntoànbộ216 cặptoánhạngchomỗiphéptoán.
+N2. Bachươngtrìnhmẫuchạyđúng;báocáomôtảđầyđủconđườngtừđạisốBooletớichươngtrình
+chạyđược.
+6. Hướngmởrộng
+▷ Đườngốnglệnhhaihoặcbatầng;pháthiệnvàxửlýxungđộtdữliệu.
+▷ Thêmlệnhgọi,trảvềhàmvàngănxếp;viếtchươngtrìnhđệquy.
+ĐỀTÀI37
+EquivCheck–kiểmchứngtươngđươngmạchsốbằngSATvàBDD
+Nộidunggiáotrình: 6.4.3KiểmchứngmạchbằngSAT;6.4.4Sơđồquyếtđịnhnhịphân;1.2.5SAT
+Dạngsảnphẩm: Côngcụdònglệnhvàgiaodiệnwebchokỹsưthiếtkếsố
+Côngnghệgợiý: PythonhoặcC++;FastAPI;React
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Khitốiưumộtmạchsố,kỹsưcầnbảođảmmạchmớitươngđươngchứcnăngvớimạchcũ. Với64đầu
+vào, duyệt bảng chân lý là không khả thi. Đề tài phát triển Dự án 6.3 của giáo trình: xây dựng công cụ
+kiểm chứng tương đương dựa trên mạch so sánh (miter), mã hóa Tseitin với bộ giải SAT,và sơ đồ quyết
+địnhnhịphânrútgọncóthứtự(ROBDD).
+2. Môhìnhtoánhọc
+Haimạch𝐶 ,𝐶 cùngtậpđầuvàoxvàđầura. Mạchsosánh𝑀(x) = ⋁ (𝐶 (𝑘) (x)⊕𝐶 (𝑘) (x)). Haimạch
+1 2 𝑘 1 2
+tươngđươngkhivàchỉkhi𝑀 khôngthỏađược;khi𝑀 thỏađược,nghiệmlàphảnvídụ. MãhóaTseitin
+gánmộtbiếnchomỗidây;cổng𝑧 = 𝑥∧𝑦sinhbamệnhđề(¬𝑧∨𝑥),(¬𝑧∨𝑦),(𝑧∨¬𝑥∨¬𝑦). ROBDD
+làbiểudiễnchínhtắc: vớithứtựbiếncốđịnh,haihàmbằngnhaukhivàchỉkhicócùngROBDD.
+3. Yêucầuchứcnăng
+F1. ĐọcmạchởđịnhdạngBLIF,AIGERhoặctậpconVerilogcấutrúc;hiểnthịthốngkêmạch.
+F2. Kiểm chứng tương đương bằng ba phương pháp: vét cạn (khi số đầu vào nhỏ), SAT, BDD; chọn
+phươngpháptựđộng.
+F3. Khikhông tươngđương, xuất phảnví dụvà mô phỏnghai mạchtrên phảnvídụ, tôsáng dây khác
+nhauđầutiên.
+F4. ThốngkêkíchthướcBDDtheothứtựbiến;thửthứtựbiếnbằngheuristic(sifting).
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. ChứngminhmãhóaTseitinthỏađượcđồngthờivớimạchvàcókíchthướctuyếntínhtheosốcổng.
+T2. Cài đặt ROBDD với bảng duy nhất (unique table) và phép ITE có ghi nhớ; chứng minh tính chính
+tắccủaROBDD.
+67
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+T3. ChứngminhkíchthướcBDDcủahàmsosánh𝑥 𝑦 ∨𝑥 𝑦 ∨⋯∨𝑥 𝑦 làtuyếntínhvớithứtựxen
+1 1 2 2 𝑛 𝑛
+kẽvàmũvớithứtựtáchnhóm;xácnhậnbằngthựcnghiệm.
+T4. Trình bày kết quả của Bryant rằng bit giữa của phép nhân có BDD kích thước mũ với mọi thứ tự
+biến;đothựcnghiệmvớibộnhân4,6,8bitvàsosánhvớiSAT.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Haiphiênbản(đơngiản,tốiưu)củabộnhân8bitvàbộcộngnhìntrướcsốnhớ32bit;kiểmchứng
+tươngđươngthànhcông,vàpháthiệnđượclỗicàicắm.
+N2. MạchchuẩnISCAS-85cỡnhỏ: kếtquảbaphươngphápnhấtquán;báocáothờigianvàbộnhớ.
+6. Hướngmởrộng
+▷ Kiểmchứngtươngđươngmạchtuầntựbằngkiểmchứngmôhìnhcógiớihạn(boundedmodelcheck-
+ing).
+▷ Kếthợpmôphỏngngẫunhiênđểpháthiệndâytươngđươngứngviên(SATsweeping).
+68
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+NHÓMG. ĐỀTÀILIÊNNGÀNH
+GhichúchungchonhómG.Bađềtàidướiđâypháttriểnkhungtốiưubatầngtrongthuyếtminhchuyênđề
+Bàitoántốiưutrongnghiêncứuepitope: (1)dựđoánđiểmchotừngvịtrí,(2)sinhthưviệnvùngứngviên
+liênthôngtrênđồthịbềmặt,(3)chọndanhmụcvùngdướiràngbuộcnguồnlực. Sinhviênkhôngcầnkiến
+thứcsinhhọcchuyênsâu;chương2–3củathuyếtminhcungcấpnềntảngđủdùng. Sảnphẩmlàcôngcụhỗ
+trợtínhtoánvàlậpkếhoạch;mọikếtluậnvềhiệuquảsinhhọccầnđượckiểmchứngthựcnghiệmbởinhóm
+chuyênmôn,đúngnhưyêucầuM5.
+ĐỀTÀI38
+EpiSurface–đồthịbềmặtproteinvàsinhvùngứngviênliênthông
+Nộidunggiáotrình: 4.1–4.3Đồthị,liênthông,BFS;4.7Luồng;3.7Liệtkê;EpitopeCh.3(đồthịpro-
+tein),Ch.5(sinhvùngứngviên)
+Dạngsảnphẩm: Ứngdụngwebcótrìnhxemcấutrúc3D
+Côngnghệgợiý: Python(BiopythonđọctệpPDB);FastAPI;React+Mol*/NGL/3Dmol.js
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Khángthểnhậndiệnkhángnguyêntạicácvùngtrênbềmặtprotein. Đểđưađầuracủamôhìnhdựđoán
+thành các giả thuyết có thể kiểm chứng, cần sinh các vùng ứng viên: tập gốc axit amin nằm trên bề mặt,
+liênthôngvềmặthìnhhọc,cókíchthướcvàđườngkínhgiớihạn. Đềtàihiệnthựctầnghaicủakhungtối
+ưu: dựngđồthịbềmặttừcấutrúcproteincôngkhaivàsinhthưviệnvùngứngviênbằngbaphươngpháp,
+gồmliệtkê,mởrộngthamlamvàmôhìnhdòng.
+2. Môhìnhtoánhọc
+Theo Định nghĩa 5.1 của thuyết minh, đồ thị bề mặt𝐺 = (𝑉 ,𝐸 ) với 𝑉 = {𝑖 ∶ RSA ≥ 𝜃 };
+surf surf surf surf 𝑖 acc
+cạnhnốihaigốccókhoảngcáchgiữacácđiểmđạidiệnkhôngvượtngưỡng. Tập𝑃 ⊆ 𝑉 làvùngứng
+surf
+viênkhi
+𝐺 [𝑃]liênthông, 𝐿 ≤ |𝑃| ≤ 𝐿 , max 𝑑 ≤ 𝐷.
+surf min max 𝑢𝑣
+𝑢,𝑣∈𝑃
+Sinhvùngtốiưuquanhgốc𝑟vớiđiểmưutiên𝑣
+𝑖
+: cựcđại∑
+𝑖
+𝑣
+𝑖
+𝑏
+𝑖
+với𝑏 ∈ {0,1}𝑉 surf,dòng𝑓 ≥ 0thỏahệ
+cânbằngdòng(5.2)–(5.5)củathuyếtminhvà𝑏 +𝑏 ≤ 1khi𝑑 > 𝐷.
+𝑢 𝑣 𝑢𝑣
+3. Yêucầuchứcnăng
+F1. Tảicấutrúctừngânhàngdữliệuproteincôngkhaitheomãđịnhdanhhoặctệpngườidùng;đọctọa
+độ,chọnchuỗi;đọcgiátrịRSAtừtệpđầuracủacôngcụtínhdiệntíchtiếpcậndungmôi,hoặctính
+xấpxỉ.
+F2. Dựngđồthịbềmặtvớingưỡng𝜃 vàngưỡngkhoảngcáchđiềuchỉnhđược;thốngkêsốđỉnh,số
+acc
+cạnh,sốthànhphầnliênthông.
+F3. Nhậpđiểmdựđoánchotừnggốc(tệpCSV);sinhthưviệnvùngứngviênbằngbaphươngpháp;loại
+trùng.
+F4. Hiển thị 3D: tô màu bề mặt theo điểm, tô từng vùng ứng viên; ma trận chồng lấn Jaccard giữa các
+vùng.
+F5. XuấtthưviệnvùngởđịnhdạngdùngtrựctiếpchoĐềtài39.
+69
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Liệt kê mọi tập đỉnh liên thông chứa 𝑟 có kích thước không quá 𝐿 bằng quay lui mở rộng biên
+max
+(mỗitậpđượcsinhđúngmộtlần);chứngminhtínhđầyđủvàkhônglặp;cắttỉatheođườngkính.
+T2. Thuậttoánmởrộngthamlamtừgốctheođiểmưutiên;chứngminhmọivùngsinhrathỏabốntiêu
+chíhìnhhọc.
+T3. TrìnhbàylạivàchứngminhMệnhđề5.5củathuyếtminh(tươngđươnggiữamôhìnhdòngvàtính
+liênthông);càiđặtmôhìnhbằngbộgiảiquyhoạchnguyênvàđốichiếunghiệmvớiliệtkêvétcạn.
+T4. Phântíchđộphứctạpcủaphépdựngđồthị(dùnglướikhônggianđểtránh𝒪(𝑛2))vàsốvùngliên
+thôngcóthểsinhratheobậccựcđạivà𝐿 .
+max
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Ítnhấtnămcấutrúckhángnguyêncôngkhai, ghirõmãđịnhdanh, nguồn, giấyphépvàngàytruy
+cậptheohướngdẫntríchdẫncủangânhàngdữliệu.
+N2. Trênđồthịnhỏ,vùngtốiưucủamôhìnhdòngcócùnggiátrịmụctiêuvớiliệtkêvétcạn;mọivùng
+trongthưviệnđượckiểmtratựđộngbốntiêuchí.
+N3. Báocáophânbốkíchthước,đườngkínhvàđộchồnglấncủathưviệntheoNhậnxét5.4và5.7của
+thuyếtminh.
+6. Hướngmởrộng
+▷ DùngkhoảngcáchtrắcđịatrênbềmặtthaychokhoảngcáchEuclid;sosánhthưviệnthuđược.
+▷ Sinhnhiềuvùngtốtchomỗigốcbằngràngbuộcloạitrừnghiệmđãsinh;phântíchđánhđổigiữađộ
+đadạngvàquymôthưviện.
+ĐỀTÀI39
+EpiPortfolio–tốiưudanhmụckiểmchứngepitope
+Nộidunggiáotrình: 1.5Tậphợp;3.8Tốiưutổhợp,nhánhcận;EpitopeCh.6(môhìnhMILP,tínhdưới
+môđun,môhìnhbềnvững)vàCh.7(vídụcókiểmchứng)
+Dạngsảnphẩm: Ứngdụngwebhỗtrợlậpkếhoạchthínghiệm
+Côngnghệgợiý: Python;FastAPI;React;bộgiảiHiGHShoặcCBC(quaPuLP/OR-Tools)chomô
+hìnhMILP
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Nguồnlựckiểmchứngthựcnghiệmchỉchophépkhảosátmộtsốítvùngtrongmỗiđợt. Bàitoánlàchọn
+danhmụcvùngtừthưviệnsaochobaophủtốtcácvịtrícóđiểmcao, tránhcácvùngquágiốngnhauvà
+giữđượcchấtlượngkhiđiểmdựđoánthayđổitheokịchbản. Đềtàihiệnthựctầngbacủakhungtốiưu
+thành một ứng dụng có thể tái lập toàn bộ ví dụ ở Chương 7 của thuyết minh và áp dụng cho dữ liệu do
+ngườidùngcungcấp.
+2. Môhìnhtoánhọc
+(𝑠)
+Thưviện𝒫 = {𝑃 ,…,𝑃 },matrậnphủ𝑎 ,trọngsố𝑤 ≥ 0theokịchbản𝑠 ∈ 𝒮,chiphí𝑐 ,ngânsách
+1 𝑚 𝑖𝑗 𝑖 𝑗
+𝐵, sốvùngtốiđa𝐾, độchồnglấnJaccard𝑜 vàhệsốphạt𝜆. Biến𝑥 ,𝑧 ∈ {0,1}, 𝑡 ∈ [0,1], 𝜂 ∈ ℝ.
+𝑗𝑘 𝑗 𝑖 𝑗𝑘
+70
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Môhìnhbềnvững:
+(𝑠)
+max 𝜂 với 𝜂 ≤ ∑𝑤 𝑧 −𝜆∑𝑜 𝑡 (𝑠 ∈ 𝒮), 𝑧 ≤ ∑𝑎 𝑥 , 𝑧 ≥ 𝑥 (𝑖 ∈ 𝑃 ),
+𝑖 𝑖 𝑗𝑘 𝑗𝑘 𝑖 𝑖𝑗 𝑗 𝑖 𝑗 𝑗
+𝑖 𝑗<𝑘 𝑗
+𝑡 ≥ 𝑥 +𝑥 −1, 𝑡 ≤ 𝑥 , 𝑡 ≤ 𝑥 , ∑𝑐 𝑥 ≤ 𝐵, ∑𝑥 ≤ 𝐾, 𝑥 ≤ 𝑒 .
+𝑗𝑘 𝑗 𝑘 𝑗𝑘 𝑗 𝑗𝑘 𝑘 𝑗 𝑗 𝑗 𝑗 𝑗
+𝑗 𝑗
+Vớimộtkịchbảnvà𝜆 = 0,hàm𝐹(𝑆) = ∑ 𝑤 𝟙[𝑖 ∈ ⋃ 𝑃 ]đơnđiệu,dướimôđunvà𝐹(∅) = 0.
+𝑖 𝑖 𝑗∈𝑆 𝑗
+3. Yêucầuchứcnăng
+F1. Nhậpthưviệnvùng(từĐềtài38hoặctệp),trọngsốtheokịchbản,chiphí,ngânsách,𝐾,𝜆.
+F2. Baphươngphápgiải: liệtkêtoànbộdanhmụckhảthi(khi𝑚nhỏ), thamlamtheomứctăngbiên,
+MILPbằngbộgiải;báocáonghiệmdanhđịnhvànghiệmbềnvững.
+F3. BáocáochấtlượngnghiệmtheoQuyước6.19củathuyếtminh: giátrị,tínhkhảthi,𝐿𝐵,𝑈𝐵,gap,
+thờigian,phiênbảnbộgiải,dungsai,điềukiệndừng.
+F4. Phântíchđộnhạytheo𝜆,𝐵,𝐾;bảngcácdanhmụctốtnhấtvàvùngổnđịnhquacáckịchbản.
+F5. Trựcquan: biểuđồmứctăngbiêngiảmdần;biểuđồgiátrịtheotừngkịchbảncủamỗidanhmục.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứngminhtínhđúngcủatuyếntínhhóaphéphợp(Mệnhđề6.3)vàtuyếntínhhóaFortetchotích
+haibiếnnhịphân(Mệnhđề6.5)củathuyếtminh.
+T2. Chứng minh bài toán là NP-khó bằng quy dẫn từ bao phủ cực đại có trọng số (Mệnh đề 6.12) và
+chứngminhtínhđơnđiệu,dướimôđuncủahàmbaophủ(Mệnhđề6.15).
+T3. TrìnhbàyđịnhlýNemhauser–Wolsey–Fisher(thamlamđạtítnhất1−(1−1/𝐾)𝐾 ≥ 1−1/𝑒lần
+tốiưudướiràngbuộcsốlượng)vàchỉrabằngphảnvídụrằngbảođảmnàykhôngcònđúngkhicó
+ràngbuộcngânsáchkhôngđồngđềuhoặcmụctiêumax–min.
+T4. Càiđặtphươngphápsinhdầnràngbuộckịchbản(mục6.11.1)vàchứngminhđiềukiệndừngcho
+nghiệmtốiưucủamôhìnhđầyđủ.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Ca kiểm chứng bắt buộc: tái lập ví dụ Chương 7 của thuyết minh (10 vị trí, 5 vùng, 3 kịch bản,
+ngânsách7,tốiđa2vùng). Ứngdụngphảichonghiệmdanhđịnh{𝐴,𝐷}vớigiátrị5,40;nghiệm
+bềnvững{𝐴,𝐶}vớigiátrịbấtlợinhất4,80;thamlamđạt4,40;liệtkêvàMILPchocùngnghiệm
+tốiưu.
+N2. Trên200bộdữliệungẫunhiênvới𝑚 ≤ 18,nghiệmMILPtrùngvớiliệtkêvétcạn; báocáotỷsố
+thamlam/tốiưu.
+N3. Báo cáo phân biệt rõ kết quả trên dữ liệu minh họa với nhận định về hiệu quả thực nghiệm, đúng
+tinhthầnmục8.6củathuyếtminh.
+6. Hướngmởrộng
+(𝑠)
+▷ Kịchbảnhìnhhọcvớiquanhệphủ𝑎 thayđổitheokịchbản(Bảng6.2củathuyếtminh).
+𝑖𝑗
+▷ Thínghiệmloạibỏthànhphầncủabộtốiưu(bỏphạtchồnglấn,bỏkịchbản)theomục8.3củathuyết
+minh.
+71
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI40
+CoverCity–tốiưuvịtrítrạmdịchvụđôthịtheobaophủbềnvững
+Nộidunggiáotrình: 3.8 Tối ưu tổ hợp; 4.5 Đường đi ngắn nhất; 1.5 Tập hợp; Epitope Ch.6 (bao phủ
+cựcđại,dướimôđun,max–min)
+Dạngsảnphẩm: Ứngdụngwebcóbảnđồchoquyhoạchđôthị
+Côngnghệgợiý: Python;FastAPI;React+Leaflet;dữliệuOpenStreetMapvàdữliệudânsốmở
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+KhungtoánhọccủaĐềtài39ápdụngtrựctiếpchoquyhoạchđôthị: chọnvịtríđặttrạmsạcxeđiện,máy
+khửrungtimcôngcộng,điểmthugomráctáichếhaytrạmytếlưuđộngsaochophụcvụđượcnhiềudân
+cưnhấttrongphạmvithờigianđilạichotrước,vớingânsáchhạnchếvànhucầukhôngchắcchắn(ngày
+thường,cuốituần, giờcaođiểm). Đềtàichuyểngiaocácmôhìnhbaophủ, phạtchồnglấnvàtốiưubền
+vữngsangmiềnứngdụngmới,quađókiểmtratínhtổngquátcủakhunglýthuyết.
+2. Môhìnhtoánhọc
+(𝑠)
+Tậpđiểmnhucầu𝐼 (ôlướidâncư)vớinhucầu𝑤 theokịchbản𝑠;tậpvịtríứngviên𝐽 vớichiphí𝑐 .
+𝑖 𝑗
+Vùng phục vụ của trạm 𝑗 là 𝑃 = {𝑖 ∈ 𝐼 ∶ 𝑑(𝑖,𝑗) ≤ 𝑅}, trong đó 𝑑 là thời gian đi ngắn nhất trên mạng
+𝑗
+đường. Bàitoánbaophủcựcđại(Church–ReVelle)cóngânsáchvàmụctiêubềnvững:
+max min ∑𝑤 (𝑠) 𝟙[𝑖 ∈ ⋃𝑃 ] với ∑𝑐 ≤ 𝐵,
+𝑖 𝑗 𝑗
+𝑆⊆𝐽 𝑠∈𝒮
+𝑖∈𝐼 𝑗∈𝑆 𝑗∈𝑆
+cùngcácbiếnthể: phủkép(mỗiđiểmcầnítnhấthaitrạmtrongbánkính)vàphạtchồnglấngiữacácvùng
+phụcvụ.
+3. Yêucầuchứcnăng
+F1. Chọnkhuvựctrênbảnđồ; nạpmạngđường, dữliệudânsốdạnglướivàdanhsáchvịtríứngviên
+(bãiđỗxe,trạmxăng,trườnghọc,…).
+F2. TínhvùngphụcvụcủatừngvịtríbằngDijkstrađanguồncógiớihạnbánkính;hiểnthịvùngđẳng
+thời.
+F3. Tối ưu bằng tham lam, MILP và liệt kê (khi nhỏ); hiển thị trạm được chọn, phần dân số được phủ,
+bảnđồđiểmchưađượcphụcvụ.
+F4. Kịchbảnnhucầu: sosánhnghiệmdanhđịnhvànghiệmbềnvững;báocáogiátrịcủatừngnghiệm
+trêntừngkịchbản.
+F5. Phântíchngânsách: đườngcongphầndânsốđượcphủtheosốtrạm;xuấtbáocáochocơquanquy
+hoạch.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. Chứng minh bài toán là NP-khó (quy dẫn từ bao phủ tập hợp) và hàm bao phủ là dưới môđun; áp
+dụngbảođảm1−1/𝑒chothamlamtrongtrườnghợpràngbuộcsốlượng.
+T2. Vớiràngbuộcngânsách,càiđặtthamlamtheotỷsốlợiích/chiphíkếthợpsosánhvớiphầntửđơn
+tốtnhất;trìnhbàybảođảmxấpxỉhằngsốđãbiếtvàkiểmchứngthựcnghiệm.
+T3. CàiđặtmôhìnhMILP(dùnglạicấutrúccủaĐềtài39);báocáo𝐿𝐵,𝑈𝐵,gaptheoyêucầuM4.
+T4. Phân tích độ phức tạp của bước tính vùng phục vụ: |𝐽| lần Dijkstra có giới hạn, và cách giảm chi
+phíbằngDijkstrangượctừđiểmnhucầu.
+72
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+5. Dữliệuvàtiêuchínghiệmthu
+N1. CanghiêncứutạimộtquậncủaHàNộihoặcTP.HồChíMinhvớidữliệumở(ghirõnguồn, giấy
+phép);tốithiểu200vịtríứngviênvà2000ônhucầu.
+N2. MILP và liệt kê cho cùng nghiệm trên các ca nhỏ; tham lam được so với tối ưu trên toàn bộ ca có
+chứngnhận.
+N3. Báocáonêurõgiớihạncủadữliệudânsốvàmôhìnhthờigianđilại;khôngsuydiễnngoàiphạm
+vikịchbảnđãđưavàomôhình.
+6. Hướngmởrộng
+▷ Môhình𝑝-mediancựctiểutổngkhoảngcáchphụcvụ;sosánhvớimôhìnhbaophủ.
+▷ Kịchbảnsựcố: mộtsốtrạmngừnghoạtđộng;tốiưutheotiêuchíbềnvữngvớimấtmáttrạm.
+73
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Phụ lục
+A.Cấutrúcbáocáobàitậplớn
+Chương1. Mởđầu. Bàitoánthựctiễn,ngườidùngmụctiêu,phạmvivàgiớihạncủasảnphẩm,đóng
+gópcủanhóm.
+Chương2. Cơ sở toán học. Định nghĩa, định lý dùng trong đề tài, có dẫn chiếu tới mục tương ứng
+củagiáotrìnhvàtàiliệugốc.
+Chương3. Môhìnhhóa. PhátbiểuhìnhthứctheoyêucầuM1;bảngánhxạđốitượngthựctiễn–đối
+tượngtoánhọc;vídụnhỏtínhtay.
+Chương4. Thuật toán. Mã giả, chứng minh tính đúng (M2), phân tích độ phức tạp (M3), kết quả
+cậndướihoặcđộkhó(M7); sosánhcácphươngánthuậttoán; môtảphầnhìnhthứchóa
+Lean4(M6): địnhlýđãhìnhthứchóa,cấutrúcchứngminh,cáckhókhăngặpphải.
+Chương5. Thiếtkếvàcàiđặtphầnmềm. Kiếntrúc,sơđồthànhphần,môhìnhdữliệu,API,giao
+diện;cácquyếtđịnhkỹthuậtvàlýdo.
+Chương6. Kiểmthửvàthựcnghiệm. Chiếnlượckiểmthử; thiếtkếthựcnghiệm(câuhỏi, dữliệu,
+chỉsố, cấuhìnhmáy); bảngvàbiểuđồkếtquả; báocáochấtlượngnghiệmtheoM4; đối
+sánhvớicàiđặtthamchiếuvàkếtquảtốiưuhiệunăng(R8).
+Chương7. Thảoluận. DiễngiảikếtquảtheobaloạiởM5;hạnchế;rủirokhiápdụngthựctế.
+Chương8. Kếtluậnvàhướngpháttriển.
+Phầncuốigồm: tàiliệuthamkhảo(APAhoặcIEEE,thốngnhấttrongtoànbáocáo); phụlụchướngdẫn
+sửdụng;bảngphâncông;khaibáosửdụngcôngcụtrítuệnhântạo.
+B.Phiếuđăngkýđềtài
+Lớp: ....................................... Tênnhóm: .......................................
+Đềtàisố: …… Tênđềtài: ......................................................................
+TT Họvàtên MãSV Vaitròdựkiến
+1 Trưởngnhóm
+2
+3
+4
+Côngnghệdựkiến: ..............................................................................
+Nguồndữliệudựkiến: ..........................................................................
+Hướngmởrộngdựkiến: ........................................................................
+HàNội,ngày…tháng…năm20…
+Trưởngnhóm(kývàghirõhọtên)
+74
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+C.Tàiliệuthamkhảo
+Tàiliệucơsởcủabộđề
+[1] Phạm Văn Khánh. Giáo trình Toán rời rạc (Discrete Mathematics). Khoa Khoa học và Kỹ thuật máy tính,
+TrườngĐạihọcViệtNhật,ĐạihọcQuốcgiaHàNội.
+[2] PhạmVănKhánh(2026). Bàitoántốiưutrongnghiêncứuepitope: từcơsởsinhhọcphântửđếnmôhình
+quyhoạchnguyênvàdanhmụckiểmchứng. Bảnthuyếtminhchuyênđề. ViệnCôngnghệthôngtin,ViệnHàn
+lâmKhoahọcvàCôngnghệViệtNam.
+Sáchthamkhảo
+[3] Rosen,K.H.(2019). DiscreteMathematicsandItsApplications(8thed.). McGraw-Hill.
+[4] Epp,S.S.(2019). DiscreteMathematicswithApplications(5thed.). CengageLearning.
+[5] Lehman,E.,Leighton,F.T.,&Meyer,A.R.(2017). MathematicsforComputerScience. MITOpenCourse-
+Ware.
+[6] Cormen,T.H.,Leiserson,C.E.,Rivest,R.L.,&Stein,C.(2022). IntroductiontoAlgorithms(4thed.). MIT
+Press.
+[7] Kleinberg,J.,&Tardos,É.(2006). AlgorithmDesign. Pearson.
+[8] Biere,A.,Heule,M.,vanMaaren,H.,&Walsh,T.(Eds.) (2021). HandbookofSatisfiability(2nded.). IOS
+Press.
+[9] Nemhauser,G.L.,&Wolsey,L.A.(1988). IntegerandCombinatorialOptimization. Wiley-Interscience.
+[10] de Moura, L., & Ullrich, S. (2021). The Lean 4 theorem prover and programming language. In CADE-28,
+LNCS12699,625–635.
+Bàibáokinhđiểnđượcdẫntrongcácđềtài
+[11] Davis,M.,Logemann,G.,&Loveland,D.(1962). Amachineprogramfortheorem-proving. Communications
+oftheACM,5(7),394–397. (Đềtài01–03,29)
+[12] Tseitin,G.S.(1983). Onthecomplexityofderivationinpropositionalcalculus. InAutomationofReasoning
+2,466–483. Springer(bảngốc1968). (01,37)
+[13] Sinz, C. (2005). Towards an optimal CNF encoding of Boolean cardinality constraints. In CP 2005, LNCS
+3709,827–831. (03)
+[14] Broder,A.Z.(1997). Ontheresemblanceandcontainmentofdocuments. InCompressionandComplexityof
+Sequences,21–29. IEEE. (06)
+[15] Bloom,B.H.(1970). Space/timetrade-offsinhashcodingwithallowableerrors. CommunicationsoftheACM,
+13(7),422–426. (06)
+[16] Rivest, R. L., Shamir, A., & Adleman, L. (1978). A method for obtaining digital signatures and public-key
+cryptosystems. CommunicationsoftheACM,21(2),120–126. (07)
+[17] Rabin,M.O.(1980). Probabilisticalgorithmfortestingprimality. JournalofNumberTheory,12(1),128–138.
+(07)
+[18] Shamir,A.(1979). Howtoshareasecret. CommunicationsoftheACM,22(11),612–613. (08)
+[19] Hamming, R. W. (1950). Error detecting and error correcting codes. Bell System Technical Journal, 29(2),
+147–160. (09)
+[20] Ullman, J. D. (1975). NP-complete scheduling problems. Journal of Computer and System Sciences, 10(3),
+384–393. (05)
+[21] Coffman, E.G., &Graham, R.L.(1972). Optimalschedulingfortwo-processorsystems. ActaInformatica,
+1(3),200–213. (05)
+[22] Clarke,G.,&Wright,J.W.(1964). Schedulingofvehiclesfromacentraldepottoanumberofdeliverypoints.
+OperationsResearch,12(4),568–581. (13)
+[23] Cohen,D.M.,Dalal,S.R.,Fredman,M.L.,&Patton,G.C.(1997). TheAETGsystem: anapproachtotesting
+basedoncombinatorialdesign. IEEETransactionsonSoftwareEngineering,23(7),437–444. (16)
+[24] Dijkstra,E.W.(1959). Anoteontwoproblemsinconnexionwithgraphs. NumerischeMathematik,1,269–
+271. (18,24,
+40)
+75
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+[25] Hart,P.E.,Nilsson,N.J.,&Raphael,B.(1968). Aformalbasisfortheheuristicdeterminationofminimum
+costpaths. IEEETransactionsonSystemsScienceandCybernetics,4(2),100–107. (18)
+[26] Watts,D.J.,&Strogatz,S.H.(1998). Collectivedynamicsof‘small-world’networks. Nature,393,440–442.
+(19)
+[27] Barabási,A.-L.,&Albert,R.(1999). Emergenceofscalinginrandomnetworks. Science,286,509–512. (19)
+[28] Pastor-Satorras, R., & Vespignani, A. (2001). Epidemic spreading in scale-free networks. Physical Review
+Letters,86(14),3200–3203. (19)
+[29] Brélaz,D.(1979). Newmethodstocolortheverticesofagraph. CommunicationsoftheACM,22(4),251–256.
+(12,20,25)
+[30] Brandes,U.(2001). Afasteralgorithmforbetweennesscentrality. JournalofMathematicalSociology,25(2),
+163–177. (19,21)
+[31] Brin,S.,&Page,L.(1998). Theanatomyofalarge-scalehypertextualwebsearchengine. ComputerNetworks
+andISDNSystems,30,107–117. (21)
+[32] Blondel,V.D.,Guillaume,J.-L.,Lambiotte,R.,&Lefebvre,E.(2008). Fastunfoldingofcommunitiesinlarge
+networks. JournalofStatisticalMechanics,P10008. (21)
+[33] Tarjan,R.E.(1972). Depth-firstsearchandlineargraphalgorithms. SIAMJournalonComputing,1(2),146–
+160. (19,21,22,28,
+29)
+[34] Ford,L.R.,&Fulkerson,D.R.(1956). Maximalflowthroughanetwork. CanadianJournalofMathematics,
+8,399–404. (20,22,27)
+[35] Ford,L.R.,&Fulkerson,D.R.(1958). Constructingmaximaldynamicflowsfromstaticflows. Operations
+Research,6(3),419–433. (27)
+[36] Edmonds, J., & Karp, R. M. (1972). Theoretical improvements in algorithmic efficiency for network flow
+problems. JournaloftheACM,19(2),248–264. (20,27)
+[37] Gale,D.,&Shapley,L.S.(1962). Collegeadmissionsandthestabilityofmarriage. AmericanMathematical
+Monthly,69(1),9–15. (23)
+[38] Hopcroft,J.E.,&Karp,R.M.(1973). An𝑛5/2 algorithmformaximummatchingsinbipartitegraphs. SIAM
+JournalonComputing,2(4),225–231. (20,23)
+[39] Kuhn,H.W.(1955). TheHungarianmethodfortheassignmentproblem. NavalResearchLogisticsQuarterly,
+2,83–97. (23)
+[40] Edmonds, J., & Johnson, E. L. (1973). Matching, Euler tours and the Chinese postman. Mathematical Pro-
+gramming,5,88–124. (24)
+[41] Griggs,J.R.,&Yeh,R.K.(1992). Labellinggraphswithaconditionatdistance2. SIAMJournalonDiscrete
+Mathematics,5(4),586–595. (25)
+[42] Kelley,J.E.,&Walker,M.R.(1959). Critical-pathplanningandscheduling. InProceedingsoftheEastern
+JointComputerConference,160–173. (26)
+[43] Coffman,E.G.,Elphick,M.,&Shoshani,A.(1971). Systemdeadlocks. ACMComputingSurveys,3(2),67–78.
+(28)
+[44] Mancinelli,F.,Boender,J.,DiCosmo,R.,Vouillon,J.,Durak,B.,Leroy,X.,&Treinen,R.(2006). Managing
+the complexity of large free and open source package-based software distributions. In ASE 2006, 199–208.
+IEEE. (29)
+[45] Huffman, D. A. (1952). A method for the construction of minimum-redundancy codes. Proceedings of the
+IRE,40(9),1098–1101. (30)
+[46] Ziv,J.,&Lempel,A.(1977). Auniversalalgorithmforsequentialdatacompression. IEEETransactionson
+InformationTheory,23(3),337–343. (30)
+[47] Kruskal, J.B.(1956). Ontheshortestspanningsubtreeofagraphandthetravelingsalesmanproblem. Pro-
+ceedingsoftheAMS,7(1),48–50. (31)
+[48] Prim, R.C.(1957). Shortestconnectionnetworksandsomegeneralizations. BellSystemTechnicalJournal,
+36(6),1389–1401. (31)
+[49] Quinlan,J.R.(1986). Inductionofdecisiontrees. MachineLearning,1,81–106. (32)
+[50] Levenshtein,V.I.(1966). Binarycodescapableofcorrectingdeletions,insertions,andreversals. SovietPhysics
+76
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+Doklady,10(8),707–710. (34)
+[51] Burkhard,W.A.,&Keller,R.M.(1973). Someapproachestobest-matchfilesearching. Communicationsof
+theACM,16(4),230–236. (34)
+[52] McCluskey, E. J. (1956). Minimization of Boolean functions. Bell System Technical Journal, 35(6), 1417–
+1444. (35)
+[53] Bryant, R. E. (1986). Graph-based algorithms for Boolean function manipulation. IEEE Transactions on
+Computers,C-35(8),677–691. (37)
+[54] Bryant,R.E.(1991). OnthecomplexityofVLSIimplementationsandgraphrepresentationsofBooleanfunc-
+tionswithapplicationtointegermultiplication. IEEETransactionsonComputers,40(2),205–213. (37)
+[55] Zeng,Y.,Wei,Z.,Yuan,Q.,Chen,S.,Yu,W.,Lu,Y.,Gao,J.,&Yang,Y.(2023). IdentifyingB-cellepitopes
+usingAlphaFold2predictedstructuresandpretrainedlanguagemodel. Bioinformatics,39(4),btad187. (38,
+39)
+[56] Fortet, R. (1960). Applications de l’algèbre de Boole en recherche opérationnelle. Revue Française de
+RechercheOpérationnelle,4,17–26. (39)
+[57] Nemhauser, G. L., Wolsey, L. A., & Fisher, M. L. (1978). An analysis of approximations for maximizing
+submodularsetfunctions—I.MathematicalProgramming,14,265–294. (39,40)
+[58] Krause, A., McMahan, H. B., Guestrin, C., & Gupta, A. (2008). Robust submodular observation selection.
+JournalofMachineLearningResearch,9,2761–2801. (39,40)
+[59] Church,R.,&ReVelle,C.(1974). Themaximalcoveringlocationproblem. PapersoftheRegionalScience
+Association,32,101–118. (40)
+[60] Khuller,S.,Moss,A.,&Naor,J.(1999). Thebudgetedmaximumcoverageproblem. InformationProcessing
+Letters,70(1),39–45. (40)
+Ghichú. Danhmụctrêngồmcáctàiliệunềntảng. Cácyêucầunângcaotrongtừngđềtàidẫntêntrựctiếpcáccông
+trìnhgốc(tácgiả,năm)vàcácbộdữliệuchuẩn. Nhómcótráchnhiệmtracứubảngốc,kiểmtraphátbiểuđịnhlý
+trướckhisửdụngvàtríchdẫnđầyđủtheomộtchuẩnthốngnhất(APAhoặcIEEE)trongbáocáo.
+77

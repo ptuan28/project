@@ -1,0 +1,28 @@
+{
+  "hospital_residents_10k_1k": {
+    "students": 10000,
+    "positions": 1000,
+    "total_quota": 10000,
+    "matched_count": 414,
+    "proposals": 148195,
+    "data_gen_ms": 86905.41,
+    "runtime_sec": 0.0412,
+    "verify_sec": 0.0404,
+    "blocking_pairs": 0,
+    "target_under_1s": true
+  },
+  "hungarian": {
+    "random_200_max_diff_vs_scipy": 0.0,
+    "random_200_total_sec": 0.0093,
+    "python_hungarian_500x500_sec": 0.2587,
+    "scipy_lsa_2000x2000_sec": 0.144,
+    "python_500_checksum": 15777.0,
+    "scipy_2000_checksum": 15795.0
+  },
+  "irving_roommates": {
+    "oracle_trials": 90,
+    "oracle_agreements": 90,
+    "n_200_runtime_sec": 0.0273,
+    "n_200_stable_exists": true
+  }
+}

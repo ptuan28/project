@@ -1,0 +1,228 @@
+=== PAGE 46 ===
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+(𝑛 − 1)/∑ 𝑑(𝑣,𝑢); độ trung gian 𝐶 (𝑣) = ∑ 𝜎 (𝑣)/𝜎 ; PageRank là phân phối dừng r =
+𝑢 𝐵 𝑠≠𝑣≠𝑡 𝑠𝑡 𝑠𝑡
+𝛼𝑃⊤r+(1−𝛼)1/𝑛củabướcđingẫunhiêncódịchchuyển. Độđomô-đuncủaphânhoạch𝒞:
+1 𝑘 𝑘
+𝑄 = ∑(𝐴 − 𝑢 𝑣)[𝑐(𝑢) = 𝑐(𝑣)].
+2𝑚 𝑢𝑣 2𝑚
+𝑢,𝑣
+Dựđoánliênkếtgánđiểmchocặpđỉnhchưakề,vídụchỉsốAdamic–Adar
+1
+𝐴𝐴(𝑢,𝑣) = ∑ .
+log|𝑁(𝑤)|
+𝑤∈𝑁(𝑢)∩𝑁(𝑣)
+3. Yêucầuchứcnăng
+F1. NhậpmạngtừCSV,GraphMLhoặcthuthậptừnguồndữliệumở(vídụdữliệuđồngtácgiảtừcơ
+sởdữliệuthưmụcmở).
+F2. Tínhvàxếphạngcácchỉsốtrungtâm;hiểnthịphânbố;sosánhthứhạnggiữacácchỉsố.
+F3. Pháthiệnthànhphầnliênthông(liênthôngmạnhvớiđồthịcóhướng),cầu,đỉnhcắt.
+F4. Pháthiệncộngđồngvàtômàutheocộngđồng;hiểnthị𝑄.
+F5. Tìmđườngliênhệngắnnhấtgiữahaingười;đếmsốđườngđiđộdài𝑘bằnglũythừamatrậnkề.
+F6. Dự đoán liên kết bằng láng giềng chung, Jaccard, Adamic–Adar; đánh giá trên tách tập cạnh theo
+thờigian.
+F7. Mạngtheothờigian: pháthiệncộngđồngtrêntừnglátthờigian,ghépcộngđồnggiữacácláttheo
+chỉsốJaccard;hiểnthịsựhìnhthành,táchvànhậpcộngđồng.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtthuậttoánBrandeschođộtrunggian;chứngminhcôngthứctíchlũyphụthuộc. Vớimạng
+lớn,ướclượngbằnglấymẫuđỉnhnguồn: chứngminhướclượngkhôngchệch;dùngbấtđẳngthức
+Hoeffdingvàchặnhợpđểchọnsốmẫubảođảmsaisốtuyệtđối𝜀trênđộtrunggianchuẩnhóacủa
+mọiđỉnhvớixácsuấtítnhất1−𝛿.
+T2. Cài đặt PageRank bằng phép lặp lũy thừa; chứng minh với 0 < 𝛼 < 1 phép lặp hội tụ (ánh xạ co
+theochuẩnℓ vớihệsố𝛼;ứngviênM6)vàđánhgiásốbướcđểsaisốnhỏhơn𝜀. Càiđặtthuậttoán
+1
+đẩy(push)củaAndersen,ChungvàLang(2006)choPageRankcánhânhóaxấpxỉ;chứngminhbất
+biếncủaphépđẩyvàtổngkhốilượngcôngviệc𝒪(1/(𝜀(1−𝛼))),khôngphụthuộckíchthướcđồ
+thị.
+T3. Cài đặt Louvain và Leiden (Traag, Waltman và van Eck, 2019); chứng minh biến thiên Δ𝑄 khi
+chuyển một đỉnh sang cộng đồng láng giềng tính được trong thời gian tỷ lệ với bậc; minh họa
+LouvaincóthểsinhcộngđồngkhôngliênthôngvàLeidenkhắcphụcđiềuđó.
+T4. Trìnhbàychứngminhbàitoáncựcđạimô-đunlàNP-khó(Brandesvàcộngsự,2008);kiểmchứng
+giớihạnphângiải(FortunatovàBarthélemy,2007)bằngtínhtoántrênvòngcácclique.
+T5. CàiđặtTarjanchothànhphầnliênthôngmạnhvàcầu;chứngminhsốđườngđiđộdài𝑘từ𝑢đến𝑣
+bằngphầntử(𝐴𝑘) (mục4.3.5).
+𝑢𝑣
+T6. Chứng minh các chỉ số láng giềng chung cho mọi cặp ở khoảng cách 2 tính được trong
+𝒪(∑ deg(𝑤)2);đánhgiádựđoánliênkếtbằngAUCvàprecision@𝑘.
+𝑤
+5. Dữliệuvàtiêuchínghiệmthu
+N1. KếtquảchỉsốtrùngvớiNetworkXtrêncácmạngchuẩn(Zacharykarateclub,cácmạngnhỏtrong
+SNAP).
+45
+=== PAGE 47 ===
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+N2. MạngSNAPcócộngđồngchuẩn(com‐DBLP,com‐Amazon,khoảng106 cạnh): thờigiantừngchỉsố,
+𝑄vàNMIsovớicộngđồngchuẩn;sosánh𝑄vàthờigianvớiigraphvàthưviệnleidenalg.
+N3. Độtrunggianxấpxỉtrênmạng106 cạnh: saisốthựcđosovớigiátrịchínhxác(tínhtrênmạngcon
+hoặcbằngigraph)nằmtrongcậnlýthuyết.
+N4. Canghiêncứu: mạngđồngtácgiảcủamộtlĩnhvựchoặcmộttrườngđạihọcViệtNam(dữliệuthư
+mụcmởnhưOpenAlex);diễngiảikếtquả,dựđoánliênkếtvớiAUCtrêntáchtheonăm.
+6. Hướngmởrộng
+▷ Suyluậnmôhìnhkhốingẫunhiên(stochasticblockmodel)vàphươngphápphổdùngmatrậnkhông
+quaylui(Krzakalavàcộngsự,2013);sosánhvớicựcđạimô-đungầnngưỡngpháthiện.
+▷ Học biểu diễn đỉnh (node2vec, Grover và Leskovec, 2016) cho dự đoán liên kết; so sánh với các chỉ
+sốheuristicởT6.
+ĐỀTÀI22
+NetGuard–đánhgiáđộvữngchắccủahạtầngmạng
+Nộidunggiáotrình: 4.3.3Đỉnhcắt,cầuvàtínhvữngchắccủamạng;4.7.2Luồngcựcđại–látcắtcực
+tiểu
+Dạngsảnphẩm: Ứngdụngwebchokỹsưvậnhànhmạng
+Côngnghệgợiý: Python;FastAPI;React+thưviệnvẽđồthị/bảnđồ
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mạng máy tính, lưới điện, mạng cấp nước cần tiếp tục hoạt động khi một vài thiết bị hoặc đường truyền
+hỏng. Đềtàixâydựngcôngcụđánhgiáđịnhlượngđộvữngchắccủamộthạtầngmạng: pháthiệnđiểm
+hỏngđơnlẻ, tínhsốđườngtruyềnđộclậpgiữahaiđiểm, môphỏngsựcốvàđềxuấtbổsungliênkếtđể
+tăngđộtincậy.
+2. Môhìnhtoánhọc
+Đồthị𝐺 = (𝑉,𝐸). Liênthôngđỉnh𝜅(𝐺)vàliênthôngcạnh𝜆(𝐺)làsốđỉnh,sốcạnhítnhấtcầnxóađể
+đồthịmấtliênthông;cóbấtđẳngthứcWhitney𝜅(𝐺) ≤ 𝜆(𝐺) ≤ 𝛿(𝐺). TheođịnhlýMenger,sốđường
+đirờicạnhcựcđạigiữa𝑠và𝑡bằngsốcạnhítnhấttách𝑠khỏi𝑡,vàbằnggiátrịluồngcựcđạikhimỗicạnh
+cósứcchứa1. Vớixácsuấthỏng𝑝 độclập,độtincậyhaiđầucuối𝑅 = Pr[𝑠và𝑡liênthông];nóthỏa
+𝑒 𝑠𝑡
+côngthứcphânrãtheomộtcạnh𝑒: 𝑅 (𝐺) = (1−𝑝 )𝑅 (𝐺/𝑒)+𝑝 𝑅 (𝐺−𝑒), trongđó𝐺/𝑒làđồ
+𝑠𝑡 𝑒 𝑠𝑡 𝑒 𝑠𝑡
+thịcocạnh𝑒và𝐺−𝑒làđồthịxóacạnh𝑒.
+3. Yêucầuchứcnăng
+F1. Nhậpcấuhìnhmạng(thiếtbị,liênkết,dunglượng)từtệphoặcvẽtrêngiaodiện.
+F2. Pháthiệnđỉnhcắt,cầu,khối2-liênthông;tômàucácđiểmhỏngđơnlẻ.
+F3. Tính𝜅(𝑠,𝑡),𝜆(𝑠,𝑡)vàhiểnthịcácđườngđirờinhau;tính𝜅(𝐺),𝜆(𝐺).
+F4. Mô phỏng: xóa thiết bị hoặc liên kết, cập nhật trạng thái liên thông; ước lượng 𝑅 bằng Monte
+𝑠𝑡
+Carlo.
+F5. Đềxuấtsốliênkếtítnhấtcầnbổsungđểmạngkhôngcòncầu.
+F6. Tính chính xác 𝑅 trên mạng cỡ nhỏ và vừa; hiển thị khoảng tin cậy của ước lượng Monte Carlo
+𝑠𝑡
+bêncạnhgiátrịchínhxác.
+46
+=== PAGE 48 ===
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+F7. Bổsungcóchiphí: từdanhsáchliênkếtứngviêncógiá,đềxuấttậpliênkếtchiphínhỏđể𝜆(𝐺) ≥ 2
+(kếthợpĐềtài31);hiểnthịmọi𝜆(𝑠,𝑡)gọntrongmộtcâyGomory–Hu.
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtTarjantìmđỉnhcắtvàcầutrong𝒪(|𝑉|+|𝐸|);chứngminhtiêuchídựatrênlow(𝑣).
+T2. ChứngminhđịnhlýMengerdạngcạnhtừđịnhlýluồngcựcđại–látcắtcựctiểu;càiđặttính𝜆(𝑠,𝑡)
+và𝜅(𝑠,𝑡)(táchđỉnhthànhhaiđỉnhnốibằngcungsứcchứa1). ChứngminhbấtđẳngthứcWhitney
+(ứngviênM6).
+T3. Chứng minh rằng nếu cây khối–cầu có ℓ ≥ 2 lá thì cần ít nhất ⌈ℓ/2⌉ cạnh bổ sung để loại hết cầu,
+vàchỉracáchđạtcậnnày(EswaranvàTarjan,1976).
+T4. Cài đặt Stoer–Wagner (1997) tính 𝜆(𝐺) có trọng số và thuật toán co cạnh ngẫu nhiên của Karger;
+chứngminhmộtlầnchạyKargertrảvềmộtlátcắtcựctiểuchotrướcvớixácsuấtítnhất1/(𝑛),suy
+2
+rađồthịcókhôngquá(𝑛)látcắtcựctiểu;xácđịnhsốlầnlặpứngvớixácsuấtthấtbại𝛿.
+2
+T5. CâyGomory–HutheothuậttoánGusfield(1990)với𝑛−1lầngọiluồngcựcđại; trìnhbàychứng
+minhrằng𝜆(𝑠,𝑡)bằngtrọngsốnhỏnhấttrênđường𝑠–𝑡trongcây.
+T6. Độtincậy: trìnhbàykếtquảtính𝑅 là#P-khó(Valiant,1979;ProvanvàBall,1983);càiđặtphân
+𝑠𝑡
+rãcạnhcóghinhớkếthợprútgọnnốitiếp–songsong;chứngminhtínhđúngcủacôngthứcphânrã
+vàcácphéprútgọn.
+T7. BổsungliênkếtcótrọngsốđểloạihếtcầulàNP-khó(EswaranvàTarjan,1976);càiđặtmộtthuật
+toán xấp xỉ tỷ số 2 đã công bố (Frederickson và JáJá, 1981; Khuller và Thurimella, 1993), tự trình
+bàychứngminhtỷsố,vàđốichứngvớinghiệmtốiưubằngquyhoạchnguyêntrênmạngnhỏ.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Toàn bộ mạng trong Internet Topology Zoo và lưới điện chuẩn IEEE 118 nút, 300 nút dạng đồ thị:
+𝜅,𝜆,cầu,đỉnhcắt,câyGomory–HutrùngvớiNetworkX.
+N2. Đồ thị lớn công khai trong SNAP (ví dụ roadNet‐PA, khoảng 1,5×106 cạnh): tìm cầu, đỉnh cắt,
+khối2-liênthôngdưới5giây;sosánhthờigianvớiNetworkXvàigraph.
+N3. Độtincậy: giátrịchínhxáckhớpvétcạntrênmạng|𝐸| ≤ 20vàtínhđượctrêncácmạngTopology
+Zoocókhôngquá60cạnh;khoảngtincậy95%củaMonteCarlochứagiátrịchínhxácvớitầnsuất
+xấpxỉ95%quanhiềulầnlặp.
+N4. Bổsungliênkết: tỷsốchiphíthựcđosovớinghiệmtốiưu(HiGHS)trênmạngnhỏkhôngvượtquá
+2.
+6. Hướngmởrộng
+▷ Độtincậytoànmạng: sơđồxấpxỉngẫunhiênthờigianđathức(FPRAS)chođộkhôngtincậytoàn
+mạng(Karger,1999),hoặctínhchínhxácbằngsơđồquyếtđịnhnhịphân(BDD).
+▷ Hỏng có tương quan theo nhóm rủi ro chung (shared risk link group): tìm lát cắt gồm ít nhóm rủi ro
+nhấtlàbàitoánNP-khó;xâydựngthuậttoánchínhxácchomạngvừavàheuristicchomạnglớn.
+47
+=== PAGE 49 ===
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+ĐỀTÀI23
+MatchHub–ghépcặpthựctậpvàphânphòngkýtúcxá
+Nộidunggiáotrình: 4.1.4Đồthịphânđôi;4.8Ghépcặptrênđồthịhaiphía
+Dạngsảnphẩm: Ứngdụngwebchonhàtrường,sinhviênvàdoanhnghiệp
+Côngnghệgợiý: Python;FastAPI;React;PostgreSQL
+Mứcđộ: ★★★☆(khó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Mỗinămnhàtrườngphânsinhviênvàovịtríthựctậptheonguyệnvọngcủacảhaiphía,phânphòngký
+túc xá, phân giảng viên hướng dẫn. Cách phân thủ công dễ gây bất công và tạo ra các cặp “cùng muốn
+đổi”(khôngổnđịnh). Đềtàixâydựngnềntảngghépcặphỗtrợnhiềutiêuchí: sốcặptốiđa,tổngmứchài
+lòngtốiđa,vàghépcặpổnđịnh.
+2. Môhìnhtoánhọc
+Đồthịhaiphía𝐺 = (𝑆 ∪𝑃,𝐸),𝑆 làsinhviên,𝑃 làvịtrí. (i)Ghépcặpcựcđạivềsốcạnh. (ii)Bàitoán
+phân công: với ma trận lợi ích 𝑢 , tìm ghép cặp hoàn hảo cực đại tổng lợi ích. (iii) Ghép cặp ổn định:
+𝑠𝑝
+mỗibêncódanhsáchưutiên;ghépcặp𝜇khôngổnđịnhnếutồntạicặp(𝑠,𝑝) ∉ 𝜇mà𝑠thích𝑝hơn𝜇(𝑠)
+và 𝑝 thích 𝑠 hơn 𝜇(𝑝). Mở rộng sang vị trí có chỉ tiêu (bài toán tuyển sinh, many-to-one). (iv) Bài toán
+bạncùngphòngổnđịnh(stableroommates): ghépcặptrênđồthịkhônghaiphía,mỗingườixếphạngmọi
+ngườikhác;nghiệmổnđịnhcóthểkhôngtồntại.
+3. Yêucầuchứcnăng
+F1. Cổngnhậpnguyệnvọngchosinhviênvàdoanhnghiệp;hạnchót;kiểmtradữliệu.
+F2. Chạybachếđộghépcặp;sosánhkếtquảtheosốcặp,tổnglợiích,sốcặpchặn(blockingpair),thứ
+hạngnguyệnvọngtrungbình.
+F3. Giảithíchchotừngsinhviênvìsaokhôngnhậnđượcnguyệnvọngcaohơn(chỉrarằngvịtríđóđã
+nhậnsinhviênđượcưutiênhơn).
+F4. Phânphòngkýtúcxávớiràngbuộcgiớitính,sứcchứa,nguyệnvọngởcùngbạn.
+F5. Ghépbạncùngphòngtheodanhsáchưutiênlẫnnhau;khikhôngtồntạinghiệmổnđịnh,chỉracấu
+trúcgâybấtổnvàđềxuấtghépcặpcóítcặpchặn.
+F6. Ràngbuộcđadạng: tỷlệtốithiểutheongànhhọctạimỗidoanhnghiệp;cảnhbáokhiràngbuộcmâu
+thuẫn với tính ổn định và tìm ghép cặp thỏa ràng buộc có ít cặp chặn nhất bằng quy hoạch nguyên
+(HiGHS).
+4. Yêucầuvềthuậttoánvàchứngminh
+T1. CàiđặtGale–Shapley(phíasinhviênđềnghị);chứngminhthuậttoándừngsaukhôngquá𝑛2lờiđề
+nghị,kếtquảổnđịnh(ứngviênM6)vàlàghépcặpổnđịnhtốtnhấtchophíađềnghị.
+T2. CàiđặtHopcroft–Karp𝒪(|𝐸|√|𝑉|);chứngminhđịnhlýBergevềđườngtăngvàđịnhlýHall.
+T3. CàiđặtthuậttoánHungary𝒪(𝑛3);chứngminhtínhtốiưuquađốingẫu(thếvị𝑢 +𝑣 ≥ 𝑐 ).
+𝑠 𝑝 𝑠𝑝
+T4. Chứng minh rằng Gale–Shapley không bị thao túng bởi phía đề nghị (khai báo thật là chiến lược
+trội);minhhọaphíacònlạicóthểthaotúng.
+T5. Chứngminhđịnhlý“bệnhviệnnôngthôn”(Roth,1986)chobàitoáncóchỉtiêu: mọighépcặpổn
+địnhcócùngtậpsinhviênđượcghépvàcùngsốsinhviêntạimỗivịtrí;vịtríchưađủchỉtiêunhận
+cùngmộttậpsinhviêntrongmọighépcặpổnđịnh.
+T6. Vớibàitoánmột–một: càiđặtthuậttoántìmcácphépquay(rotation)vàliệtkêmọighépcặpổnđịnh
+48
+=== PAGE 50 ===
+BộđềbàitậplớnhọcphầnToánrờirạc TrườngĐạihọcViệtNhật–ĐHQGHN
+(GusfieldvàIrving,1989);tìmghépcặpổnđịnhcôngbằng(egalitarian,cựctiểutổngthứhạng)bằng
+baođóngtrọngsốcựcđạitrênposetphépquay,quyvềlátcắtcựctiểu(Irving,LeathervàGusfield,
+1987);chứngminhtínhđúngcủaquydẫn.
+T7. CàiđặtthuậttoánIrving(1985)chostableroommatestrong𝒪(𝑛2);chứngminhthuậttoántìmđược
+nghiệmổnđịnhkhivàchỉkhinghiệmtồntại.
+5. Dữliệuvàtiêuchínghiệmthu
+N1. Dữ liệu tổng hợp 10000 sinh viên, 1000 vị trí có chỉ tiêu, danh sách ưu tiên sinh theo mô hình
+Mallows (có tương quan); Gale–Shapley chạy dưới 1 giây; mọi kết quả ổn định được kiểm chứng
+khôngcócặpchặn.
+N2. Hungary trùng với scipy.optimize.linear_sum_assignment trên 200 ma trận ngẫu nhiên; ma
+trận2000×2000giảitrongdưới30giây.
+N3. Stableroommates,liệtkêghépcặpổnđịnhvànghiệmcôngbằngkhớpvétcạnvới𝑛 ≤ 10;trênbài
+lớnkhớpthưviệnmatching(Wilde,KnightvàGillard,2020).
+N4. Sosánhcácchếđộtheosốcặp,tổnglợiích,sốcặpchặn,thứhạngtrungbình;nghiệmcôngbằngso
+vớinghiệmtốiưuchotừngphía.
+6. Hướngmởrộng
+▷ Danh sách ưu tiên có thứ hạng ngang nhau: cực đại số cặp trong ghép cặp ổn định yếu là NP-khó
+(Manlovevàcộngsự,2002);càiđặtvàđánhgiácácthuậttoánxấpxỉtỷsố3/2đãcôngbố(McDermid,
+2009;Király,2013).
+▷ Ghépcặpphổbiến(popularmatching)vớiưutiênmộtphía(Abrahamvàcộngsự,2007);sosánhvới
+ghépcặpổnđịnh.
+ĐỀTÀI24
+CleanRoute–lộtrìnhxevệsinhmôitrường(bàitoánngườiđưathư)
+Nộidunggiáotrình: 4.4.1ĐồthịEuler;4.5Đườngđingắnnhất;4.8Ghépcặp;4.1.2Địnhlýbắttay
+Dạngsảnphẩm: Ứngdụngwebcóbảnđồchocôngtymôitrườngđôthị
+Côngnghệgợiý: Python;FastAPI;React+Leaflet;dữliệuOpenStreetMap
+Mứcđộ: ★★★★(rấtkhó) Quymônhóm: 3–4sinhviên
+1. Bốicảnhvàmụctiêu
+Xe quét đường, xe thu gom rác, xe phun nước rửa đường, nhân viên ghi chỉ số công tơ phải đi qua mọi
+đoạnphố củamộtkhuvựcrồitrởvềđiểmxuấtphát. Khácvớibàitoánngườidulịch(điquamọiđiểm),
+đây là bài toán người đưa thư Trung Hoa, có lời giải tối ưu trong thời gian đa thức nhờ lý thuyết đồ thị
+Eulervàghépcặp.
+2. Môhìnhtoánhọc
+Cho đồ thị vô hướng liên thông có trọng số 𝐺 = (𝑉,𝐸,𝑤). Tìm chu trình đóng đi qua mỗi cạnh ít nhất
+mộtlầnvớitổngđộdàinhỏnhất. Gọi𝑂 ⊆ 𝑉 làtậpđỉnhbậclẻ;theođịnhlýbắttay|𝑂|chẵn. Độdàitối
+ưubằng
+𝑤(𝐸)+min ∑ 𝑑(𝑢,𝑣),
+𝑀
+{𝑢,𝑣}∈𝑀
+với 𝑀 chạy trên các ghép cặp hoàn hảo của đồ thị đầy đủ trên 𝑂, trong đó 𝑑 là khoảng cách ngắn nhất
+trong𝐺. Vớiđồthịcóhướng(đườngmộtchiều),bàitoánquyvềluồngchiphínhỏnhấtcânbằngbánbậc
+49
