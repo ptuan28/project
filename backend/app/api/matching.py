@@ -297,13 +297,6 @@ def lab_t6_rotations():
 @router.post("/algorithms/lab/t7-roommates-demo")
 def lab_t7_roommates_demo():
     """Run T7 Irving algorithm on both a solvable 4-person instance and the classic unsolvable 4-person instance."""
-    solvable = {
-        1: [2, 3, 4],
-        2: [3, 1, 4],
-        3: [1, 2, 4],
-        4: [1, 2, 3],
-    }
-    #Wait: let's double-check whether solvable actually has a stable matching!
     unsolvable = {
         1: [2, 3, 4],
         2: [3, 1, 4],

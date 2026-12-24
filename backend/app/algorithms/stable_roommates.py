@@ -10,7 +10,6 @@ Includes:
 
 from __future__ import annotations
 
-import itertools
 import random
 from typing import Any
 
@@ -70,7 +69,6 @@ def irving_stable_roommates(prefs: dict[int, list[int]]) -> tuple[dict[int, int]
     # --- Phase 1: Proposals ---
     holds: dict[int, int | None] = {u: None for u in agents}
     free_proposers = list(agents)
-    idx = 0
     while free_proposers:
         p = free_proposers.pop(0)
         if not table[p]:
@@ -100,7 +98,6 @@ def irving_stable_roommates(prefs: dict[int, list[int]]) -> tuple[dict[int, int]
             to_remove = list(table[target][cut + 1 :])
             for r in to_remove:
                 remove_pair(target, r)
-        idx += 1
 
     # Check if any list is empty after Phase 1
     if any(len(lst) == 0 for lst in table.values()):

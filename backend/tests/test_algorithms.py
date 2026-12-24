@@ -22,7 +22,10 @@ from app.algorithms.metrics import (
     find_blocking_pairs_many_to_one,
     generate_mallows_preferences,
 )
-from app.algorithms.rotations import enumerate_all_stable_matchings
+from app.algorithms.rotations import (
+    enumerate_all_stable_matchings,
+    find_egalitarian_via_rotations,
+)
 from app.algorithms.stable_roommates import (
     brute_force_stable_roommates,
     find_roommates_blocking_pairs,
@@ -120,9 +123,53 @@ def test_t6_rotations_and_egalitarian():
     assert res["complete_enumeration"] is True
     assert res["count"] >= 2
     assert res["egalitarian"] is not None
-    # Verify egalitarian has minimal cost among all enumerated
+    # Verify rotation poset min-cut egalitarian matches exact brute-force minimum
     min_c = min(item["egalitarian_cost"] for item in res["matchings"])
     assert res["egalitarian"]["egalitarian_cost"] == min_c
+    assert res["brute_force_egalitarian_cost"] == min_c
+
+    # Randomized verification for n = 4, 5, 6 against brute force (N3)
+    rng = random.Random(2026)
+    for n in (4, 5, 6):
+        for _ in range(15):
+            sp = {i: rng.sample(range(n), n) for i in range(n)}
+            pp = {j: rng.sample(range(n), n) for j in range(n)}
+            r = enumerate_all_stable_matchings(sp, pp, max_results=500)
+            assert r["egalitarian"]["egalitarian_cost"] == r["brute_force_egalitarian_cost"]
+
+    # Polynomial-time test for n = 20 (beyond brute-force limit)
+    sp20 = {i: rng.sample(range(20), 20) for i in range(20)}
+    pp20 = {j: rng.sample(range(20), 20) for j in range(20)}
+    m20, info20 = find_egalitarian_via_rotations(sp20, pp20)
+    assert len(m20) == 20
+    assert info20["is_stable"] is True
+
+
+def test_f6_diversity_milp_min_blocking_pairs_and_warning():
+    # S1 (dept 1) and S2 (dept 2) both prefer P1 > P2; P1 (quota=1) prefers S1 > S2.
+    # Require min 1 student from dept 2 at company 100 (only P1 belongs to company 100).
+    # Stable matching assigns S1 -> P1 (dept 1), violating diversity!
+    # So diversity forces (S1, P1) to be a blocking pair (min bp = 1).
+    s_prefs = {1: [10, 20], 2: [10, 20]}
+    p_prefs = {10: [1, 2], 20: [1, 2]}
+    quotas = {10: 1, 20: 1}
+    s_dept = {1: 1, 2: 2}
+    p_comp = {10: 100, 20: 200}
+
+    m, info = solve_diversity_milp(
+        s_prefs,
+        p_prefs,
+        quotas,
+        s_dept,
+        p_comp,
+        [{"company_id": 100, "department_id": 2, "min_count": 1, "min_ratio": 0.0}],
+        minimize_blocking_pairs=True,
+    )
+    assert info["feasible"] is True
+    assert m is not None and m[2] == 10
+    assert info["conflicts_with_stability"] is True
+    assert info["blocking_pairs_count"] == 1
+    assert info["stability_warning"] is not None
 
 
 def test_t7_irving_roommates_vs_brute_force():

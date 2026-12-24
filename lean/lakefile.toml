@@ -1,0 +1,6 @@
+name = "matchhub"
+version = "0.1.0"
+defaultTargets = ["MatchHub"]
+
+[[lean_lib]]
+name = "MatchHub"
