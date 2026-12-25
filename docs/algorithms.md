@@ -39,8 +39,8 @@ Tất cả thuật toán được cài đặt độc lập trong `backend/app/al
 
 ## T6. Rotations & Egalitarian Stable Matching
 - **File:** `backend/app/algorithms/rotations.py`
-- **Mô tả:** Với bài toán 1–1 cỡ nhỏ (`n <= 10`), liệt kê đầy đủ toàn bộ các ghép cặp ổn định bằng quay lui có cắt tỉa và chọn nghiệm có tổng thứ hạng hai phía nhỏ nhất (egalitarian). Đồng thời trích xuất cặp luân chuyển giữa student-optimal và position-optimal.
-- **Giới hạn:** Đã ghi rõ trong code và API rằng bản đầy đủ quy về min-cut trên rotation poset (Gusfield & Irving, 1989) cần mở rộng thêm cho `n > 10`.
+- **Mô tả:** Cài đặt đầy đủ rút gọn danh sách GS mở rộng, phát hiện và khử phép quay (rotation), dựng poset phép quay (cạnh ưu tiên loại 1 & loại 2 theo Gusfield & Irving, 1989) và quy dẫn tìm tập đóng trọng số cực đại về bài toán lát cắt cực tiểu `s-t` (Edmonds–Karp) theo Irving, Leather & Gusfield (1987). Chạy trong thời gian đa thức cho mọi `n`.
+- **Đối chiếu:** Với `n <= 10`, đồng thời chạy quay lui liệt kê đầy đủ toàn bộ ghép cặp ổn định để kiểm chứng khớp nghiệm công bằng với vét cạn (N3).
 
 ## T7. Irving Stable Roommates (Non-bipartite)
 - **File:** `backend/app/algorithms/stable_roommates.py`
@@ -57,4 +57,5 @@ Tất cả thuật toán được cài đặt độc lập trong `backend/app/al
 - **File:** `backend/app/algorithms/diversity_milp.py`
 - Sử dụng `scipy.optimize.milp` (tích hợp solver **HiGHS**).
 - Ràng buộc `min_count` và `min_ratio` theo cặp `(company_id, department_id)`.
-- Khi vô nghiệm, chẩn đoán và trả về danh sách xung đột cụ thể.
+- Tuyến tính hóa cặp chặn theo Rothblum (1992) với biến nhị phân `b_{s,p}` và mục tiêu chính **cực tiểu số cặp chặn** (phá hòa bằng cực đại tổng lợi ích).
+- Khi ràng buộc đa dạng mâu thuẫn với tính ổn định (số cặp chặn > 0), trả về cờ `conflicts_with_stability = True` và thông báo cảnh báo cụ thể. Khi vô nghiệm hoàn toàn, trả về danh sách xung đột.

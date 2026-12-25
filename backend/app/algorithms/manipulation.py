@@ -14,23 +14,7 @@ from app.algorithms.gale_shapley import gale_shapley_one_to_one
 
 def analyze_manipulation() -> dict[str, Any]:
     """Run concrete demonstration instances for T4."""
-    # Classic 3x3 instance where receiver P1 can manipulate to get a better partner
-    # True preferences:
-    student_prefs = {
-        1: [1, 2, 3],
-        2: [2, 1, 3],
-        3: [1, 2, 3],
-    }
-    true_pos_prefs = {
-        1: [2, 3, 1],
-        2: [1, 2, 3],
-        3: [1, 2, 3],
-    }
-    honest_matching, _ = gale_shapley_one_to_one(student_prefs, true_pos_prefs)
-    honest_inv = {p: s for s, p in honest_matching.items()}
-
-    # Position 1 lies by truncating/demoting student 3 below student 2? Actually let's check
-    # classic receiver manipulation:
+    # Classic 2x2 receiver manipulation instance:
     # S1: [P1, P2], S2: [P2, P1]
     # P1: [S2, S1], P2: [S1, S2]
     # Under honest student-proposing GS: S1->P1, S2->P2 (each gets 2nd choice for positions!)

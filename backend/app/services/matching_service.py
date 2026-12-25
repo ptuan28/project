@@ -410,7 +410,7 @@ def run_dorm_matching(
         total_pairs = 0
         stable_all = True
         pair_results: list[dict[str, Any]] = []
-        used_room_ids: set[int] = set()
+        room_slots_left = {r["room_id"]: r["capacity"] for r in rooms}
 
         for g, g_students in by_gender.items():
             if len(g_students) < 2:
@@ -439,14 +439,13 @@ def run_dorm_matching(
                 bps = find_roommates_blocking_pairs(matching, full_prefs)
                 blocking_pairs_dorm.extend(bps)
 
-            # Assign formed pairs into compatible available rooms
+            # Assign formed pairs into compatible available rooms (sharing remaining slots across genders)
             seen_u: set[int] = set()
             eligible_rooms = [
                 r for r in rooms
-                if r["room_id"] not in used_room_ids
+                if room_slots_left[r["room_id"]] >= 2
                 and (r["gender_policy"] == "mixed" or r["gender_policy"] == g)
             ]
-            room_slots_left = {r["room_id"]: r["capacity"] for r in eligible_rooms}
             room_idx = 0
             for u in active:
                 if u in seen_u:

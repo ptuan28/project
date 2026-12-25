@@ -5,24 +5,76 @@
     "total_quota": 10000,
     "matched_count": 414,
     "proposals": 148195,
-    "data_gen_ms": 86905.41,
-    "runtime_sec": 0.0412,
-    "verify_sec": 0.0404,
+    "data_gen_ms": 1034.88,
+    "runtime_sec": 0.0384,
+    "verify_sec": 0.0362,
     "blocking_pairs": 0,
     "target_under_1s": true
   },
   "hungarian": {
     "random_200_max_diff_vs_scipy": 0.0,
-    "random_200_total_sec": 0.0093,
-    "python_hungarian_500x500_sec": 0.2587,
-    "scipy_lsa_2000x2000_sec": 0.144,
-    "python_500_checksum": 15777.0,
-    "scipy_2000_checksum": 15795.0
+    "random_200_total_sec": 0.0077,
+    "python_hungarian_2000x2000_sec": 5.9123,
+    "scipy_lsa_2000x2000_sec": 0.0956,
+    "python_2000_checksum": 15741.0,
+    "scipy_2000_checksum": 15741.0,
+    "diff_2000x2000": 0.0,
+    "target_under_30s": true
   },
-  "irving_roommates": {
-    "oracle_trials": 90,
-    "oracle_agreements": 90,
-    "n_200_runtime_sec": 0.0273,
-    "n_200_stable_exists": true
+  "irving_and_t6": {
+    "irving_oracle_trials": 90,
+    "irving_oracle_agreements": 90,
+    "irving_n_200_runtime_sec": 0.026,
+    "irving_n_200_stable_exists": true,
+    "t6_egalitarian_oracle_trials": 85,
+    "t6_egalitarian_oracle_agreements": 85,
+    "matching_library_crosscheck": {
+      "installed": true,
+      "t1_vs_stable_marriage": "30/30",
+      "t7_vs_stable_roommates": "30/30"
+    }
+  },
+  "n4_mode_comparison_40x40": {
+    "student_optimal_gs": {
+      "matched_count": 40,
+      "total_utility": 2648.0,
+      "blocking_pairs_count": 0,
+      "avg_student_rank": 3.05,
+      "avg_position_rank": 12.75,
+      "egalitarian_cost": 632
+    },
+    "position_optimal_gs": {
+      "matched_count": 40,
+      "total_utility": 2629.0,
+      "blocking_pairs_count": 0,
+      "avg_student_rank": 13.775,
+      "avg_position_rank": 2.5,
+      "egalitarian_cost": 651
+    },
+    "egalitarian_min_cut": {
+      "matched_count": 40,
+      "total_utility": 2796.0,
+      "blocking_pairs_count": 0,
+      "avg_student_rank": 5.5,
+      "avg_position_rank": 6.6,
+      "egalitarian_cost": 484
+    },
+    "hopcroft_karp": {
+      "matched_count": 40,
+      "total_utility": 2194.0,
+      "blocking_pairs_count": 56,
+      "avg_student_rank": 3.675,
+      "avg_position_rank": 23.475,
+      "egalitarian_cost": 1086
+    },
+    "hungarian_max_utility": {
+      "matched_count": 40,
+      "total_utility": 2831.0,
+      "blocking_pairs_count": 7,
+      "avg_student_rank": 5.475,
+      "avg_position_rank": 5.75,
+      "egalitarian_cost": 449
+    },
+    "rotations_count": 18
   }
 }

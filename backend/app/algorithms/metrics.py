@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import bisect
 import random
 from typing import Any
 
@@ -170,26 +171,27 @@ def generate_mallows_preferences(
     reference = list(items)
     rng.shuffle(reference)
 
-    # Precompute insertion probabilities for each step i
-    probs_table: list[list[float]] = []
+    # Precompute cumulative insertion probabilities (CDF) for O(log n) bisect lookup
+    cdf_table: list[list[float]] = []
     for i in range(n):
         ws = [phi ** (i - j) for j in range(i + 1)]
         total = sum(ws)
-        probs_table.append([w / total for w in ws])
+        cum = 0.0
+        cdf: list[float] = []
+        for w in ws:
+            cum += w / total
+            cdf.append(cum)
+        cdf[-1] = 1.0
+        cdf_table.append(cdf)
 
+    rand = rng.random
+    bisect_left = bisect.bisect_left
     all_prefs: list[list[int]] = []
     for _ in range(num_agents):
         perm: list[int] = []
+        insert = perm.insert
         for i in range(n):
-            probs = probs_table[i]
-            r = rng.random()
-            cum = 0.0
-            pos = i
-            for j, p in enumerate(probs):
-                cum += p
-                if r <= cum:
-                    pos = j
-                    break
-            perm.insert(pos, reference[i])
+            pos = bisect_left(cdf_table[i], rand())
+            insert(pos, reference[i])
         all_prefs.append(perm[:k])
     return all_prefs
