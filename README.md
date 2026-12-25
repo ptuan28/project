@@ -20,15 +20,24 @@ MatchHub là ứng dụng web full-stack hỗ trợ:
 │   ├── api.md                  # Danh sách REST API
 │   ├── benchmarks.md           # Kết quả đo hiệu năng thực tế
 │   └── benchmark_results.json  # Dữ liệu JSON sinh trực tiếp từ scripts/benchmark.py
+├── .github/workflows/ci.yml    # CI: mypy, pytest-cov (>=85%), hypothesis, Lean 4, build frontend
+├── lean/                       # Chứng minh hình thức Lean 4 (M6, 0 sorry)
+│   ├── lean-toolchain
+│   ├── lakefile.toml
+│   ├── MatchHub.lean
+│   └── MatchHub/StableMatching.lean
 ├── backend/
 │   ├── requirements.txt
+│   ├── requirements-dev.txt    # hypothesis, mypy, pytest-cov, mutmut, matching
+│   ├── pyproject.toml          # Cấu hình mutmut
 │   ├── Dockerfile
 │   ├── alembic.ini
 │   ├── alembic/                # Migration Alembic
 │   ├── sql/schema.sql          # DDL PostgreSQL đầy đủ 21 bảng cốt lõi
-│   ├── scripts/benchmark.py    # Script benchmark thực tế
+│   ├── scripts/benchmark.py    # Script benchmark N1–N4 (kèm đối chiếu thư viện matching)
 │   ├── tests/
-│   │   ├── test_algorithms.py  # Kiểm thử đúng đắn T1–T7, MILP, Dorm Grouping
+│   │   ├── test_algorithms.py  # Kiểm thử đúng đắn T1–T7, F6 (min blocking pairs), Dorm Grouping
+│   │   ├── test_properties.py  # Property-based testing (Hypothesis) cho M2
 │   │   └── test_api.py         # Integration test Auth, RBAC, luồng thực tập & KTX
 │   └── app/
 │       ├── main.py             # FastAPI entrypoint
@@ -105,14 +114,26 @@ docker compose up --build
 
 ---
 
-## 5. Chạy kiểm thử và benchmark
+## 5. Chạy kiểm thử, kiểm chứng hình thức và benchmark
 
 ```bash
-# Chạy toàn bộ unit test thuật toán + integration test API
-.venv/bin/python -m pytest backend/tests -v
+# Cài công cụ phát triển & kiểm thử
+pip install -r backend/requirements-dev.txt
 
-# Chạy benchmark hiệu năng thực tế (Gale-Shapley/HR 10k x 1k, Hungarian, Irving)
-.venv/bin/python backend/scripts/benchmark.py
+# Chạy toàn bộ unit test, property-based test (Hypothesis), integration test & branch coverage >= 85%
+cd backend && python3 -m pytest tests --cov=app/algorithms --cov-branch -v
+
+# Kiểm tra kiểu tĩnh (mypy)
+cd backend && python3 -m mypy app/algorithms
+
+# Mutation testing trên gale_shapley.py
+cd backend && python3 -m mutmut run && python3 -m mutmut results
+
+# Kiểm chứng hình thức Lean 4 (M6, yêu cầu elan/lake)
+cd lean && lake build
+
+# Chạy benchmark hiệu năng thực tế (N1–N4, kèm đối chiếu thư viện matching)
+python3 backend/scripts/benchmark.py
 ```
 
 ---

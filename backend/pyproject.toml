@@ -1,0 +1,4 @@
+[tool.mutmut]
+source_paths = ["app/algorithms/gale_shapley.py"]
+also_copy = ["app"]
+pytest_add_cli_args_test_selection = ["tests/test_algorithms.py", "tests/test_properties.py"]

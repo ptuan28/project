@@ -152,6 +152,44 @@ def bench_irving_and_t6() -> dict:
             if res["egalitarian"]["egalitarian_cost"] == res["brute_force_egalitarian_cost"]:
                 t6_agreements += 1
 
+    # Cross-check against reference `matching` library (Wilde, Knight & Gillard, 2020)
+    matching_lib_check: dict[str, Any] = {"installed": False}
+    try:
+        import warnings
+        from matching.games import StableMarriage, StableRoommates  # type: ignore[import-untyped]
+
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore")
+            gs_ok = 0
+            for _ in range(30):
+                k = 10
+                sp = {i: rng.sample(range(k), k) for i in range(k)}
+                pp = {j: rng.sample(range(k), k) for j in range(k)}
+                m_ours, _ = gale_shapley_one_to_one(sp, pp)
+                sol = StableMarriage.create_from_dictionaries(sp, pp).solve(optimal="suitor")
+                m_lib = {s.name: p.name for s, p in sol.items()}
+                if m_ours == m_lib:
+                    gs_ok += 1
+
+            sr_ok = 0
+            for _ in range(30):
+                k = 10
+                ag = list(range(k))
+                prefs_sr = {a: rng.sample([b for b in ag if b != a], k - 1) for a in ag}
+                m_ours_sr, _ = irving_stable_roommates(prefs_sr)
+                sol_sr = StableRoommates.create_from_dictionary(prefs_sr).solve()
+                lib_exists = bool(sol_sr) and all(v is not None for v in sol_sr.values())
+                if (m_ours_sr is not None) == lib_exists:
+                    sr_ok += 1
+
+            matching_lib_check = {
+                "installed": True,
+                "t1_vs_stable_marriage": f"{gs_ok}/30",
+                "t7_vs_stable_roommates": f"{sr_ok}/30",
+            }
+    except ImportError:
+        pass
+
     return {
         "irving_oracle_trials": total_oracle,
         "irving_oracle_agreements": matches,
@@ -159,6 +197,7 @@ def bench_irving_and_t6() -> dict:
         "irving_n_200_stable_exists": im200 is not None,
         "t6_egalitarian_oracle_trials": t6_trials,
         "t6_egalitarian_oracle_agreements": t6_agreements,
+        "matching_library_crosscheck": matching_lib_check,
     }
 
 

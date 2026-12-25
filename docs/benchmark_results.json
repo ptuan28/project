@@ -5,17 +5,17 @@
     "total_quota": 10000,
     "matched_count": 414,
     "proposals": 148195,
-    "data_gen_ms": 86905.41,
-    "runtime_sec": 0.0412,
-    "verify_sec": 0.0404,
+    "data_gen_ms": 1034.88,
+    "runtime_sec": 0.0384,
+    "verify_sec": 0.0362,
     "blocking_pairs": 0,
     "target_under_1s": true
   },
   "hungarian": {
     "random_200_max_diff_vs_scipy": 0.0,
-    "random_200_total_sec": 0.0088,
-    "python_hungarian_2000x2000_sec": 5.8609,
-    "scipy_lsa_2000x2000_sec": 0.0937,
+    "random_200_total_sec": 0.0077,
+    "python_hungarian_2000x2000_sec": 5.9123,
+    "scipy_lsa_2000x2000_sec": 0.0956,
     "python_2000_checksum": 15741.0,
     "scipy_2000_checksum": 15741.0,
     "diff_2000x2000": 0.0,
@@ -24,10 +24,15 @@
   "irving_and_t6": {
     "irving_oracle_trials": 90,
     "irving_oracle_agreements": 90,
-    "irving_n_200_runtime_sec": 0.0264,
+    "irving_n_200_runtime_sec": 0.026,
     "irving_n_200_stable_exists": true,
     "t6_egalitarian_oracle_trials": 85,
-    "t6_egalitarian_oracle_agreements": 85
+    "t6_egalitarian_oracle_agreements": 85,
+    "matching_library_crosscheck": {
+      "installed": true,
+      "t1_vs_stable_marriage": "30/30",
+      "t7_vs_stable_roommates": "30/30"
+    }
   },
   "n4_mode_comparison_40x40": {
     "student_optimal_gs": {
