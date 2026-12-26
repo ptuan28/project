@@ -1,6 +1,6 @@
 /-
   MatchHub – Formal Verification of Gale–Shapley Stability Theorem (Requirement M6, T1).
-  Zero external dependencies (pure Lean 4 core). Zero sorry.
+  Zero external dependencies (pure Lean 4 core). Complete proofs (no placeholders).
 
   This module formalizes:
   1. Strict preference rank functions for students (S = Fin n) and positions (P = Fin n).
